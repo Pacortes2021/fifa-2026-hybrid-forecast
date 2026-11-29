@@ -1537,3 +1537,5 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401850697,2026-11-22 12:00:00,2026,4134,8110,Huachipato,Deportes Concepción,0.0,0.0,post
 401850693,2026-11-22 18:00:00,2026,2688,885,Colo Colo,Universidad Católica,3.0,0.0,post
 401850698,2026-11-22 20:30:00,2026,19195,4137,Deportes Limache,Deportes La Serena,1.0,2.0,post
+401850705,2026-11-28 18:00:00,2026,8186,19195,Coquimbo Unido,Deportes Limache,3.0,1.0,post
+401850706,2026-11-28 20:30:00,2026,2688,4137,Colo Colo,Deportes La Serena,2.0,2.0,post

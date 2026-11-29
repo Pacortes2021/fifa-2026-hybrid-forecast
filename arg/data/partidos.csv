@@ -2498,3 +2498,5 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401933762,2026-11-22 22:00:00,2026,2975,10,Instituto,Huracán,2.0,1.0,post
 401933756,2026-11-23 17:00:00,2026,9,14,Gimnasia La Plata,Newell's Old Boys,4.0,2.0,post
 401933757,2026-11-25 21:00:00,2026,5,9744,Boca Juniors,Independiente Rivadavia,2.0,0.0,post
+401936353,2026-11-28 20:00:00,2026,21,11,Vélez Sarsfield,Independiente,1.0,1.0,post
+401936413,2026-11-28 22:00:00,2026,2975,16,Instituto,River Plate,0.0,1.0,post

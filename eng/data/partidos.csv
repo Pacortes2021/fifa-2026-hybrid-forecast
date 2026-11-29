@@ -2235,3 +2235,7 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401878755,2026-11-22 16:30:00,2026,364,360,Liverpool,Manchester United,4.0,0.0,post
 401879237,2026-11-23 20:00:00,2026,337,368,Brentford,Everton,4.0,0.0,post
 401879225,2026-11-27 20:00:00,2026,393,363,Nottingham Forest,Chelsea,3.0,2.0,post
+401879227,2026-11-28 15:00:00,2026,357,388,Leeds United,Coventry City,3.0,0.0,post
+401879226,2026-11-28 15:00:00,2026,360,337,Manchester United,Brentford,0.0,4.0,post
+401878752,2026-11-28 17:30:00,2026,373,362,Ipswich Town,Aston Villa,2.0,2.0,post
+401879229,2026-11-29 12:00:00,2026,368,364,Everton,Liverpool,1.0,1.0,post

@@ -1,6 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-401850705,2026-11-28 18:00:00,2026,8186,19195,Coquimbo Unido,Deportes Limache,,,pre,False
-401850706,2026-11-28 20:30:00,2026,2688,4137,Colo Colo,Deportes La Serena,,,pre,False
 401850704,2026-11-29 18:00:00,2026,8110,4139,Deportes Concepción,Universidad de Chile,,,pre,False
 401850702,2026-11-29 18:00:00,2026,885,4134,Universidad Católica,Huachipato,,,pre,False
 401850700,2026-11-29 20:30:00,2026,4138,4422,Audax Italiano,Palestino,,,pre,False

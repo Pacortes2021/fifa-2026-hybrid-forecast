@@ -2130,3 +2130,6 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401888241,2026-11-27 20:00:00,2026,9078,7648,Alanyaspor,Konyaspor,1,2,post,STATUS_FULL_TIME
 401888240,2026-11-27 20:00:00,2026,7656,6870,Caykur Rizespor,Kasimpasa,3,2,post,STATUS_FULL_TIME
 401888236,2026-11-28 16:00:00,2026,11429,996,Samsunspor,Genclerbirligi,3,1,post,STATUS_FULL_TIME
+401888368,2026-11-28 19:00:00,2026,20070,132335,Gaziantep FK,Amed SFK,1,2,post,STATUS_FULL_TIME
+401888367,2026-11-29 13:30:00,2026,132334,995,Corum FK,Kocaelispor,0,1,post,STATUS_FULL_TIME
+401888242,2026-11-29 16:00:00,2026,20729,7914,Eyupspor,Istanbul Basaksehir,1,5,post,STATUS_FULL_TIME
