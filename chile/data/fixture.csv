@@ -1,10 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-401850704,2026-11-29 18:00:00,2026,8110,4139,Deportes Concepción,Universidad de Chile,,,pre,False
-401850702,2026-11-29 18:00:00,2026,885,4134,Universidad Católica,Huachipato,,,pre,False
-401850700,2026-11-29 20:30:00,2026,4138,4422,Audax Italiano,Palestino,,,pre,False
-401850703,2026-11-29 20:30:00,2026,4129,6072,Everton,O'Higgins,,,pre,False
-401850707,2026-11-29 20:30:00,2026,7427,4133,Ñublense,Cobresal,,,pre,False
-401850701,2026-11-29 20:30:00,2026,10144,5362,Unión La Calera,Universidad de Concepción,,,pre,False
 401850710,2026-12-05 20:30:00,2026,4134,7427,Huachipato,Ñublense,,,pre,False
 401850713,2026-12-05 20:30:00,2026,4422,4129,Palestino,Everton,,,pre,False
 401850709,2026-12-05 20:30:00,2026,19195,8110,Deportes Limache,Deportes Concepción,,,pre,False

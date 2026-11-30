@@ -1993,3 +1993,6 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401876390,2026-11-28 20:45:00,2026,2697,166,Le Mans,Lille,2.0,1.0,post
 401876388,2026-11-28 20:45:00,2026,2502,170,Nice,Troyes,4.0,1.0,post
 401876387,2026-11-28 20:45:00,2026,160,273,Paris Saint-Germain,Lorient,2.0,0.0,post
+401876393,2026-11-29 15:00:00,2026,172,176,Auxerre,Marseille,0.0,2.0,post
+401876386,2026-11-29 17:15:00,2026,179,169,Toulouse,Rennes,3.0,2.0,post
+401876389,2026-11-29 20:45:00,2026,167,174,Lyon,Monaco,1.0,3.0,post

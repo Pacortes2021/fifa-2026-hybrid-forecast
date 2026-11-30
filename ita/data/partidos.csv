@@ -2267,3 +2267,6 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401874826,2026-11-28 18:00:00,2026,239,112,Torino,Lazio,1.0,2.0,post
 401874977,2026-11-28 20:45:00,2026,110,3263,Inter,Genoa,4.0,0.0,post
 401875031,2026-11-29 12:30:00,2026,118,109,Udinese,Fiorentina,1.0,0.0,post
+401874992,2026-11-29 15:00:00,2026,3997,114,Sassuolo,Napoli,0.0,0.0,post
+401874769,2026-11-29 18:00:00,2026,104,4007,AS Roma,Monza,4.0,0.0,post
+401874994,2026-11-29 20:45:00,2026,2572,111,Como,Juventus,3.0,0.0,post

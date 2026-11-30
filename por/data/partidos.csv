@@ -1833,3 +1833,5 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401885388,2026-11-28 15:30:00,2026,3696,12215,Moreirense,Santa Clara,0.0,2.0,post
 401885393,2026-11-28 18:00:00,2026,21607,21613,Académico de Viseu,Alverca,1.0,2.0,post
 401885385,2026-11-28 20:30:00,2026,5309,21610,Vitoria de Guimaraes,Estrela,1.0,1.0,post
+401885390,2026-11-29 18:00:00,2026,3699,12216,Gil Vicente,Estoril,4.0,1.0,post
+401885387,2026-11-29 20:30:00,2026,437,2250,Porto,Sporting CP,2.0,0.0,post

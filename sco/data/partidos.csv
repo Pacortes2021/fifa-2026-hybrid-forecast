@@ -1160,3 +1160,4 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401878332,2026-11-28 15:00:00,2026,263,261,Aberdeen,Dundee,2,0,post,STATUS_FULL_TIME
 401878331,2026-11-28 15:00:00,2026,264,267,Dundee United,St Johnstone,2,7,post,STATUS_FULL_TIME
 401878329,2026-11-28 17:45:00,2026,266,258,Motherwell,Hibernian,3,0,post,STATUS_FULL_TIME
+401878330,2026-11-29 15:00:00,2026,262,256,Heart of Midlothian,Celtic,3,1,post,STATUS_FULL_TIME

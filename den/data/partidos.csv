@@ -1172,3 +1172,5 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401874563,2026-11-27 19:00:00,2026,8118,575,Sønderjyske Fodbold,Brøndby IF,1,1,post,STATUS_FULL_TIME
 401874500,2026-11-29 14:00:00,2026,7860,3153,Lyngby Boldklub,Viborg FF,2,4,post,STATUS_FULL_TIME
 401874725,2026-11-29 14:00:00,2026,3132,3585,Randers FC,AC Horsens,1,0,post,STATUS_FULL_TIME
+401874552,2026-11-29 16:00:00,2026,909,572,F.C. København,FC Midtjylland,0,0,post,STATUS_FULL_TIME
+401874727,2026-11-29 18:00:00,2026,607,7853,Silkeborg IF,AGF,0,3,post,STATUS_FULL_TIME

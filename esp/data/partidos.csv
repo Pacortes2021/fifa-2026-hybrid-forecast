@@ -2254,3 +2254,6 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401882793,2026-11-28 18:30:00,2026,3751,1068,Elche CF,Atlético de Madrid,2.0,3.0,post
 401882789,2026-11-28 21:00:00,2026,86,96,Real Madrid,Alavés,1.0,2.0,post
 401882787,2026-11-29 14:00:00,2026,94,97,Valencia CF,CA Osasuna,1.0,1.0,post
+401882794,2026-11-29 16:15:00,2026,90,83,Deportivo,FC Barcelona,1.0,5.0,post
+401882795,2026-11-29 18:30:00,2026,85,102,Celta de Vigo,Villarreal CF,1.0,2.0,post
+401882788,2026-11-29 21:00:00,2026,89,243,Real Sociedad,Sevilla FC,2.0,4.0,post

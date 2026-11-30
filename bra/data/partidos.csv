@@ -2374,3 +2374,9 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401841329,2026-11-26 20:00:00,2026,2026,4936,São Paulo,Remo,3.0,1.0,post
 401841337,2026-11-27 20:00:00,2026,3445,2022,Fluminense,Cruzeiro,0.0,1.0,post
 401841336,2026-11-28 21:00:00,2026,6086,9967,Botafogo,Bahia,1.0,2.0,post
+401841333,2026-11-29 16:00:00,2026,3456,819,Coritiba,Flamengo,2.0,2.0,post
+401841332,2026-11-29 16:00:00,2026,3457,2674,Vitória,Santos,2.0,3.0,post
+401841334,2026-11-29 18:30:00,2026,874,6273,Corinthians,Grêmio,3.0,1.0,post
+401841331,2026-11-29 18:30:00,2026,1936,6079,Internacional,Red Bull Bragantino,1.0,0.0,post
+401841330,2026-11-29 18:30:00,2026,9169,3458,Mirassol,Athletico Paranaense,3.0,0.0,post
+401841328,2026-11-29 19:30:00,2026,7632,3454,Atlético Mineiro,Vasco da Gama,0.0,2.0,post
