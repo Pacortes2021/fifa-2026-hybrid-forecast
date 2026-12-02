@@ -990,8 +990,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 696874,2024-08-17 17:30:00,2024,6072,4139,O'Higgins,Universidad de Chile,0.0,4.0,post
 696871,2024-08-17 20:00:00,2024,7427,4129,Ñublense,Everton,1.0,1.0,post
 696870,2024-08-18 12:00:00,2024,10144,4422,Unión La Calera,Palestino,2.0,1.0,post
-696872,2024-08-18 15:00:00,2024,4133,10142,Cobresal,Deportes Iquique,2.0,1.0,post
 696869,2024-08-18 15:00:00,2024,4138,885,Audax Italiano,Universidad Católica,2.0,1.0,post
+696872,2024-08-18 15:00:00,2024,4133,10142,Cobresal,Deportes Iquique,2.0,1.0,post
 696884,2024-08-22 19:00:00,2024,7427,4132,Ñublense,Unión Española,0.0,0.0,post
 696878,2024-08-23 19:00:00,2024,10144,10139,Unión La Calera,Copiapó,3.0,3.0,post
 696879,2024-08-23 19:00:00,2024,4139,2678,Universidad de Chile,Cobreloa,4.0,0.0,post
@@ -1001,8 +1001,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 696882,2024-08-25 15:00:00,2024,4129,2688,Everton,Colo Colo,0.0,1.0,post
 696880,2024-08-25 17:30:00,2024,885,4134,Universidad Católica,Huachipato,4.0,0.0,post
 696765,2024-08-27 18:00:00,2024,4139,4132,Universidad de Chile,Unión Española,2.0,0.0,post
-696887,2024-08-27 20:30:00,2024,10142,10139,Deportes Iquique,Copiapó,2.0,1.0,post
 696885,2024-08-27 20:30:00,2024,2678,8186,Cobreloa,Coquimbo Unido,1.0,0.0,post
+696887,2024-08-27 20:30:00,2024,10142,10139,Deportes Iquique,Copiapó,2.0,1.0,post
 696890,2024-08-28 15:00:00,2024,4133,885,Cobresal,Universidad Católica,3.0,1.0,post
 696889,2024-08-28 18:00:00,2024,6072,10144,O'Higgins,Unión La Calera,1.0,1.0,post
 696891,2024-08-28 20:30:00,2024,4138,4129,Audax Italiano,Everton,1.0,2.0,post
@@ -1052,11 +1052,11 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 696937,2024-10-19 15:00:00,2024,6072,7427,O'Higgins,Ñublense,1.0,3.0,post
 696939,2024-10-19 18:00:00,2024,885,4139,Universidad Católica,Universidad de Chile,1.0,2.0,post
 696938,2024-10-20 15:00:00,2024,4422,2688,Palestino,Colo Colo,2.0,3.0,post
-696813,2024-10-20 17:30:00,2024,4138,4134,Audax Italiano,Huachipato,0.0,2.0,post
-696934,2024-10-20 17:30:00,2024,10139,4129,Copiapó,Everton,3.0,5.0,post
-696933,2024-10-20 17:30:00,2024,8186,4133,Coquimbo Unido,Cobresal,2.0,0.0,post
-696935,2024-10-20 17:30:00,2024,10142,2678,Deportes Iquique,Cobreloa,4.0,1.0,post
 696940,2024-10-20 17:30:00,2024,10144,4132,Unión La Calera,Unión Española,0.0,2.0,post
+696935,2024-10-20 17:30:00,2024,10142,2678,Deportes Iquique,Cobreloa,4.0,1.0,post
+696934,2024-10-20 17:30:00,2024,10139,4129,Copiapó,Everton,3.0,5.0,post
+696813,2024-10-20 17:30:00,2024,4138,4134,Audax Italiano,Huachipato,0.0,2.0,post
+696933,2024-10-20 17:30:00,2024,8186,4133,Coquimbo Unido,Cobresal,2.0,0.0,post
 696941,2024-11-02 18:00:00,2024,4138,10139,Audax Italiano,Copiapó,4.0,1.0,post
 696942,2024-11-02 18:00:00,2024,2678,885,Cobreloa,Universidad Católica,2.0,2.0,post
 696943,2024-11-02 18:00:00,2024,4133,6072,Cobresal,O'Higgins,3.0,1.0,post
@@ -1065,8 +1065,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 696947,2024-11-02 18:00:00,2024,4132,4422,Unión Española,Palestino,2.0,3.0,post
 696948,2024-11-03 18:00:00,2024,7427,4139,Ñublense,Universidad de Chile,1.0,4.0,post
 696944,2024-11-03 18:00:00,2024,2688,10142,Colo Colo,Deportes Iquique,3.0,0.0,post
-696950,2024-11-09 18:00:00,2024,10142,4132,Deportes Iquique,Unión Española,2.0,0.0,post
 696954,2024-11-09 18:00:00,2024,885,8186,Universidad Católica,Coquimbo Unido,1.0,2.0,post
+696950,2024-11-09 18:00:00,2024,10142,4132,Deportes Iquique,Unión Española,2.0,0.0,post
 696951,2024-11-10 12:00:00,2024,4134,7427,Huachipato,Ñublense,1.0,0.0,post
 696952,2024-11-10 12:00:00,2024,6072,2678,O'Higgins,Cobreloa,0.0,3.0,post
 696953,2024-11-10 12:00:00,2024,4422,4138,Palestino,Audax Italiano,2.0,0.0,post
@@ -1074,8 +1074,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 696949,2024-11-10 16:00:00,2024,10139,2688,Copiapó,Colo Colo,1.0,1.0,post
 696955,2024-11-10 16:00:00,2024,4139,4129,Universidad de Chile,Everton,1.0,1.0,post
 731064,2025-02-14 21:00:00,2025,10142,8186,Deportes Iquique,Coquimbo Unido,0.0,3.0,post
-731068,2025-02-15 18:00:00,2025,4422,4133,Palestino,Cobresal,2.0,1.0,post
 731067,2025-02-15 18:00:00,2025,6072,4134,O'Higgins,Huachipato,0.0,0.0,post
+731068,2025-02-15 18:00:00,2025,4422,4133,Palestino,Cobresal,2.0,1.0,post
 731070,2025-02-15 20:30:00,2025,4139,7427,Universidad de Chile,Ñublense,5.0,0.0,post
 731066,2025-02-16 12:00:00,2025,4137,2688,Deportes La Serena,Colo Colo,1.0,3.0,post
 731065,2025-02-16 20:30:00,2025,19195,4129,Deportes Limache,Everton,1.0,1.0,post
@@ -1099,8 +1099,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 731087,2025-03-02 20:30:00,2025,10144,6072,Unión La Calera,O'Higgins,2.0,2.0,post
 731094,2025-03-07 20:00:00,2025,10144,4134,Unión La Calera,Huachipato,1.0,0.0,post
 731095,2025-03-08 18:00:00,2025,7427,885,Ñublense,Universidad Católica,1.0,1.0,post
-731091,2025-03-08 20:30:00,2025,10142,4422,Deportes Iquique,Palestino,1.0,3.0,post
 731088,2025-03-08 20:30:00,2025,4138,19195,Audax Italiano,Deportes Limache,3.0,1.0,post
+731091,2025-03-08 20:30:00,2025,10142,4422,Deportes Iquique,Palestino,1.0,3.0,post
 731090,2025-03-09 12:00:00,2025,8186,4133,Coquimbo Unido,Cobresal,1.0,1.0,post
 731092,2025-03-09 18:00:00,2025,6072,4137,O'Higgins,Deportes La Serena,1.0,1.0,post
 731089,2025-03-09 20:30:00,2025,2688,4129,Colo Colo,Everton,2.0,0.0,post

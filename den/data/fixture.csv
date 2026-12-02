@@ -1,5 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,status_name,aplazado
-401874578,2026-11-30 19:00:00,2026,11550,3101,Odense Boldklub,FC Nordsjælland,,,pre,STATUS_FIRST_HALF,False
 401874722,2026-12-05 17:00:00,2026,7853,3132,AGF,Randers FC,,,pre,STATUS_SCHEDULED,False
 401874733,2026-12-06 14:00:00,2026,572,607,FC Midtjylland,Silkeborg IF,,,pre,STATUS_SCHEDULED,False
 401874497,2026-12-06 14:00:00,2026,3101,7860,FC Nordsjælland,Lyngby Boldklub,,,pre,STATUS_SCHEDULED,False

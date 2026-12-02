@@ -1,5 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-401879221,2026-12-01 20:00:00,2026,388,373,Coventry City,Ipswich Town,,,pre,False
 401879218,2026-12-02 19:30:00,2026,382,357,Manchester City,Leeds United,,,pre,False
 401879219,2026-12-02 19:30:00,2026,364,366,Liverpool,Sunderland,,,pre,False
 401879222,2026-12-02 19:30:00,2026,363,384,Chelsea,Crystal Palace,,,pre,False

@@ -1,5 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,status_name,aplazado
-401843496,2026-11-30 19:00:00,2026,987,21380,Lillestrom,Hamarkameratene,,,pre,STATUS_FIRST_HALF,False
 401843502,2026-12-04 19:00:00,2026,2715,510,Molde,Viking FK,,,pre,STATUS_SCHEDULED,False
 401843506,2026-12-05 16:00:00,2026,3278,2980,Aalesund,Bodo/Glimt,,,pre,STATUS_SCHEDULED,False
 401843500,2026-12-05 18:00:00,2026,2791,438,Vålerenga,Rosenborg,,,pre,STATUS_SCHEDULED,False

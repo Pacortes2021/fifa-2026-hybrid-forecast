@@ -1174,3 +1174,4 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401874725,2026-11-29 14:00:00,2026,3132,3585,Randers FC,AC Horsens,1,0,post,STATUS_FULL_TIME
 401874552,2026-11-29 16:00:00,2026,909,572,F.C. København,FC Midtjylland,0,0,post,STATUS_FULL_TIME
 401874727,2026-11-29 18:00:00,2026,607,7853,Silkeborg IF,AGF,0,3,post,STATUS_FULL_TIME
+401874578,2026-11-30 19:00:00,2026,11550,3101,Odense Boldklub,FC Nordsjælland,2,1,post,STATUS_FULL_TIME
