@@ -1,11 +1,2 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-401841344,2026-12-02 21:30:00,2026,6079,3445,Red Bull Bragantino,Fluminense,,,pre,False
-401841343,2026-12-02 21:30:00,2026,2029,3456,Palmeiras,Coritiba,,,pre,False
-401841345,2026-12-02 21:30:00,2026,4936,874,Remo,Corinthians,,,pre,False
-401841347,2026-12-02 21:30:00,2026,6273,9169,Grêmio,Mirassol,,,pre,False
-401841346,2026-12-02 21:30:00,2026,2674,6086,Santos,Botafogo,,,pre,False
-401841340,2026-12-02 21:30:00,2026,2022,1936,Cruzeiro,Internacional,,,pre,False
-401841339,2026-12-02 21:30:00,2026,9967,7632,Bahia,Atlético Mineiro,,,pre,False
-401841338,2026-12-02 21:30:00,2026,3458,2026,Athletico Paranaense,São Paulo,,,pre,False
-401841341,2026-12-02 21:30:00,2026,819,9318,Flamengo,Chapecoense,,,pre,False
-401841342,2026-12-02 21:30:00,2026,3454,3457,Vasco da Gama,Vitória,,,pre,False
+598405,2021-09-12 16:00:00,2021,6272,7632,Fortaleza,Atlético Mineiro,,,pre,False
