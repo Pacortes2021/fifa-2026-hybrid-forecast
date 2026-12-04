@@ -27,8 +27,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401882759,2026-12-20 14:00:00,2026,101,99,Rayo Vallecano,Málaga,,,pre,False
 401882764,2026-12-20 16:15:00,2026,85,1068,Celta de Vigo,Atlético de Madrid,,,pre,False
 401882766,2026-12-20 18:30:00,2026,96,3751,Alavés,Elche CF,,,pre,False
+401882761,2026-12-20 18:30:00,2026,2922,1538,Getafe,Levante,,,pre,False
 401882763,2026-12-20 21:00:00,2026,90,86,Deportivo,Real Madrid,,,pre,False
-401882761,2026-12-20 21:00:00,2026,2922,1538,Getafe,Levante,,,pre,False
 401882765,2026-12-21 21:00:00,2026,93,244,Athletic Club,Real Betis,,,pre,False
 401882747,2027-01-03 21:00:00,2026,102,243,Villarreal CF,Sevilla FC,,,pre,False
 401882748,2027-01-03 21:00:00,2026,89,97,Real Sociedad,CA Osasuna,,,pre,False
