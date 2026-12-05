@@ -1,5 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-401876378,2026-12-04 20:45:00,2026,179,160,Toulouse,Paris Saint-Germain,,,pre,False
 401876384,2026-12-05 17:15:00,2026,166,172,Lille,Auxerre,,,pre,False
 401876381,2026-12-05 20:45:00,2026,6851,2697,Paris FC,Le Mans,,,pre,False
 401876379,2026-12-05 20:45:00,2026,180,273,Strasbourg,Lorient,,,pre,False

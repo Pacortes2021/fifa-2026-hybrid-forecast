@@ -1423,3 +1423,4 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401843491,2026-11-29 17:00:00,2026,6750,5002,IK Start,Sarpsborg FK,2,1,post,STATUS_FULL_TIME
 401843493,2026-11-29 19:15:00,2026,510,2791,Viking FK,Vålerenga,7,2,post,STATUS_FULL_TIME
 401843496,2026-11-30 19:00:00,2026,987,21380,Lillestrom,Hamarkameratene,2,0,post,STATUS_FULL_TIME
+401843502,2026-12-04 19:00:00,2026,2715,510,Molde,Viking FK,3,5,post,STATUS_FULL_TIME

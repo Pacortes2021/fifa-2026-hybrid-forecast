@@ -1,5 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,status_name,aplazado
-401896717,2026-12-05 20:00:00,2026,435,887,Olympiacos,AEK Athens,,,pre,STATUS_POSTPONED,True
 401896806,2026-12-06 15:00:00,2026,132429,5276,Kalamata,Levadiakos,,,pre,STATUS_SCHEDULED,False
 401896718,2026-12-06 16:00:00,2026,8354,21969,Asteras Tripoli,Kifisia,,,pre,STATUS_SCHEDULED,False
 401896716,2026-12-06 17:30:00,2026,443,11553,Panathinaikos,Aris,,,pre,STATUS_SCHEDULED,False
@@ -8,7 +7,7 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401896715,2026-12-07 19:00:00,2026,11431,6790,Panetolikos,Atromitos,,,pre,STATUS_SCHEDULED,False
 401896804,2026-12-12 17:00:00,2026,132429,11431,Kalamata,Panetolikos,,,pre,STATUS_SCHEDULED,False
 401896803,2026-12-12 17:30:00,2026,2575,11553,Iraklis,Aris,,,pre,STATUS_SCHEDULED,False
-401896710,2026-12-12 19:30:00,2026,5276,8354,Levadiakos,Asteras Tripoli,,,pre,STATUS_SCHEDULED,False
+401896710,2026-12-12 18:30:00,2026,5276,8354,Levadiakos,Asteras Tripoli,,,pre,STATUS_SCHEDULED,False
 401896712,2026-12-13 17:00:00,2026,6790,435,Atromitos,Olympiacos,,,pre,STATUS_SCHEDULED,False
 401896713,2026-12-13 19:00:00,2026,887,20043,AEK Athens,Volos NFC,,,pre,STATUS_SCHEDULED,False
 401896709,2026-12-13 19:30:00,2026,605,443,PAOK,Panathinaikos,,,pre,STATUS_SCHEDULED,False
@@ -21,6 +20,7 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401896801,2026-12-20 17:30:00,2026,443,2575,Panathinaikos,Iraklis,,,pre,STATUS_SCHEDULED,False
 401896802,2026-12-20 18:30:00,2026,1010,132429,OFI Crete,Kalamata,,,pre,STATUS_SCHEDULED,False
 401896707,2026-12-20 19:30:00,2026,11553,887,Aris,AEK Athens,,,pre,STATUS_SCHEDULED,False
+401896717,2026-12-23 20:00:00,2026,435,887,Olympiacos,AEK Athens,,,pre,STATUS_SCHEDULED,False
 401896700,2027-01-09 17:00:00,2026,5276,1010,Levadiakos,OFI Crete,,,pre,STATUS_SCHEDULED,False
 401896703,2027-01-09 19:00:00,2026,887,6790,AEK Athens,Atromitos,,,pre,STATUS_SCHEDULED,False
 401896800,2027-01-09 19:30:00,2026,132429,435,Kalamata,Olympiacos,,,pre,STATUS_SCHEDULED,False

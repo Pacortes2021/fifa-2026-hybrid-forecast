@@ -1,5 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,status_name,aplazado
-401881732,2026-12-04 19:30:00,2026,4405,2790,SC Rheindorf Altach,RB Salzburg,,,pre,STATUS_SCHEDULED,False
 401881735,2026-12-05 17:00:00,2026,6907,21846,TSV Hartberg,Grazer AK,,,pre,STATUS_SCHEDULED,False
 401881736,2026-12-05 19:30:00,2026,519,4411,Rapid Vienna,LASK Linz,,,pre,STATUS_SCHEDULED,False
 401881734,2026-12-06 14:30:00,2026,3759,18794,SV Josko Ried,WSG Swarovski Tirol,,,pre,STATUS_SCHEDULED,False

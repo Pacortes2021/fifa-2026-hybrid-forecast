@@ -1182,3 +1182,4 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401881743,2026-11-29 14:30:00,2026,3746,18794,SK Sturm Graz,WSG Swarovski Tirol,1,2,post,STATUS_FULL_TIME
 401881741,2026-11-29 14:30:00,2026,3759,6907,SV Josko Ried,TSV Hartberg,0,0,post,STATUS_FULL_TIME
 401881742,2026-11-29 17:00:00,2026,2790,4411,RB Salzburg,LASK Linz,1,1,post,STATUS_FULL_TIME
+401881732,2026-12-04 19:30:00,2026,4405,2790,SC Rheindorf Altach,RB Salzburg,1,6,post,STATUS_FULL_TIME
