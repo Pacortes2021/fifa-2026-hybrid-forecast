@@ -1818,3 +1818,9 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401884725,2026-11-29 17:30:00,2026,7911,3841,TSG Hoffenheim,FC Augsburg,0.0,4.0,post
 401884727,2026-11-29 19:30:00,2026,124,131,Borussia Dortmund,Bayer Leverkusen,1.0,2.0,post
 401884718,2026-12-04 20:30:00,2026,132,3307,Bayern Munich,SC Paderborn 07,1.0,0.0,post
+401884712,2026-12-05 15:30:00,2026,598,127,1. FC Union Berlin,Hamburg SV,1.0,2.0,post
+401884716,2026-12-05 15:30:00,2026,131,268,Bayer Leverkusen,Borussia Mönchengladbach,3.0,1.0,post
+401884713,2026-12-05 15:30:00,2026,3841,122,FC Augsburg,FC Cologne,2.0,0.0,post
+401884717,2026-12-05 15:30:00,2026,11420,2950,RB Leipzig,Mainz,1.0,3.0,post
+401884715,2026-12-05 15:30:00,2026,126,7911,SC Freiburg,TSG Hoffenheim,1.0,1.0,post
+401884714,2026-12-05 18:30:00,2026,125,137,Eintracht Frankfurt,Werder Bremen,2.0,1.0,post

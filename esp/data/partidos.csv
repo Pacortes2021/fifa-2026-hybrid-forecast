@@ -2262,3 +2262,7 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401882700,2026-12-02 21:30:00,2026,83,1068,FC Barcelona,Atlético de Madrid,2.0,1.0,post
 401882786,2026-12-04 21:00:00,2026,96,88,Alavés,Espanyol,2.0,2.0,post
 401882780,2026-12-05 14:00:00,2026,87,90,Racing Santander,Deportivo,1.0,2.0,post
+401882779,2026-12-05 16:15:00,2026,101,1538,Rayo Vallecano,Levante,2.0,1.0,post
+401882777,2026-12-05 18:30:00,2026,102,89,Villarreal CF,Real Sociedad,3.0,1.0,post
+401882783,2026-12-05 21:00:00,2026,83,85,FC Barcelona,Celta de Vigo,4.0,1.0,post
+401882781,2026-12-06 14:00:00,2026,97,3751,CA Osasuna,Elche CF,2.0,0.0,post

@@ -1,8 +1,5 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,status_name,aplazado
-401874722,2026-12-05 17:00:00,2026,7853,3132,AGF,Randers FC,,,pre,STATUS_SCHEDULED,False
-401874733,2026-12-06 14:00:00,2026,572,607,FC Midtjylland,Silkeborg IF,,,pre,STATUS_SCHEDULED,False
-401874497,2026-12-06 14:00:00,2026,3101,7860,FC Nordsjælland,Lyngby Boldklub,,,pre,STATUS_SCHEDULED,False
-401874543,2026-12-06 16:00:00,2026,575,11550,Brøndby IF,Odense Boldklub,,,pre,STATUS_SCHEDULED,False
+401874543,2026-12-06 16:00:00,2026,575,11550,Brøndby IF,Odense Boldklub,,,pre,STATUS_FIRST_HALF,False
 401874560,2026-12-06 18:00:00,2026,3585,909,AC Horsens,F.C. København,,,pre,STATUS_SCHEDULED,False
 401874729,2026-12-07 19:00:00,2026,3153,8118,Viborg FF,Sønderjyske Fodbold,,,pre,STATUS_SCHEDULED,False
 401874737,2027-02-21 21:00:00,2026,909,3153,F.C. København,Viborg FF,,,pre,STATUS_SCHEDULED,False

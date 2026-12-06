@@ -1,7 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-401885379,2026-12-05 15:30:00,2026,3472,1929,Nacional,Benfica,,,pre,False
-401885377,2026-12-05 18:00:00,2026,12215,437,Santa Clara,Porto,,,pre,False
-401885382,2026-12-05 20:30:00,2026,2994,15784,Braga,Arouca,,,pre,False
 401885378,2026-12-06 15:30:00,2026,3822,21581,Rio Ave,Casa Pia,,,pre,False
 401885383,2026-12-06 15:30:00,2026,21610,3699,Estrela,Gil Vicente,,,pre,False
 401885381,2026-12-06 18:00:00,2026,12216,5309,Estoril,Vitoria de Guimaraes,,,pre,False

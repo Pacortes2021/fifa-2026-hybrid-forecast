@@ -1860,3 +1860,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401875532,2026-11-29 16:45:00,2026,2565,140,PEC Zwolle,AZ Alkmaar,1.0,1.0,post
 401875533,2026-11-29 20:00:00,2026,147,152,NEC,Twente,0.0,1.0,post
 401875522,2026-12-04 20:00:00,2026,3735,145,Telstar,Groningen,1.0,1.0,post
+401875521,2026-12-05 16:30:00,2026,156,142,Willem II,Feyenoord,1.0,0.0,post
+401875523,2026-12-05 18:45:00,2026,151,147,Sparta Rotterdam,NEC,0.0,3.0,post
+401875527,2026-12-05 20:00:00,2026,140,148,AZ Alkmaar,PSV,1.0,2.0,post
+401875526,2026-12-05 21:00:00,2026,143,2565,Fortuna Sittard,PEC Zwolle,0.0,0.0,post
+401875524,2026-12-06 12:15:00,2026,146,3736,Heerenveen,SC Cambuur,2.0,1.0,post

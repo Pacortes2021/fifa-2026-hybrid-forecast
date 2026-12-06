@@ -1,10 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-401884712,2026-12-05 15:30:00,2026,598,127,1. FC Union Berlin,Hamburg SV,,,pre,False
-401884716,2026-12-05 15:30:00,2026,131,268,Bayer Leverkusen,Borussia Mönchengladbach,,,pre,False
-401884713,2026-12-05 15:30:00,2026,3841,122,FC Augsburg,FC Cologne,,,pre,False
-401884717,2026-12-05 15:30:00,2026,11420,2950,RB Leipzig,Mainz,,,pre,False
-401884715,2026-12-05 15:30:00,2026,126,7911,SC Freiburg,TSG Hoffenheim,,,pre,False
-401884714,2026-12-05 18:30:00,2026,125,137,Eintracht Frankfurt,Werder Bremen,,,pre,False
 401884711,2026-12-06 15:30:00,2026,133,124,Schalke 04,Borussia Dortmund,,,pre,False
 401884710,2026-12-06 17:30:00,2026,10388,134,SV Elversberg,VfB Stuttgart,,,pre,False
 401884704,2026-12-11 20:30:00,2026,127,133,Hamburg SV,Schalke 04,,,pre,False

@@ -1428,3 +1428,4 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401896722,2026-11-29 17:30:00,2026,1010,5276,OFI Crete,Levadiakos,1,0,post,STATUS_FULL_TIME
 401896720,2026-11-29 19:00:00,2026,11553,435,Aris,Olympiacos,0,2,post,STATUS_FULL_TIME
 401896721,2026-11-29 21:00:00,2026,887,605,AEK Athens,PAOK,3,2,post,STATUS_FULL_TIME
+401896806,2026-12-06 15:00:00,2026,132429,5276,Kalamata,Levadiakos,3,1,post,STATUS_FULL_TIME

@@ -1545,3 +1545,7 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401850703,2026-11-29 20:30:00,2026,4129,6072,Everton,O'Higgins,2.0,2.0,post
 401850707,2026-11-29 20:30:00,2026,7427,4133,Ñublense,Cobresal,2.0,0.0,post
 401850701,2026-11-29 20:30:00,2026,10144,5362,Unión La Calera,Universidad de Concepción,2.0,1.0,post
+401850715,2026-12-05 18:00:00,2026,4137,4138,Deportes La Serena,Audax Italiano,0.0,0.0,post
+401850713,2026-12-05 18:00:00,2026,4422,4129,Palestino,Everton,0.0,3.0,post
+401850709,2026-12-05 18:00:00,2026,19195,8110,Deportes Limache,Deportes Concepción,1.0,0.0,post
+401850710,2026-12-05 18:00:00,2026,4134,7427,Huachipato,Ñublense,1.0,1.0,post

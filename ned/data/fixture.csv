@@ -1,12 +1,7 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-401875521,2026-12-05 16:30:00,2026,156,142,Willem II,Feyenoord,,,pre,False
-401875523,2026-12-05 18:45:00,2026,151,147,Sparta Rotterdam,NEC,,,pre,False
-401875527,2026-12-05 20:00:00,2026,140,148,AZ Alkmaar,PSV,,,pre,False
-401875526,2026-12-05 21:00:00,2026,143,2565,Fortuna Sittard,PEC Zwolle,,,pre,False
-401875524,2026-12-06 12:15:00,2026,146,3736,Heerenveen,SC Cambuur,,,pre,False
 401875528,2026-12-06 14:30:00,2026,139,153,Ajax,Utrecht,,,pre,False
 401875525,2026-12-06 14:30:00,2026,3706,152,Go Ahead Eagles,Twente,,,pre,False
-401875529,2026-12-06 16:45:00,2026,2726,2566,ADO Den Haag,Excelsior,,,pre,False
+401875529,2026-12-06 16:45:00,2026,2726,2566,ADO Den Haag,Excelsior,,,pre,True
 401875516,2026-12-12 16:30:00,2026,153,143,Utrecht,Fortuna Sittard,,,pre,False
 401875513,2026-12-12 18:45:00,2026,146,3706,Heerenveen,Go Ahead Eagles,,,pre,False
 401875515,2026-12-12 21:00:00,2026,2565,2566,PEC Zwolle,Excelsior,,,pre,False
