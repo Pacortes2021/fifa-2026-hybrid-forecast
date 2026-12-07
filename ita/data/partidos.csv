@@ -2277,3 +2277,6 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401875023,2026-12-05 18:00:00,2026,4057,110,Frosinone,Inter,4.0,4.0,post
 401874788,2026-12-05 20:45:00,2026,114,113,Napoli,Lecce,0.0,1.0,post
 401875017,2026-12-06 12:30:00,2026,3263,239,Genoa,Torino,2.0,2.0,post
+401875029,2026-12-06 15:00:00,2026,112,105,Lazio,Atalanta,2.0,2.0,post
+401875006,2026-12-06 18:00:00,2026,111,118,Juventus,Udinese,4.0,0.0,post
+401874995,2026-12-06 20:45:00,2026,103,115,AC Milan,Parma,1.0,0.0,post

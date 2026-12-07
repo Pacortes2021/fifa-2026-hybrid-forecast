@@ -1865,3 +1865,5 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401875527,2026-12-05 20:00:00,2026,140,148,AZ Alkmaar,PSV,1.0,2.0,post
 401875526,2026-12-05 21:00:00,2026,143,2565,Fortuna Sittard,PEC Zwolle,0.0,0.0,post
 401875524,2026-12-06 12:15:00,2026,146,3736,Heerenveen,SC Cambuur,2.0,1.0,post
+401875528,2026-12-06 14:30:00,2026,139,153,Ajax,Utrecht,4.0,0.0,post
+401875525,2026-12-06 14:30:00,2026,3706,152,Go Ahead Eagles,Twente,3.0,2.0,post

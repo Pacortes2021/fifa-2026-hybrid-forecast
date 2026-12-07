@@ -1,9 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,status_name,aplazado
-401843501,2026-12-06 14:30:00,2026,5002,620,Sarpsborg FK,SK Brann,,,pre,STATUS_SECOND_HALF,False
-401843499,2026-12-06 17:00:00,2026,5270,6750,Tromso,IK Start,,,pre,STATUS_SCHEDULED,False
-401843504,2026-12-06 17:00:00,2026,22165,3039,KFUM Oslo,Fredrikstad,,,pre,STATUS_SCHEDULED,False
-401843503,2026-12-06 17:00:00,2026,6672,987,Kristiansund BK,Lillestrom,,,pre,STATUS_SCHEDULED,False
-401843505,2026-12-06 19:15:00,2026,21380,3279,Hamarkameratene,Sandefjord,,,pre,STATUS_SCHEDULED,False
 401843511,2026-12-13 17:00:00,2026,438,22165,Rosenborg,KFUM Oslo,,,pre,STATUS_SCHEDULED,False
 401843512,2026-12-13 17:00:00,2026,3279,2791,Sandefjord,Vålerenga,,,pre,STATUS_SCHEDULED,False
 401843514,2026-12-13 17:00:00,2026,987,5270,Lillestrom,Tromso,,,pre,STATUS_SCHEDULED,False

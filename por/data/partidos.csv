@@ -1841,3 +1841,7 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401885379,2026-12-05 15:30:00,2026,3472,1929,Nacional,Benfica,0.0,4.0,post
 401885377,2026-12-05 18:00:00,2026,12215,437,Santa Clara,Porto,2.0,2.0,post
 401885382,2026-12-05 20:30:00,2026,2994,15784,Braga,Arouca,3.0,2.0,post
+401885378,2026-12-06 15:30:00,2026,3822,21581,Rio Ave,Casa Pia,2.0,2.0,post
+401885383,2026-12-06 15:30:00,2026,21610,3699,Estrela,Gil Vicente,1.0,0.0,post
+401885381,2026-12-06 18:00:00,2026,12216,5309,Estoril,Vitoria de Guimaraes,0.0,0.0,post
+401885380,2026-12-06 20:30:00,2026,12698,21607,Famalicao,Académico de Viseu,3.0,1.0,post

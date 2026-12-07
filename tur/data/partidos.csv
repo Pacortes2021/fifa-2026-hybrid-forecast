@@ -2143,3 +2143,4 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401888229,2026-12-06 13:30:00,2026,19267,995,Erzurum BB,Kocaelispor,2,2,post,STATUS_FULL_TIME
 401888233,2026-12-06 16:00:00,2026,996,20729,Genclerbirligi,Eyupspor,0,0,post,STATUS_FULL_TIME
 401888230,2026-12-06 16:00:00,2026,1895,11429,Besiktas,Samsunspor,6,2,post,STATUS_FULL_TIME
+401888366,2026-12-06 19:00:00,2026,997,132334,Trabzonspor,Corum FK,3,0,post,STATUS_FULL_TIME

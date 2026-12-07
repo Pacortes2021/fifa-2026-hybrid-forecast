@@ -730,8 +730,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 657619,2023-02-10 19:00:00,2023,231,20702,Puebla,Mazatlán FC,3.0,1.0,post
 657620,2023-02-10 21:10:00,2023,10125,15720,Tijuana,Atlético San Luis,1.0,0.0,post
 657621,2023-02-11 17:00:00,2023,227,229,América,Necaxa,2.0,1.0,post
-657623,2023-02-11 19:05:00,2023,232,233,Tigres UANL,Pumas UNAM,4.0,2.0,post
 657622,2023-02-11 19:05:00,2023,17851,225,FC Juárez,Santos Laguna,3.0,1.0,post
+657623,2023-02-11 19:05:00,2023,232,233,Tigres UANL,Pumas UNAM,4.0,2.0,post
 657624,2023-02-11 21:05:00,2023,234,219,Pachuca,Guadalajara,1.0,1.0,post
 657625,2023-02-12 12:00:00,2023,223,218,Toluca,Cruz Azul,3.0,1.0,post
 657626,2023-02-14 19:05:00,2023,228,231,León,Puebla,2.0,0.0,post
@@ -982,10 +982,10 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 670622,2023-10-31 19:00:00,2023,223,231,Toluca,Puebla,0.0,1.0,post
 670623,2023-10-31 21:10:00,2023,228,233,León,Pumas UNAM,1.0,1.0,post
 670624,2023-10-31 21:10:00,2023,220,229,Monterrey,Necaxa,3.0,0.0,post
-670625,2023-11-01 19:00:00,2023,216,234,Atlas,Pachuca,0.0,2.0,post
 670626,2023-11-01 19:00:00,2023,218,17851,Cruz Azul,FC Juárez,2.0,0.0,post
-670629,2023-11-01 21:00:00,2023,20702,225,Mazatlán FC,Santos Laguna,3.0,1.0,post
+670625,2023-11-01 19:00:00,2023,216,234,Atlas,Pachuca,0.0,2.0,post
 670628,2023-11-01 21:00:00,2023,15720,227,Atlético San Luis,América,0.0,1.0,post
+670629,2023-11-01 21:00:00,2023,20702,225,Mazatlán FC,Santos Laguna,3.0,1.0,post
 670627,2023-11-01 21:06:00,2023,10125,232,Tijuana,Tigres UANL,2.0,0.0,post
 670630,2023-11-03 21:00:00,2023,231,228,Puebla,León,5.0,4.0,post
 670631,2023-11-04 16:55:00,2023,232,15720,Tigres UANL,Atlético San Luis,2.0,2.0,post
@@ -1000,8 +1000,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 670639,2023-11-10 19:00:00,2023,216,229,Atlas,Necaxa,0.0,0.0,post
 670640,2023-11-10 19:06:00,2023,20702,223,Mazatlán FC,Toluca,1.0,0.0,post
 670641,2023-11-10 21:10:00,2023,10125,234,Tijuana,Pachuca,2.0,3.0,post
-670642,2023-11-11 17:00:00,2023,222,220,Querétaro,Monterrey,0.0,0.0,post
 670643,2023-11-11 17:00:00,2023,15720,225,Atlético San Luis,Santos Laguna,0.0,2.0,post
+670642,2023-11-11 17:00:00,2023,222,220,Querétaro,Monterrey,0.0,0.0,post
 670644,2023-11-11 19:00:00,2023,233,219,Pumas UNAM,Guadalajara,1.0,0.0,post
 670645,2023-11-11 21:10:00,2023,232,227,Tigres UANL,América,0.0,0.0,post
 670646,2023-11-12 18:00:00,2023,218,231,Cruz Azul,Puebla,1.0,2.0,post
@@ -1128,8 +1128,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 692350,2024-03-16 19:00:00,2024,232,20702,Tigres UANL,Mazatlán FC,5.0,1.0,post
 692349,2024-03-16 21:05:00,2024,219,227,Guadalajara,América,0.0,0.0,post
 692351,2024-03-17 17:00:00,2024,216,220,Atlas,Monterrey,1.0,2.0,post
-692352,2024-03-17 19:00:00,2024,15720,234,Atlético San Luis,Pachuca,2.0,1.0,post
 692347,2024-03-17 19:00:00,2024,223,233,Toluca,Pumas UNAM,3.0,0.0,post
+692352,2024-03-17 19:00:00,2024,15720,234,Atlético San Luis,Pachuca,2.0,1.0,post
 692303,2024-03-23 19:00:00,2024,17851,231,FC Juárez,Puebla,4.0,3.0,post
 692353,2024-03-29 19:00:00,2024,231,232,Puebla,Tigres UANL,2.0,3.0,post
 692355,2024-03-29 20:00:00,2024,227,15720,América,Atlético San Luis,2.0,1.0,post
@@ -1174,8 +1174,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 692394,2024-04-27 19:00:00,2024,223,218,Toluca,Cruz Azul,0.0,1.0,post
 692393,2024-04-27 19:10:00,2024,234,20702,Pachuca,Mazatlán FC,1.0,1.0,post
 692395,2024-04-27 21:10:00,2024,216,219,Atlas,Guadalajara,0.0,1.0,post
-692397,2024-04-28 18:00:00,2024,225,15720,Santos Laguna,Atlético San Luis,0.0,3.0,post
 692396,2024-04-28 18:00:00,2024,229,220,Necaxa,Monterrey,2.0,5.0,post
+692397,2024-04-28 18:00:00,2024,225,15720,Santos Laguna,Atlético San Luis,0.0,3.0,post
 702270,2024-05-02 19:00:00,2024,229,222,Necaxa,Querétaro,1.0,1.0,post
 702271,2024-05-02 21:15:00,2024,234,233,Pachuca,Pumas UNAM,0.0,0.0,post
 702334,2024-05-05 20:06:00,2024,234,229,Pachuca,Necaxa,2.0,1.0,post
@@ -1206,8 +1206,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 703531,2024-07-12 21:00:00,2024,20702,15720,Mazatlán FC,Atlético San Luis,2.0,2.0,post
 703532,2024-07-12 21:00:00,2024,10125,219,Tijuana,Guadalajara,4.0,2.0,post
 703533,2024-07-12 21:05:00,2024,216,232,Atlas,Tigres UANL,1.0,1.0,post
-703535,2024-07-13 17:00:00,2024,229,231,Necaxa,Puebla,4.0,1.0,post
 703534,2024-07-13 17:00:00,2024,228,234,León,Pachuca,0.0,0.0,post
+703535,2024-07-13 17:00:00,2024,229,231,Necaxa,Puebla,4.0,1.0,post
 703536,2024-07-13 19:10:00,2024,223,17851,Toluca,FC Juárez,3.0,2.0,post
 703537,2024-07-13 19:25:00,2024,225,233,Santos Laguna,Pumas UNAM,1.0,1.0,post
 703538,2024-07-13 21:10:00,2024,220,218,Monterrey,Cruz Azul,0.0,4.0,post
@@ -1223,8 +1223,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 703548,2024-07-19 19:00:00,2024,15720,10125,Atlético San Luis,Tijuana,1.0,1.0,post
 703549,2024-07-19 21:05:00,2024,231,216,Puebla,Atlas,1.0,2.0,post
 703550,2024-07-20 17:05:00,2024,219,20702,Guadalajara,Mazatlán FC,2.0,0.0,post
-703551,2024-07-20 19:00:00,2024,220,222,Monterrey,Querétaro,2.0,1.0,post
 703552,2024-07-20 19:00:00,2024,225,232,Santos Laguna,Tigres UANL,0.0,3.0,post
+703551,2024-07-20 19:00:00,2024,220,222,Monterrey,Querétaro,2.0,1.0,post
 703554,2024-07-20 21:05:00,2024,218,223,Cruz Azul,Toluca,1.0,1.0,post
 703553,2024-07-20 21:10:00,2024,17851,227,FC Juárez,América,1.0,2.0,post
 703555,2024-07-21 17:00:00,2024,233,234,Pumas UNAM,Pachuca,2.0,0.0,post
@@ -1237,8 +1237,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 703559,2024-08-23 21:05:00,2024,10125,220,Tijuana,Monterrey,2.0,2.0,post
 703560,2024-08-24 17:00:00,2024,229,17851,Necaxa,FC Juárez,3.0,0.0,post
 703563,2024-08-24 19:00:00,2024,232,219,Tigres UANL,Guadalajara,1.0,1.0,post
-703562,2024-08-24 19:00:00,2024,228,225,León,Santos Laguna,1.0,1.0,post
 703561,2024-08-24 19:00:00,2024,216,233,Atlas,Pumas UNAM,2.0,1.0,post
+703562,2024-08-24 19:00:00,2024,228,225,León,Santos Laguna,1.0,1.0,post
 703564,2024-08-24 21:05:00,2024,227,231,América,Puebla,0.0,1.0,post
 703565,2024-08-25 12:00:00,2024,223,15720,Toluca,Atlético San Luis,2.0,1.0,post
 703566,2024-08-30 19:00:00,2024,15720,216,Atlético San Luis,Atlas,2.0,1.0,post
@@ -1252,8 +1252,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 703574,2024-09-01 19:05:00,2024,225,229,Santos Laguna,Necaxa,3.0,2.0,post
 703575,2024-09-13 18:00:00,2024,231,222,Puebla,Querétaro,2.0,1.0,post
 703576,2024-09-13 19:00:00,2024,216,234,Atlas,Pachuca,2.0,0.0,post
-703578,2024-09-13 20:10:00,2024,232,15720,Tigres UANL,Atlético San Luis,1.0,0.0,post
 703577,2024-09-13 20:10:00,2024,17851,20702,FC Juárez,Mazatlán FC,1.0,0.0,post
+703578,2024-09-13 20:10:00,2024,232,15720,Tigres UANL,Atlético San Luis,1.0,0.0,post
 703579,2024-09-13 21:00:00,2024,229,233,Necaxa,Pumas UNAM,2.0,0.0,post
 703580,2024-09-14 16:45:00,2024,223,10125,Toluca,Tijuana,4.0,0.0,post
 703581,2024-09-14 18:50:00,2024,227,219,América,Guadalajara,1.0,0.0,post
@@ -1270,8 +1270,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 703593,2024-09-20 19:00:00,2024,216,222,Atlas,Querétaro,0.0,1.0,post
 703594,2024-09-20 19:00:00,2024,231,234,Puebla,Pachuca,2.0,3.0,post
 703595,2024-09-21 17:00:00,2024,228,15720,León,Atlético San Luis,1.0,0.0,post
-703597,2024-09-21 19:00:00,2024,229,227,Necaxa,América,1.0,1.0,post
 703596,2024-09-21 19:00:00,2024,220,20702,Monterrey,Mazatlán FC,0.0,0.0,post
+703597,2024-09-21 19:00:00,2024,229,227,Necaxa,América,1.0,1.0,post
 703598,2024-09-21 21:05:00,2024,218,219,Cruz Azul,Guadalajara,1.0,0.0,post
 703599,2024-09-22 17:00:00,2024,233,10125,Pumas UNAM,Tijuana,1.0,0.0,post
 703601,2024-09-22 19:05:00,2024,225,223,Santos Laguna,Toluca,2.0,0.0,post
@@ -1287,9 +1287,9 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 703610,2024-09-29 18:00:00,2024,227,233,América,Pumas UNAM,0.0,1.0,post
 703611,2024-10-04 20:00:00,2024,20702,222,Mazatlán FC,Querétaro,2.0,2.0,post
 703612,2024-10-04 21:00:00,2024,10125,234,Tijuana,Pachuca,2.0,1.0,post
+703614,2024-10-05 17:00:00,2024,232,231,Tigres UANL,Puebla,1.0,0.0,post
 703613,2024-10-05 17:00:00,2024,15720,220,Atlético San Luis,Monterrey,1.0,0.0,post
 703618,2024-10-05 17:00:00,2024,218,229,Cruz Azul,Necaxa,3.0,0.0,post
-703614,2024-10-05 17:00:00,2024,232,231,Tigres UANL,Puebla,1.0,0.0,post
 703617,2024-10-05 19:00:00,2024,223,233,Toluca,Pumas UNAM,1.0,1.0,post
 703615,2024-10-05 19:05:00,2024,219,216,Guadalajara,Atlas,2.0,3.0,post
 703616,2024-10-05 21:00:00,2024,228,227,León,América,1.0,1.0,post
@@ -1332,9 +1332,9 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 703656,2024-11-05 19:00:00,2024,228,20702,León,Mazatlán FC,0.0,0.0,post
 703659,2024-11-05 19:00:00,2024,225,219,Santos Laguna,Guadalajara,0.0,2.0,post
 703658,2024-11-05 21:05:00,2024,233,222,Pumas UNAM,Querétaro,2.0,0.0,post
+703660,2024-11-06 19:00:00,2024,227,234,América,Pachuca,2.0,1.0,post
 703661,2024-11-06 19:00:00,2024,229,15720,Necaxa,Atlético San Luis,1.0,1.0,post
 703662,2024-11-06 19:00:00,2024,232,223,Tigres UANL,Toluca,2.0,1.0,post
-703660,2024-11-06 19:00:00,2024,227,234,América,Pachuca,2.0,1.0,post
 703664,2024-11-06 21:05:00,2024,216,218,Atlas,Cruz Azul,2.0,2.0,post
 703663,2024-11-06 21:06:00,2024,17851,10125,FC Juárez,Tijuana,1.0,1.0,post
 703665,2024-11-08 19:00:00,2024,222,225,Querétaro,Santos Laguna,3.0,2.0,post
@@ -1383,8 +1383,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 725060,2025-01-24 19:00:00,2025,15720,229,Atlético San Luis,Necaxa,0.0,3.0,post
 725062,2025-01-24 21:00:00,2025,20702,223,Mazatlán FC,Toluca,2.0,1.0,post
 725061,2025-01-24 21:00:00,2025,10125,222,Tijuana,Querétaro,2.0,1.0,post
-725063,2025-01-25 17:00:00,2025,218,231,Cruz Azul,Puebla,1.0,1.0,post
 725064,2025-01-25 17:00:00,2025,228,17851,León,FC Juárez,1.0,0.0,post
+725063,2025-01-25 17:00:00,2025,218,231,Cruz Azul,Puebla,1.0,1.0,post
 725066,2025-01-25 19:05:00,2025,219,232,Guadalajara,Tigres UANL,1.0,1.0,post
 725067,2025-01-25 19:05:00,2025,225,227,Santos Laguna,América,1.0,4.0,post
 725065,2025-01-25 21:10:00,2025,220,234,Monterrey,Pachuca,2.0,3.0,post
@@ -1462,8 +1462,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 725139,2025-03-08 21:05:00,2025,219,227,Guadalajara,América,0.0,0.0,post
 725140,2025-03-09 17:00:00,2025,225,228,Santos Laguna,León,2.0,1.0,post
 725141,2025-03-09 21:00:00,2025,10125,216,Tijuana,Atlas,3.0,4.0,post
-725142,2025-03-14 19:00:00,2025,229,228,Necaxa,León,2.0,1.0,post
 725143,2025-03-14 19:00:00,2025,222,20702,Querétaro,Mazatlán FC,1.0,0.0,post
+725142,2025-03-14 19:00:00,2025,229,228,Necaxa,León,2.0,1.0,post
 725144,2025-03-14 21:05:00,2025,231,223,Puebla,Toluca,0.0,3.0,post
 725145,2025-03-15 17:00:00,2025,232,225,Tigres UANL,Santos Laguna,3.0,0.0,post
 725146,2025-03-15 19:00:00,2025,218,15720,Cruz Azul,Atlético San Luis,3.0,0.0,post
@@ -1492,8 +1492,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 725177,2025-04-10 20:05:00,2025,10125,15720,Tijuana,Atlético San Luis,2.0,1.0,post
 725169,2025-04-11 19:00:00,2025,229,234,Necaxa,Pachuca,3.0,5.0,post
 725170,2025-04-11 21:05:00,2025,20702,219,Mazatlán FC,Guadalajara,1.0,1.0,post
-725172,2025-04-12 17:00:00,2025,233,17851,Pumas UNAM,FC Juárez,0.0,0.0,post
 725171,2025-04-12 17:00:00,2025,228,231,León,Puebla,1.0,0.0,post
+725172,2025-04-12 17:00:00,2025,233,17851,Pumas UNAM,FC Juárez,0.0,0.0,post
 725174,2025-04-12 19:00:00,2025,232,220,Tigres UANL,Monterrey,2.0,1.0,post
 725173,2025-04-12 19:05:00,2025,216,223,Atlas,Toluca,2.0,3.0,post
 725175,2025-04-12 21:15:00,2025,227,218,América,Cruz Azul,0.0,0.0,post
@@ -1555,9 +1555,9 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 736633,2025-07-25 21:00:00,2025,10125,17851,Tijuana,FC Juárez,1.0,1.0,post
 736635,2025-07-26 17:00:00,2025,234,20702,Pachuca,Mazatlán FC,1.0,0.0,post
 736634,2025-07-26 17:07:00,2025,219,15720,Guadalajara,Atlético San Luis,4.0,3.0,post
+736636,2025-07-26 19:00:00,2025,218,228,Cruz Azul,León,4.0,1.0,post
 736639,2025-07-26 19:00:00,2025,220,216,Monterrey,Atlas,3.0,1.0,post
 736637,2025-07-26 19:00:00,2025,223,232,Toluca,Tigres UANL,3.0,4.0,post
-736636,2025-07-26 19:00:00,2025,218,228,Cruz Azul,León,4.0,1.0,post
 736638,2025-07-26 21:05:00,2025,229,227,Necaxa,América,1.0,1.0,post
 736640,2025-08-08 21:00:00,2025,232,231,Tigres UANL,Puebla,7.0,0.0,post
 736641,2025-08-09 19:00:00,2025,227,222,América,Querétaro,1.0,0.0,post
@@ -1571,9 +1571,9 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 736649,2025-08-15 19:00:00,2025,231,15720,Puebla,Atlético San Luis,0.0,2.0,post
 736650,2025-08-15 21:05:00,2025,229,228,Necaxa,León,0.0,1.0,post
 736652,2025-08-16 17:07:00,2025,219,17851,Guadalajara,FC Juárez,1.0,2.0,post
+736655,2025-08-16 19:00:00,2025,218,225,Cruz Azul,Santos Laguna,3.0,2.0,post
 736653,2025-08-16 19:00:00,2025,234,10125,Pachuca,Tijuana,0.0,2.0,post
 736654,2025-08-16 19:00:00,2025,232,227,Tigres UANL,América,1.0,3.0,post
-736655,2025-08-16 19:00:00,2025,218,225,Cruz Azul,Santos Laguna,3.0,2.0,post
 736651,2025-08-16 21:10:00,2025,223,233,Toluca,Pumas UNAM,1.0,1.0,post
 736656,2025-08-17 16:00:00,2025,222,216,Querétaro,Atlas,3.0,3.0,post
 736657,2025-08-17 18:00:00,2025,220,20702,Monterrey,Mazatlán FC,3.0,2.0,post
@@ -1586,8 +1586,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 736664,2025-08-23 21:05:00,2025,218,223,Cruz Azul,Toluca,1.0,0.0,post
 736665,2025-08-24 17:00:00,2025,233,231,Pumas UNAM,Puebla,0.0,0.0,post
 736666,2025-08-24 19:05:00,2025,216,227,Atlas,América,2.0,4.0,post
-736668,2025-08-29 19:00:00,2025,17851,20702,FC Juárez,Mazatlán FC,1.0,0.0,post
 736667,2025-08-29 19:00:00,2025,15720,223,Atlético San Luis,Toluca,1.0,3.0,post
+736668,2025-08-29 19:00:00,2025,17851,20702,FC Juárez,Mazatlán FC,1.0,0.0,post
 736669,2025-08-29 21:05:00,2025,231,220,Puebla,Monterrey,2.0,4.0,post
 736670,2025-08-30 17:00:00,2025,228,222,León,Querétaro,3.0,0.0,post
 736672,2025-08-30 19:00:00,2025,225,232,Santos Laguna,Tigres UANL,0.0,1.0,post
@@ -1605,8 +1605,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 736683,2025-09-14 17:00:00,2025,222,220,Querétaro,Monterrey,0.0,1.0,post
 736684,2025-09-14 19:00:00,2025,15720,10125,Atlético San Luis,Tijuana,1.0,1.0,post
 736685,2025-09-17 19:07:00,2025,219,232,Guadalajara,Tigres UANL,0.0,0.0,post
-736687,2025-09-19 19:00:00,2025,229,231,Necaxa,Puebla,1.0,0.0,post
 736686,2025-09-19 19:00:00,2025,218,17851,Cruz Azul,FC Juárez,3.0,2.0,post
+736687,2025-09-19 19:00:00,2025,229,231,Necaxa,Puebla,1.0,0.0,post
 736689,2025-09-19 21:00:00,2025,20702,216,Mazatlán FC,Atlas,1.0,1.0,post
 736688,2025-09-19 21:05:00,2025,10125,228,Tijuana,León,5.0,0.0,post
 736690,2025-09-20 17:00:00,2025,234,222,Pachuca,Querétaro,0.0,2.0,post
@@ -1621,8 +1621,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 736699,2025-09-24 18:00:00,2025,218,222,Cruz Azul,Querétaro,2.0,2.0,post
 736700,2025-09-24 19:00:00,2025,232,216,Tigres UANL,Atlas,2.0,0.0,post
 736701,2025-09-24 20:00:00,2025,223,220,Toluca,Monterrey,6.0,2.0,post
-736702,2025-09-24 21:00:00,2025,225,10125,Santos Laguna,Tijuana,1.0,0.0,post
 736703,2025-09-24 21:00:00,2025,15720,227,Atlético San Luis,América,0.0,1.0,post
+736702,2025-09-24 21:00:00,2025,225,10125,Santos Laguna,Tijuana,1.0,0.0,post
 736704,2025-09-26 19:00:00,2025,17851,228,FC Juárez,León,2.0,0.0,post
 736706,2025-09-27 17:00:00,2025,216,229,Atlas,Necaxa,3.0,2.0,post
 736707,2025-09-27 17:00:00,2025,234,15720,Pachuca,Atlético San Luis,2.0,1.0,post
@@ -1636,8 +1636,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 736715,2025-10-03 21:00:00,2025,20702,15720,Mazatlán FC,Atlético San Luis,2.0,1.0,post
 736714,2025-10-03 21:05:00,2025,216,17851,Atlas,FC Juárez,3.0,1.0,post
 736716,2025-10-04 17:00:00,2025,222,231,Querétaro,Puebla,3.0,1.0,post
-736718,2025-10-04 19:00:00,2025,232,218,Tigres UANL,Cruz Azul,1.0,1.0,post
 736717,2025-10-04 19:00:00,2025,228,223,León,Toluca,2.0,4.0,post
+736718,2025-10-04 19:00:00,2025,232,218,Tigres UANL,Cruz Azul,1.0,1.0,post
 736719,2025-10-04 21:05:00,2025,227,225,América,Santos Laguna,3.0,0.0,post
 736720,2025-10-05 19:00:00,2025,233,219,Pumas UNAM,Guadalajara,1.0,2.0,post
 736721,2025-10-05 21:05:00,2025,10125,220,Tijuana,Monterrey,2.0,2.0,post
@@ -1650,12 +1650,12 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 736728,2025-10-18 19:00:00,2025,220,233,Monterrey,Pumas UNAM,1.0,1.0,post
 736727,2025-10-18 19:07:00,2025,219,20702,Guadalajara,Mazatlán FC,2.0,0.0,post
 736729,2025-10-18 21:05:00,2025,218,227,Cruz Azul,América,2.0,1.0,post
-736732,2025-10-21 19:00:00,2025,229,218,Necaxa,Cruz Azul,1.0,1.0,post
 736731,2025-10-21 19:00:00,2025,227,231,América,Puebla,2.0,1.0,post
+736732,2025-10-21 19:00:00,2025,229,218,Necaxa,Cruz Azul,1.0,1.0,post
 736733,2025-10-21 21:00:00,2025,20702,225,Mazatlán FC,Santos Laguna,2.0,2.0,post
 736734,2025-10-21 21:05:00,2025,220,17851,Monterrey,FC Juárez,4.0,2.0,post
-736736,2025-10-22 19:00:00,2025,234,232,Pachuca,Tigres UANL,1.0,2.0,post
 736735,2025-10-22 19:00:00,2025,222,219,Querétaro,Guadalajara,1.0,0.0,post
+736736,2025-10-22 19:00:00,2025,234,232,Pachuca,Tigres UANL,1.0,2.0,post
 736738,2025-10-22 21:00:00,2025,216,228,Atlas,León,2.0,0.0,post
 736739,2025-10-22 21:00:00,2025,10125,223,Tijuana,Toluca,0.0,0.0,post
 736737,2025-10-22 21:05:00,2025,233,15720,Pumas UNAM,Atlético San Luis,0.0,1.0,post
@@ -1734,8 +1734,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401840843,2026-01-30 21:00:00,2026,233,225,Pumas UNAM,Santos Laguna,4.0,0.0,post
 401840844,2026-01-30 21:06:00,2026,17851,218,FC Juárez,Cruz Azul,3.0,4.0,post
 401840848,2026-01-31 16:00:00,2026,227,229,América,Necaxa,2.0,0.0,post
-401840845,2026-01-31 17:00:00,2026,216,20702,Atlas,Mazatlán FC,1.0,0.0,post
 401840850,2026-01-31 17:00:00,2026,15720,219,Atlético San Luis,Guadalajara,2.0,3.0,post
+401840845,2026-01-31 17:00:00,2026,216,20702,Atlas,Mazatlán FC,1.0,0.0,post
 401840847,2026-01-31 19:00:00,2026,220,10125,Monterrey,Tijuana,2.0,2.0,post
 401840846,2026-01-31 19:10:00,2026,228,232,León,Tigres UANL,1.0,2.0,post
 401840849,2026-02-01 17:00:00,2026,222,234,Querétaro,Pachuca,0.0,0.0,post
@@ -1750,8 +1750,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401840859,2026-02-07 21:10:00,2026,227,220,América,Monterrey,1.0,0.0,post
 401840860,2026-02-13 19:00:00,2026,231,233,Puebla,Pumas UNAM,2.0,3.0,post
 401840862,2026-02-13 21:05:00,2026,223,10125,Toluca,Tijuana,1.0,0.0,post
-401840863,2026-02-14 17:00:00,2026,15720,222,Atlético San Luis,Querétaro,3.0,0.0,post
 401840865,2026-02-14 17:00:00,2026,234,216,Pachuca,Atlas,3.0,1.0,post
+401840863,2026-02-14 17:00:00,2026,15720,222,Atlético San Luis,Querétaro,3.0,0.0,post
 401840864,2026-02-14 19:00:00,2026,220,228,Monterrey,León,1.0,0.0,post
 401840861,2026-02-14 19:06:00,2026,17851,229,FC Juárez,Necaxa,1.0,2.0,post
 401840866,2026-02-14 21:07:00,2026,219,227,Guadalajara,América,1.0,0.0,post
@@ -1780,8 +1780,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401840889,2026-03-03 21:10:00,2026,233,223,Pumas UNAM,Toluca,2.0,3.0,post
 401840891,2026-03-04 19:00:00,2026,220,222,Monterrey,Querétaro,4.0,0.0,post
 401840892,2026-03-04 19:00:00,2026,231,232,Puebla,Tigres UANL,3.0,1.0,post
-401840893,2026-03-04 21:00:00,2026,216,10125,Atlas,Tijuana,2.0,1.0,post
 401840894,2026-03-04 21:00:00,2026,227,17851,América,FC Juárez,1.0,2.0,post
+401840893,2026-03-04 21:00:00,2026,216,10125,Atlas,Tijuana,2.0,1.0,post
 401840895,2026-03-06 19:00:00,2026,20702,228,Mazatlán FC,León,4.0,2.0,post
 401840896,2026-03-06 21:00:00,2026,229,233,Necaxa,Pumas UNAM,0.0,1.0,post
 401840897,2026-03-07 17:00:00,2026,218,15720,Cruz Azul,Atlético San Luis,3.0,0.0,post
@@ -2034,3 +2034,4 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401931984,2026-12-02 20:00:00,2026,223,218,Toluca,Cruz Azul,2.0,1.0,post
 401931999,2026-12-03 21:00:00,2026,220,219,Monterrey,Guadalajara,0.0,0.0,post
 401931985,2026-12-05 21:00:00,2026,218,223,Cruz Azul,Toluca,2.0,0.0,post
+401931987,2026-12-06 20:07:00,2026,219,220,Guadalajara,Monterrey,1.0,1.0,post
