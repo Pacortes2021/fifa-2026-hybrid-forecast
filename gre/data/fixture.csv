@@ -1,5 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,status_name,aplazado
-401896715,2026-12-07 19:00:00,2026,11431,6790,Panetolikos,Atromitos,,,pre,STATUS_SECOND_HALF,False
 401896804,2026-12-12 17:00:00,2026,132429,11431,Kalamata,Panetolikos,,,pre,STATUS_SCHEDULED,False
 401896803,2026-12-12 17:30:00,2026,2575,11553,Iraklis,Aris,,,pre,STATUS_SCHEDULED,False
 401896710,2026-12-12 18:30:00,2026,5276,8354,Levadiakos,Asteras Tripoli,,,pre,STATUS_SCHEDULED,False

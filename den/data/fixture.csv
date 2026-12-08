@@ -1,5 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,status_name,aplazado
-401874729,2026-12-07 19:00:00,2026,3153,8118,Viborg FF,Sønderjyske Fodbold,,,pre,STATUS_IN_PROGRESS,False
 401874737,2027-02-21 21:00:00,2026,909,3153,F.C. København,Viborg FF,,,pre,STATUS_SCHEDULED,False
 401874568,2027-02-21 21:00:00,2026,572,11550,FC Midtjylland,Odense Boldklub,,,pre,STATUS_SCHEDULED,False
 401874535,2027-02-21 21:00:00,2026,3101,3585,FC Nordsjælland,AC Horsens,,,pre,STATUS_SCHEDULED,False

@@ -1,6 +1,6 @@
 event_id,fecha,temporada,stage,is_knockout,is_neutral,local_id,visita_id,local,visita,goles_local,goles_visita,estado,status_name,aplazado
-401915372,2026-12-08 18:45:00,2027,league-phase,0,0,102,21922,Villarreal,Sabah FK,,,pre,STATUS_SCHEDULED,False
-401915290,2026-12-08 18:45:00,2027,league-phase,0,0,510,142,Viking FK,Feyenoord,,,pre,STATUS_SCHEDULED,False
+401915372,2026-12-08 18:45:00,2027,league-phase,0,0,102,21922,Villarreal,Sabah FK,,,pre,STATUS_FIRST_HALF,False
+401915290,2026-12-08 18:45:00,2027,league-phase,0,0,510,142,Viking FK,Feyenoord,,,pre,STATUS_FIRST_HALF,False
 401915289,2026-12-08 21:00:00,2027,league-phase,0,0,887,432,AEK Athens,Galatasaray,,,pre,STATUS_SCHEDULED,False
 401915288,2026-12-08 21:00:00,2027,league-phase,0,0,104,2250,AS Roma,Sporting CP,,,pre,STATUS_SCHEDULED,False
 401915286,2026-12-08 21:00:00,2027,league-phase,0,0,362,160,Aston Villa,PSG,,,pre,STATUS_SCHEDULED,False

@@ -1433,3 +1433,4 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401896716,2026-12-06 17:30:00,2026,443,11553,Panathinaikos,Aris,2,0,post,STATUS_FULL_TIME
 401896805,2026-12-06 18:00:00,2026,1010,2575,OFI Crete,Iraklis,2,0,post,STATUS_FULL_TIME
 401896714,2026-12-06 19:30:00,2026,605,20043,PAOK,Volos NFC,2,0,post,STATUS_FULL_TIME
+401896715,2026-12-07 19:00:00,2026,11431,6790,Panetolikos,Atromitos,2,1,post,STATUS_FULL_TIME

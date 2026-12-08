@@ -1,5 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,status_name,aplazado
-401878317,2026-12-07 20:00:00,2026,258,257,Hibernian,Rangers,,,pre,STATUS_SCHEDULED,False
 401878313,2026-12-12 15:00:00,2026,264,250,Dundee United,St Mirren,,,pre,STATUS_SCHEDULED,False
 401878312,2026-12-12 15:00:00,2026,254,263,Falkirk,Aberdeen,,,pre,STATUS_SCHEDULED,False
 401878310,2026-12-12 15:00:00,2026,260,261,Kilmarnock,Dundee,,,pre,STATUS_SCHEDULED,False

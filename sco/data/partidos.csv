@@ -1172,3 +1172,4 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401878319,2026-12-05 15:00:00,2026,256,267,Celtic,St Johnstone,5,1,post,STATUS_FULL_TIME
 401878320,2026-12-05 15:00:00,2026,263,264,Aberdeen,Dundee United,1,2,post,STATUS_FULL_TIME
 401878315,2026-12-05 17:30:00,2026,250,262,St Mirren,Heart of Midlothian,0,5,post,STATUS_FULL_TIME
+401878317,2026-12-07 20:00:00,2026,258,257,Hibernian,Rangers,1,2,post,STATUS_FULL_TIME
