@@ -1,22 +1,11 @@
 event_id,fecha,temporada,stage,is_knockout,is_neutral,local_id,visita_id,local,visita,goles_local,goles_visita,estado,status_name,aplazado
-401915372,2026-12-08 18:45:00,2027,league-phase,0,0,102,21922,Villarreal,Sabah FK,,,pre,STATUS_FIRST_HALF,False
-401915290,2026-12-08 18:45:00,2027,league-phase,0,0,510,142,Viking FK,Feyenoord,,,pre,STATUS_FIRST_HALF,False
-401915289,2026-12-08 21:00:00,2027,league-phase,0,0,887,432,AEK Athens,Galatasaray,,,pre,STATUS_SCHEDULED,False
-401915288,2026-12-08 21:00:00,2027,league-phase,0,0,104,2250,AS Roma,Sporting CP,,,pre,STATUS_SCHEDULED,False
-401915286,2026-12-08 21:00:00,2027,league-phase,0,0,362,160,Aston Villa,PSG,,,pre,STATUS_SCHEDULED,False
-401915285,2026-12-08 21:00:00,2027,league-phase,0,0,83,382,FC Barcelona,Manchester City,,,pre,STATUS_SCHEDULED,False
-401915284,2026-12-08 21:00:00,2027,league-phase,0,0,132,494,Bayern Munich,Slavia Praga,,,pre,STATUS_SCHEDULED,False
-401915371,2026-12-08 21:00:00,2027,league-phase,0,0,360,11420,Manchester United,RB Leipzig,,,pre,STATUS_SCHEDULED,False
-401915287,2026-12-08 21:00:00,2027,league-phase,0,0,114,570,Napoli,Club Brugge,,,pre,STATUS_SCHEDULED,False
-401915283,2026-12-09 18:45:00,2027,league-phase,0,0,244,2572,Real Betis,Como,,,pre,STATUS_SCHEDULED,False
-401915282,2026-12-09 18:45:00,2027,league-phase,0,0,521,493,Slovan Bratislava,Shakhtar Donetsk,,,pre,STATUS_SCHEDULED,False
-401915366,2026-12-09 21:00:00,2027,league-phase,0,0,148,1068,PSV,Atletico Madrid,,,pre,STATUS_SCHEDULED,False
-401915365,2026-12-09 21:00:00,2027,league-phase,0,0,134,166,VfB Stuttgart,Lille,,,pre,STATUS_SCHEDULED,False
-401915370,2026-12-09 21:00:00,2027,league-phase,0,0,175,2980,Lens,Bodo/Glimt,,,pre,STATUS_SCHEDULED,False
-401915369,2026-12-09 21:00:00,2027,league-phase,0,0,364,437,Liverpool,Porto,,,pre,STATUS_SCHEDULED,False
-401915368,2026-12-09 21:00:00,2027,league-phase,0,0,124,110,Borussia Dortmund,Inter,,,pre,STATUS_SCHEDULED,False
-401915367,2026-12-09 21:00:00,2027,league-phase,0,0,359,86,Arsenal,Real Madrid,,,pre,STATUS_SCHEDULED,False
-401915281,2026-12-09 21:00:00,2027,league-phase,0,0,4411,436,LASK Linz,Fenerbahce,,,pre,STATUS_SCHEDULED,False
+401915366,2026-12-09 21:00:00,2027,league-phase,0,0,148,1068,PSV,Atletico Madrid,,,pre,STATUS_IN_PROGRESS,False
+401915365,2026-12-09 21:00:00,2027,league-phase,0,0,134,166,VfB Stuttgart,Lille,,,pre,STATUS_IN_PROGRESS,False
+401915370,2026-12-09 21:00:00,2027,league-phase,0,0,175,2980,Lens,Bodo/Glimt,,,pre,STATUS_FIRST_HALF,False
+401915369,2026-12-09 21:00:00,2027,league-phase,0,0,364,437,Liverpool,Porto,,,pre,STATUS_FIRST_HALF,False
+401915368,2026-12-09 21:00:00,2027,league-phase,0,0,124,110,Borussia Dortmund,Inter,,,pre,STATUS_FIRST_HALF,False
+401915367,2026-12-09 21:00:00,2027,league-phase,0,0,359,86,Arsenal,Real Madrid,,,pre,STATUS_FIRST_HALF,False
+401915281,2026-12-09 21:00:00,2027,league-phase,0,0,4411,436,LASK Linz,Fenerbahce,,,pre,STATUS_FIRST_HALF,False
 401915364,2027-01-19 18:45:00,2027,league-phase,0,0,2980,1068,Bodo/Glimt,Atletico Madrid,,,pre,STATUS_SCHEDULED,False
 401915363,2027-01-19 18:45:00,2027,league-phase,0,0,432,142,Galatasaray,Feyenoord,,,pre,STATUS_SCHEDULED,False
 401915359,2027-01-19 21:00:00,2027,league-phase,0,0,134,570,VfB Stuttgart,Club Brugge,,,pre,STATUS_SCHEDULED,False

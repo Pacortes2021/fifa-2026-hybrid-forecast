@@ -871,3 +871,14 @@ event_id,fecha,temporada,stage,is_knockout,is_neutral,local_id,visita_id,local,v
 401915374,2026-11-25 21:00:00,2027,league-phase,0,0,160,104,PSG,AS Roma,2,2,post,STATUS_FULL_TIME
 401915375,2026-11-25 21:00:00,2027,league-phase,0,0,493,436,Shakhtar Donetsk,Fenerbahce,0,1,post,STATUS_FULL_TIME
 401915373,2026-11-25 21:00:00,2027,league-phase,0,0,2250,360,Sporting CP,Manchester United,2,2,post,STATUS_FULL_TIME
+401915372,2026-12-08 18:45:00,2027,league-phase,0,0,102,21922,Villarreal,Sabah FK,4,2,post,STATUS_FULL_TIME
+401915290,2026-12-08 18:45:00,2027,league-phase,0,0,510,142,Viking FK,Feyenoord,3,2,post,STATUS_FULL_TIME
+401915289,2026-12-08 21:00:00,2027,league-phase,0,0,887,432,AEK Athens,Galatasaray,3,3,post,STATUS_FULL_TIME
+401915288,2026-12-08 21:00:00,2027,league-phase,0,0,104,2250,AS Roma,Sporting CP,0,0,post,STATUS_FULL_TIME
+401915286,2026-12-08 21:00:00,2027,league-phase,0,0,362,160,Aston Villa,PSG,1,1,post,STATUS_FULL_TIME
+401915285,2026-12-08 21:00:00,2027,league-phase,0,0,83,382,FC Barcelona,Manchester City,2,1,post,STATUS_FULL_TIME
+401915284,2026-12-08 21:00:00,2027,league-phase,0,0,132,494,Bayern Munich,Slavia Praga,3,5,post,STATUS_FULL_TIME
+401915371,2026-12-08 21:00:00,2027,league-phase,0,0,360,11420,Manchester United,RB Leipzig,1,1,post,STATUS_FULL_TIME
+401915287,2026-12-08 21:00:00,2027,league-phase,0,0,114,570,Napoli,Club Brugge,2,1,post,STATUS_FULL_TIME
+401915283,2026-12-09 18:45:00,2027,league-phase,0,0,244,2572,Real Betis,Como,0,0,post,STATUS_FULL_TIME
+401915282,2026-12-09 18:45:00,2027,league-phase,0,0,521,493,Slovan Bratislava,Shakhtar Donetsk,0,3,post,STATUS_FULL_TIME
