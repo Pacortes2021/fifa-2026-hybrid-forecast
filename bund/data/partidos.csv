@@ -1826,3 +1826,4 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401884714,2026-12-05 18:30:00,2026,125,137,Eintracht Frankfurt,Werder Bremen,2.0,1.0,post
 401884711,2026-12-06 15:30:00,2026,133,124,Schalke 04,Borussia Dortmund,0.0,1.0,post
 401884710,2026-12-06 17:30:00,2026,10388,134,SV Elversberg,VfB Stuttgart,5.0,2.0,post
+401884704,2026-12-11 20:30:00,2026,127,133,Hamburg SV,Schalke 04,1.0,3.0,post

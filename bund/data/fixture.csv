@@ -1,5 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-401884704,2026-12-11 20:30:00,2026,127,133,Hamburg SV,Schalke 04,,,pre,False
 401884708,2026-12-12 15:30:00,2026,134,598,VfB Stuttgart,1. FC Union Berlin,,,pre,False
 401884701,2026-12-12 15:30:00,2026,3307,10388,SC Paderborn 07,SV Elversberg,,,pre,False
 401884703,2026-12-12 15:30:00,2026,122,11420,FC Cologne,RB Leipzig,,,pre,False

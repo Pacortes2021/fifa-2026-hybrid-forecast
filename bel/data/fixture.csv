@@ -1,5 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-401878924,2026-12-11 20:45:00,2026,938,5579,Genk,OH Leuven,,,pre,False
 401878923,2026-12-12 16:00:00,2026,5786,22269,KV Kortrijk,Lommel SK,,,pre,False
 401878922,2026-12-12 18:15:00,2026,131235,17544,RAAL La Louvière,Antwerp,,,pre,False
 401878921,2026-12-12 20:45:00,2026,13450,3610,Waasland-Beveren,Cercle Brugge,,,pre,False
@@ -35,119 +34,119 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401878892,2027-01-17 16:00:00,2026,3610,938,Cercle Brugge,Genk,,,pre,False
 401878891,2027-01-17 18:30:00,2026,3616,3611,Charleroi,Gent,,,pre,False
 401878889,2027-01-17 19:15:00,2026,4691,5579,Zulte-Waregem,OH Leuven,,,pre,False
-401878884,2027-01-23 21:00:00,2026,5807,13450,Union Saint-Gilloise,Waasland-Beveren,,,pre,False
-401878880,2027-01-23 21:00:00,2026,559,606,Standard Liège,KVC Westerlo,,,pre,False
-401878883,2027-01-23 21:00:00,2026,938,4691,Genk,Zulte-Waregem,,,pre,False
-401878881,2027-01-23 21:00:00,2026,5579,936,OH Leuven,Sint-Truiden,,,pre,False
-401878888,2027-01-23 21:00:00,2026,3616,17544,Charleroi,Antwerp,,,pre,False
-401878882,2027-01-23 21:00:00,2026,5786,441,KV Kortrijk,Anderlecht,,,pre,False
-401878886,2027-01-23 21:00:00,2026,3611,3610,Gent,Cercle Brugge,,,pre,False
-401878887,2027-01-23 21:00:00,2026,570,131235,Club Brugge,RAAL La Louvière,,,pre,False
-401878885,2027-01-23 21:00:00,2026,7879,22269,KV Mechelen,Lommel SK,,,pre,False
-401878871,2027-01-30 21:00:00,2026,4691,5807,Zulte-Waregem,Union Saint-Gilloise,,,pre,False
-401878876,2027-01-30 21:00:00,2026,13450,5786,Waasland-Beveren,KV Kortrijk,,,pre,False
-401878872,2027-01-30 21:00:00,2026,936,7879,Sint-Truiden,KV Mechelen,,,pre,False
-401878877,2027-01-30 21:00:00,2026,131235,3616,RAAL La Louvière,Charleroi,,,pre,False
-401878878,2027-01-30 21:00:00,2026,22269,5579,Lommel SK,OH Leuven,,,pre,False
-401878879,2027-01-30 21:00:00,2026,3610,559,Cercle Brugge,Standard Liège,,,pre,False
-401878873,2027-01-30 21:00:00,2026,17544,570,Antwerp,Club Brugge,,,pre,False
-401878874,2027-01-30 21:00:00,2026,441,3611,Anderlecht,Gent,,,pre,False
-401878875,2027-01-30 21:00:00,2026,606,938,KVC Westerlo,Genk,,,pre,False
-401878869,2027-02-06 21:00:00,2026,3616,606,Charleroi,KVC Westerlo,,,pre,False
-401878866,2027-02-06 21:00:00,2026,4691,22269,Zulte-Waregem,Lommel SK,,,pre,False
-401878862,2027-02-06 21:00:00,2026,5807,936,Union Saint-Gilloise,Sint-Truiden,,,pre,False
-401878867,2027-02-06 21:00:00,2026,5579,441,OH Leuven,Anderlecht,,,pre,False
-401878864,2027-02-06 21:00:00,2026,938,17544,Genk,Antwerp,,,pre,False
-401878868,2027-02-06 21:00:00,2026,7879,3610,KV Mechelen,Cercle Brugge,,,pre,False
-401878863,2027-02-06 21:00:00,2026,5786,131235,KV Kortrijk,RAAL La Louvière,,,pre,False
-401878870,2027-02-06 21:00:00,2026,3611,13450,Gent,Waasland-Beveren,,,pre,False
-401878865,2027-02-06 21:00:00,2026,570,559,Club Brugge,Standard Liège,,,pre,False
-401878853,2027-02-13 21:00:00,2026,936,3611,Sint-Truiden,Gent,,,pre,False
-401878861,2027-02-13 21:00:00,2026,131235,5579,RAAL La Louvière,OH Leuven,,,pre,False
-401878859,2027-02-13 21:00:00,2026,22269,5807,Lommel SK,Union Saint-Gilloise,,,pre,False
-401878854,2027-02-13 21:00:00,2026,13450,938,Waasland-Beveren,Genk,,,pre,False
-401878860,2027-02-13 21:00:00,2026,3610,3616,Cercle Brugge,Charleroi,,,pre,False
-401878855,2027-02-13 21:00:00,2026,17544,5786,Antwerp,KV Kortrijk,,,pre,False
-401878856,2027-02-13 21:00:00,2026,441,7879,Anderlecht,KV Mechelen,,,pre,False
-401878857,2027-02-13 21:00:00,2026,606,570,KVC Westerlo,Club Brugge,,,pre,False
-401878858,2027-02-13 21:00:00,2026,559,4691,Standard Liège,Zulte-Waregem,,,pre,False
-401878844,2027-02-20 21:00:00,2026,4691,441,Zulte-Waregem,Anderlecht,,,pre,False
-401878851,2027-02-20 21:00:00,2026,570,22269,Club Brugge,Lommel SK,,,pre,False
-401878847,2027-02-20 21:00:00,2026,3611,131235,Gent,RAAL La Louvière,,,pre,False
-401878850,2027-02-20 21:00:00,2026,5786,938,KV Kortrijk,Genk,,,pre,False
-401878849,2027-02-20 21:00:00,2026,7879,13450,KV Mechelen,Waasland-Beveren,,,pre,False
-401878846,2027-02-20 21:00:00,2026,5579,17544,OH Leuven,Antwerp,,,pre,False
-401878852,2027-02-20 21:00:00,2026,3616,559,Charleroi,Standard Liège,,,pre,False
-401878845,2027-02-20 21:00:00,2026,936,3610,Sint-Truiden,Cercle Brugge,,,pre,False
-401878848,2027-02-20 21:00:00,2026,5807,606,Union Saint-Gilloise,KVC Westerlo,,,pre,False
-401878837,2027-02-27 21:00:00,2026,938,5807,Genk,Union Saint-Gilloise,,,pre,False
-401878843,2027-02-27 21:00:00,2026,13450,3616,Waasland-Beveren,Charleroi,,,pre,False
-401878836,2027-02-27 21:00:00,2026,131235,936,RAAL La Louvière,Sint-Truiden,,,pre,False
-401878840,2027-02-27 21:00:00,2026,22269,5786,Lommel SK,KV Kortrijk,,,pre,False
-401878835,2027-02-27 21:00:00,2026,559,3611,Standard Liège,Gent,,,pre,False
-401878841,2027-02-27 21:00:00,2026,3610,5579,Cercle Brugge,OH Leuven,,,pre,False
-401878842,2027-02-27 21:00:00,2026,17544,4691,Antwerp,Zulte-Waregem,,,pre,False
-401878838,2027-02-27 21:00:00,2026,441,570,Anderlecht,Club Brugge,,,pre,False
-401878839,2027-02-27 21:00:00,2026,606,7879,KVC Westerlo,KV Mechelen,,,pre,False
-401878826,2027-03-06 21:00:00,2026,4691,3610,Zulte-Waregem,Cercle Brugge,,,pre,False
-401878830,2027-03-06 21:00:00,2026,5807,559,Union Saint-Gilloise,Standard Liège,,,pre,False
-401878828,2027-03-06 21:00:00,2026,936,17544,Sint-Truiden,Antwerp,,,pre,False
-401878834,2027-03-06 21:00:00,2026,131235,22269,RAAL La Louvière,Lommel SK,,,pre,False
-401878829,2027-03-06 21:00:00,2026,5579,938,OH Leuven,Genk,,,pre,False
-401878831,2027-03-06 21:00:00,2026,7879,5786,KV Mechelen,KV Kortrijk,,,pre,False
-401878832,2027-03-06 21:00:00,2026,3611,3616,Gent,Charleroi,,,pre,False
-401878833,2027-03-06 21:00:00,2026,570,13450,Club Brugge,Waasland-Beveren,,,pre,False
-401878827,2027-03-06 21:00:00,2026,606,441,KVC Westerlo,Anderlecht,,,pre,False
-401878821,2027-03-13 21:00:00,2026,13450,606,Waasland-Beveren,KVC Westerlo,,,pre,False
-401878817,2027-03-13 21:00:00,2026,559,7879,Standard Liège,KV Mechelen,,,pre,False
-401878823,2027-03-13 21:00:00,2026,3616,570,Charleroi,Club Brugge,,,pre,False
-401878819,2027-03-13 21:00:00,2026,938,936,Genk,Sint-Truiden,,,pre,False
-401878825,2027-03-13 21:00:00,2026,3610,5807,Cercle Brugge,Union Saint-Gilloise,,,pre,False
-401878822,2027-03-13 21:00:00,2026,3611,4691,Gent,Zulte-Waregem,,,pre,False
-401878820,2027-03-13 21:00:00,2026,17544,131235,Antwerp,RAAL La Louvière,,,pre,False
-401878824,2027-03-13 21:00:00,2026,441,22269,Anderlecht,Lommel SK,,,pre,False
-401878818,2027-03-13 21:00:00,2026,5786,5579,KV Kortrijk,OH Leuven,,,pre,False
-401878812,2027-03-20 19:00:00,2026,4691,5786,Zulte-Waregem,KV Kortrijk,,,pre,False
-401878811,2027-03-20 19:00:00,2026,441,559,Anderlecht,Standard Liège,,,pre,False
-401878810,2027-03-20 19:00:00,2026,570,3611,Club Brugge,Gent,,,pre,False
-401878815,2027-03-20 19:00:00,2026,7879,3616,KV Mechelen,Charleroi,,,pre,False
-401878813,2027-03-20 19:00:00,2026,606,3610,KVC Westerlo,Cercle Brugge,,,pre,False
-401878814,2027-03-20 19:00:00,2026,22269,17544,Lommel SK,Antwerp,,,pre,False
-401878809,2027-03-20 19:00:00,2026,5579,5807,OH Leuven,Union Saint-Gilloise,,,pre,False
-401878808,2027-03-20 19:00:00,2026,131235,938,RAAL La Louvière,Genk,,,pre,False
-401878816,2027-03-20 19:00:00,2026,936,13450,Sint-Truiden,Waasland-Beveren,,,pre,False
-401878799,2027-04-03 20:00:00,2026,5807,7879,Union Saint-Gilloise,KV Mechelen,,,pre,False
-401878803,2027-04-03 20:00:00,2026,559,936,Standard Liège,Sint-Truiden,,,pre,False
+401878885,2027-01-22 20:45:00,2026,7879,22269,KV Mechelen,Lommel SK,,,pre,False
+401878881,2027-01-23 16:00:00,2026,5579,936,OH Leuven,Sint-Truiden,,,pre,False
+401878888,2027-01-23 18:15:00,2026,3616,17544,Charleroi,Antwerp,,,pre,False
+401878886,2027-01-23 20:45:00,2026,3611,3610,Gent,Cercle Brugge,,,pre,False
+401878880,2027-01-24 13:30:00,2026,559,606,Standard Liège,KVC Westerlo,,,pre,False
+401878884,2027-01-24 16:00:00,2026,5807,13450,Union Saint-Gilloise,Waasland-Beveren,,,pre,False
+401878882,2027-01-24 18:30:00,2026,5786,441,KV Kortrijk,Anderlecht,,,pre,False
+401878883,2027-01-24 19:15:00,2026,938,4691,Genk,Zulte-Waregem,,,pre,False
+401878879,2027-01-29 20:45:00,2026,3610,559,Cercle Brugge,Standard Liège,,,pre,False
+401878877,2027-01-30 16:00:00,2026,131235,3616,RAAL La Louvière,Charleroi,,,pre,False
+401878878,2027-01-30 18:15:00,2026,22269,5579,Lommel SK,OH Leuven,,,pre,False
+401878875,2027-01-30 20:45:00,2026,606,938,KVC Westerlo,Genk,,,pre,False
+401878876,2027-01-30 20:45:00,2026,13450,5786,Waasland-Beveren,KV Kortrijk,,,pre,False
+401878873,2027-01-31 13:30:00,2026,17544,570,Antwerp,Club Brugge,,,pre,False
+401878871,2027-01-31 16:00:00,2026,4691,5807,Zulte-Waregem,Union Saint-Gilloise,,,pre,False
+401878874,2027-01-31 18:30:00,2026,441,3611,Anderlecht,Gent,,,pre,False
+401878872,2027-01-31 19:15:00,2026,936,7879,Sint-Truiden,KV Mechelen,,,pre,False
+401878865,2027-02-05 20:45:00,2026,570,559,Club Brugge,Standard Liège,,,pre,False
+401878869,2027-02-06 16:00:00,2026,3616,606,Charleroi,KVC Westerlo,,,pre,False
+401878863,2027-02-06 18:15:00,2026,5786,131235,KV Kortrijk,RAAL La Louvière,,,pre,False
+401878870,2027-02-06 20:45:00,2026,3611,13450,Gent,Waasland-Beveren,,,pre,False
+401878868,2027-02-06 20:45:00,2026,7879,3610,KV Mechelen,Cercle Brugge,,,pre,False
+401878864,2027-02-07 13:30:00,2026,938,17544,Genk,Antwerp,,,pre,False
+401878862,2027-02-07 16:00:00,2026,5807,936,Union Saint-Gilloise,Sint-Truiden,,,pre,False
+401878867,2027-02-07 18:30:00,2026,5579,441,OH Leuven,Anderlecht,,,pre,False
+401878866,2027-02-07 19:15:00,2026,4691,22269,Zulte-Waregem,Lommel SK,,,pre,False
+401878887,2027-02-09 20:30:00,2026,570,131235,Club Brugge,RAAL La Louvière,,,pre,False
+401878858,2027-02-12 20:45:00,2026,559,4691,Standard Liège,Zulte-Waregem,,,pre,False
+401878857,2027-02-13 16:00:00,2026,606,570,KVC Westerlo,Club Brugge,,,pre,False
+401878860,2027-02-13 18:15:00,2026,3610,3616,Cercle Brugge,Charleroi,,,pre,False
+401878861,2027-02-13 20:45:00,2026,131235,5579,RAAL La Louvière,OH Leuven,,,pre,False
+401878853,2027-02-13 20:45:00,2026,936,3611,Sint-Truiden,Gent,,,pre,False
+401878859,2027-02-14 13:30:00,2026,22269,5807,Lommel SK,Union Saint-Gilloise,,,pre,False
+401878854,2027-02-14 16:00:00,2026,13450,938,Waasland-Beveren,Genk,,,pre,False
+401878856,2027-02-14 18:30:00,2026,441,7879,Anderlecht,KV Mechelen,,,pre,False
+401878855,2027-02-14 19:15:00,2026,17544,5786,Antwerp,KV Kortrijk,,,pre,False
+401878846,2027-02-19 20:45:00,2026,5579,17544,OH Leuven,Antwerp,,,pre,False
+401878849,2027-02-20 16:00:00,2026,7879,13450,KV Mechelen,Waasland-Beveren,,,pre,False
+401878851,2027-02-20 18:15:00,2026,570,22269,Club Brugge,Lommel SK,,,pre,False
+401878850,2027-02-20 20:45:00,2026,5786,938,KV Kortrijk,Genk,,,pre,False
+401878852,2027-02-20 20:45:00,2026,3616,559,Charleroi,Standard Liège,,,pre,False
+401878848,2027-02-21 13:30:00,2026,5807,606,Union Saint-Gilloise,KVC Westerlo,,,pre,False
+401878847,2027-02-21 16:00:00,2026,3611,131235,Gent,RAAL La Louvière,,,pre,False
+401878844,2027-02-21 18:30:00,2026,4691,441,Zulte-Waregem,Anderlecht,,,pre,False
+401878845,2027-02-21 19:15:00,2026,936,3610,Sint-Truiden,Cercle Brugge,,,pre,False
+401878843,2027-02-26 20:45:00,2026,13450,3616,Waasland-Beveren,Charleroi,,,pre,False
+401878840,2027-02-27 16:00:00,2026,22269,5786,Lommel SK,KV Kortrijk,,,pre,False
+401878841,2027-02-27 18:15:00,2026,3610,5579,Cercle Brugge,OH Leuven,,,pre,False
+401878842,2027-02-27 20:45:00,2026,17544,4691,Antwerp,Zulte-Waregem,,,pre,False
+401878839,2027-02-27 20:45:00,2026,606,7879,KVC Westerlo,KV Mechelen,,,pre,False
+401878837,2027-02-28 13:30:00,2026,938,5807,Genk,Union Saint-Gilloise,,,pre,False
+401878835,2027-02-28 16:00:00,2026,559,3611,Standard Liège,Gent,,,pre,False
+401878838,2027-02-28 18:30:00,2026,441,570,Anderlecht,Club Brugge,,,pre,False
+401878836,2027-02-28 19:15:00,2026,131235,936,RAAL La Louvière,Sint-Truiden,,,pre,False
+401878828,2027-03-05 20:45:00,2026,936,17544,Sint-Truiden,Antwerp,,,pre,False
+401878833,2027-03-06 16:00:00,2026,570,13450,Club Brugge,Waasland-Beveren,,,pre,False
+401878831,2027-03-06 18:15:00,2026,7879,5786,KV Mechelen,KV Kortrijk,,,pre,False
+401878827,2027-03-06 20:45:00,2026,606,441,KVC Westerlo,Anderlecht,,,pre,False
+401878834,2027-03-06 20:45:00,2026,131235,22269,RAAL La Louvière,Lommel SK,,,pre,False
+401878832,2027-03-07 13:30:00,2026,3611,3616,Gent,Charleroi,,,pre,False
+401878829,2027-03-07 16:00:00,2026,5579,938,OH Leuven,Genk,,,pre,False
+401878830,2027-03-07 18:30:00,2026,5807,559,Union Saint-Gilloise,Standard Liège,,,pre,False
+401878826,2027-03-07 19:15:00,2026,4691,3610,Zulte-Waregem,Cercle Brugge,,,pre,False
+401878817,2027-03-12 20:45:00,2026,559,7879,Standard Liège,KV Mechelen,,,pre,False
+401878818,2027-03-13 16:00:00,2026,5786,5579,KV Kortrijk,OH Leuven,,,pre,False
+401878823,2027-03-13 18:15:00,2026,3616,570,Charleroi,Club Brugge,,,pre,False
+401878820,2027-03-13 20:45:00,2026,17544,131235,Antwerp,RAAL La Louvière,,,pre,False
+401878821,2027-03-13 20:45:00,2026,13450,606,Waasland-Beveren,KVC Westerlo,,,pre,False
+401878819,2027-03-14 13:30:00,2026,938,936,Genk,Sint-Truiden,,,pre,False
+401878825,2027-03-14 16:00:00,2026,3610,5807,Cercle Brugge,Union Saint-Gilloise,,,pre,False
+401878824,2027-03-14 18:30:00,2026,441,22269,Anderlecht,Lommel SK,,,pre,False
+401878822,2027-03-14 19:15:00,2026,3611,4691,Gent,Zulte-Waregem,,,pre,False
+401878813,2027-03-19 20:45:00,2026,606,3610,KVC Westerlo,Cercle Brugge,,,pre,False
+401878815,2027-03-20 16:00:00,2026,7879,3616,KV Mechelen,Charleroi,,,pre,False
+401878812,2027-03-20 18:15:00,2026,4691,5786,Zulte-Waregem,KV Kortrijk,,,pre,False
+401878814,2027-03-20 20:45:00,2026,22269,17544,Lommel SK,Antwerp,,,pre,False
+401878808,2027-03-20 20:45:00,2026,131235,938,RAAL La Louvière,Genk,,,pre,False
+401878810,2027-03-21 13:30:00,2026,570,3611,Club Brugge,Gent,,,pre,False
+401878809,2027-03-21 16:00:00,2026,5579,5807,OH Leuven,Union Saint-Gilloise,,,pre,False
+401878811,2027-03-21 18:30:00,2026,441,559,Anderlecht,Standard Liège,,,pre,False
+401878816,2027-03-21 19:15:00,2026,936,13450,Sint-Truiden,Waasland-Beveren,,,pre,False
 401878804,2027-04-03 20:00:00,2026,13450,17544,Waasland-Beveren,Antwerp,,,pre,False
+401878803,2027-04-03 20:00:00,2026,559,936,Standard Liège,Sint-Truiden,,,pre,False
 401878806,2027-04-03 20:00:00,2026,3616,22269,Charleroi,Lommel SK,,,pre,False
-401878800,2027-04-03 20:00:00,2026,5579,4691,OH Leuven,Zulte-Waregem,,,pre,False
 401878802,2027-04-03 20:00:00,2026,938,441,Genk,Anderlecht,,,pre,False
+401878799,2027-04-03 20:00:00,2026,5807,7879,Union Saint-Gilloise,KV Mechelen,,,pre,False
 401878805,2027-04-03 20:00:00,2026,5786,570,KV Kortrijk,Club Brugge,,,pre,False
-401878801,2027-04-03 20:00:00,2026,3611,606,Gent,KVC Westerlo,,,pre,False
 401878807,2027-04-03 20:00:00,2026,3610,131235,Cercle Brugge,RAAL La Louvière,,,pre,False
-401878791,2027-04-10 20:00:00,2026,131235,5807,RAAL La Louvière,Union Saint-Gilloise,,,pre,False
-401878795,2027-04-10 20:00:00,2026,22269,938,Lommel SK,Genk,,,pre,False
-401878796,2027-04-10 20:00:00,2026,7879,3611,KV Mechelen,Gent,,,pre,False
-401878790,2027-04-10 20:00:00,2026,4691,606,Zulte-Waregem,KVC Westerlo,,,pre,False
-401878797,2027-04-10 20:00:00,2026,570,5579,Club Brugge,OH Leuven,,,pre,False
-401878792,2027-04-10 20:00:00,2026,17544,3610,Antwerp,Cercle Brugge,,,pre,False
+401878800,2027-04-03 20:00:00,2026,5579,4691,OH Leuven,Zulte-Waregem,,,pre,False
+401878801,2027-04-03 20:00:00,2026,3611,606,Gent,KVC Westerlo,,,pre,False
 401878793,2027-04-10 20:00:00,2026,441,13450,Anderlecht,Waasland-Beveren,,,pre,False
+401878792,2027-04-10 20:00:00,2026,17544,3610,Antwerp,Cercle Brugge,,,pre,False
+401878797,2027-04-10 20:00:00,2026,570,5579,Club Brugge,OH Leuven,,,pre,False
 401878798,2027-04-10 20:00:00,2026,5786,559,KV Kortrijk,Standard Liège,,,pre,False
+401878795,2027-04-10 20:00:00,2026,22269,938,Lommel SK,Genk,,,pre,False
+401878791,2027-04-10 20:00:00,2026,131235,5807,RAAL La Louvière,Union Saint-Gilloise,,,pre,False
 401878794,2027-04-10 20:00:00,2026,936,3616,Sint-Truiden,Charleroi,,,pre,False
-401878787,2027-04-17 20:00:00,2026,13450,4691,Waasland-Beveren,Zulte-Waregem,,,pre,False
-401878789,2027-04-17 20:00:00,2026,3610,5786,Cercle Brugge,KV Kortrijk,,,pre,False
-401878783,2027-04-17 20:00:00,2026,3611,22269,Gent,Lommel SK,,,pre,False
-401878782,2027-04-17 20:00:00,2026,7879,131235,KV Mechelen,RAAL La Louvière,,,pre,False
-401878785,2027-04-17 20:00:00,2026,606,936,KVC Westerlo,Sint-Truiden,,,pre,False
-401878784,2027-04-17 20:00:00,2026,938,570,Genk,Club Brugge,,,pre,False
+401878790,2027-04-10 20:00:00,2026,4691,606,Zulte-Waregem,KVC Westerlo,,,pre,False
+401878796,2027-04-10 20:00:00,2026,7879,3611,KV Mechelen,Gent,,,pre,False
 401878788,2027-04-17 20:00:00,2026,3616,441,Charleroi,Anderlecht,,,pre,False
-401878786,2027-04-17 20:00:00,2026,559,5579,Standard Liège,OH Leuven,,,pre,False
 401878226,2027-04-17 20:00:00,2026,5807,17544,Union Saint-Gilloise,Antwerp,,,pre,False
-401878222,2027-04-24 20:00:00,2026,938,3616,Genk,Charleroi,,,pre,False
+401878786,2027-04-17 20:00:00,2026,559,5579,Standard Liège,OH Leuven,,,pre,False
+401878787,2027-04-17 20:00:00,2026,13450,4691,Waasland-Beveren,Zulte-Waregem,,,pre,False
+401878784,2027-04-17 20:00:00,2026,938,570,Genk,Club Brugge,,,pre,False
+401878782,2027-04-17 20:00:00,2026,7879,131235,KV Mechelen,RAAL La Louvière,,,pre,False
+401878783,2027-04-17 20:00:00,2026,3611,22269,Gent,Lommel SK,,,pre,False
+401878789,2027-04-17 20:00:00,2026,3610,5786,Cercle Brugge,KV Kortrijk,,,pre,False
+401878785,2027-04-17 20:00:00,2026,606,936,KVC Westerlo,Sint-Truiden,,,pre,False
 401878217,2027-04-24 20:00:00,2026,4691,7879,Zulte-Waregem,KV Mechelen,,,pre,False
+401878222,2027-04-24 20:00:00,2026,938,3616,Genk,Charleroi,,,pre,False
+401878221,2027-04-24 20:00:00,2026,131235,559,RAAL La Louvière,Standard Liège,,,pre,False
 401878218,2027-04-24 20:00:00,2026,5579,13450,OH Leuven,Waasland-Beveren,,,pre,False
 401878219,2027-04-24 20:00:00,2026,22269,936,Lommel SK,Sint-Truiden,,,pre,False
-401878221,2027-04-24 20:00:00,2026,131235,559,RAAL La Louvière,Standard Liège,,,pre,False
 401878223,2027-04-24 20:00:00,2026,570,5807,Club Brugge,Union Saint-Gilloise,,,pre,False
 401878224,2027-04-24 20:00:00,2026,17544,3611,Antwerp,Gent,,,pre,False
 401878220,2027-04-24 20:00:00,2026,441,3610,Anderlecht,Cercle Brugge,,,pre,False
@@ -156,35 +155,35 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401878212,2027-05-01 20:00:00,2026,5807,5786,Union Saint-Gilloise,KV Kortrijk,,,pre,False
 401878209,2027-05-01 20:00:00,2026,559,22269,Standard Liège,Lommel SK,,,pre,False
 401878213,2027-05-01 20:00:00,2026,936,441,Sint-Truiden,Anderlecht,,,pre,False
-401878215,2027-05-01 20:00:00,2026,3616,4691,Charleroi,Zulte-Waregem,,,pre,False
 401878216,2027-05-01 20:00:00,2026,7879,17544,KV Mechelen,Antwerp,,,pre,False
+401878208,2027-05-01 20:00:00,2026,606,5579,KVC Westerlo,OH Leuven,,,pre,False
 401878210,2027-05-01 20:00:00,2026,3611,938,Gent,Genk,,,pre,False
 401878211,2027-05-01 20:00:00,2026,3610,570,Cercle Brugge,Club Brugge,,,pre,False
-401878208,2027-05-01 20:00:00,2026,606,5579,KVC Westerlo,OH Leuven,,,pre,False
+401878215,2027-05-01 20:00:00,2026,3616,4691,Charleroi,Zulte-Waregem,,,pre,False
 401878207,2027-05-08 20:00:00,2026,4691,936,Zulte-Waregem,Sint-Truiden,,,pre,False
 401878205,2027-05-08 20:00:00,2026,938,3610,Genk,Cercle Brugge,,,pre,False
 401878199,2027-05-08 20:00:00,2026,131235,606,RAAL La Louvière,KVC Westerlo,,,pre,False
 401878203,2027-05-08 20:00:00,2026,5579,3616,OH Leuven,Charleroi,,,pre,False
+401878204,2027-05-08 20:00:00,2026,22269,13450,Lommel SK,Waasland-Beveren,,,pre,False
 401878206,2027-05-08 20:00:00,2026,570,7879,Club Brugge,KV Mechelen,,,pre,False
-401878200,2027-05-08 20:00:00,2026,5786,3611,KV Kortrijk,Gent,,,pre,False
 401878201,2027-05-08 20:00:00,2026,17544,559,Antwerp,Standard Liège,,,pre,False
 401878202,2027-05-08 20:00:00,2026,441,5807,Anderlecht,Union Saint-Gilloise,,,pre,False
-401878204,2027-05-08 20:00:00,2026,22269,13450,Lommel SK,Waasland-Beveren,,,pre,False
+401878200,2027-05-08 20:00:00,2026,5786,3611,KV Kortrijk,Gent,,,pre,False
+401878194,2027-05-15 20:00:00,2026,4691,131235,Zulte-Waregem,RAAL La Louvière,,,pre,False
 401878191,2027-05-15 20:00:00,2026,559,938,Standard Liège,Genk,,,pre,False
-401878193,2027-05-15 20:00:00,2026,441,17544,Anderlecht,Antwerp,,,pre,False
-401878192,2027-05-15 20:00:00,2026,3610,13450,Cercle Brugge,Waasland-Beveren,,,pre,False
+401878190,2027-05-15 20:00:00,2026,936,570,Sint-Truiden,Club Brugge,,,pre,False
+401878197,2027-05-15 20:00:00,2026,3616,5786,Charleroi,KV Kortrijk,,,pre,False
 401878196,2027-05-15 20:00:00,2026,3611,5807,Gent,Union Saint-Gilloise,,,pre,False
 401878198,2027-05-15 20:00:00,2026,7879,5579,KV Mechelen,OH Leuven,,,pre,False
+401878192,2027-05-15 20:00:00,2026,3610,13450,Cercle Brugge,Waasland-Beveren,,,pre,False
+401878193,2027-05-15 20:00:00,2026,441,17544,Anderlecht,Antwerp,,,pre,False
 401878195,2027-05-15 20:00:00,2026,606,22269,KVC Westerlo,Lommel SK,,,pre,False
-401878197,2027-05-15 20:00:00,2026,3616,5786,Charleroi,KV Kortrijk,,,pre,False
-401878190,2027-05-15 20:00:00,2026,936,570,Sint-Truiden,Club Brugge,,,pre,False
-401878194,2027-05-15 20:00:00,2026,4691,131235,Zulte-Waregem,RAAL La Louvière,,,pre,False
+401878181,2027-05-22 20:00:00,2026,5807,3616,Union Saint-Gilloise,Charleroi,,,pre,False
+401878189,2027-05-22 20:00:00,2026,17544,606,Antwerp,KVC Westerlo,,,pre,False
+401878188,2027-05-22 20:00:00,2026,570,4691,Club Brugge,Zulte-Waregem,,,pre,False
+401878186,2027-05-22 20:00:00,2026,5786,936,KV Kortrijk,Sint-Truiden,,,pre,False
+401878185,2027-05-22 20:00:00,2026,22269,3610,Lommel SK,Cercle Brugge,,,pre,False
+401878184,2027-05-22 20:00:00,2026,5579,3611,OH Leuven,Gent,,,pre,False
 401878183,2027-05-22 20:00:00,2026,131235,441,RAAL La Louvière,Anderlecht,,,pre,False
 401878187,2027-05-22 20:00:00,2026,938,7879,Genk,KV Mechelen,,,pre,False
-401878184,2027-05-22 20:00:00,2026,5579,3611,OH Leuven,Gent,,,pre,False
-401878181,2027-05-22 20:00:00,2026,5807,3616,Union Saint-Gilloise,Charleroi,,,pre,False
-401878186,2027-05-22 20:00:00,2026,5786,936,KV Kortrijk,Sint-Truiden,,,pre,False
-401878188,2027-05-22 20:00:00,2026,570,4691,Club Brugge,Zulte-Waregem,,,pre,False
-401878189,2027-05-22 20:00:00,2026,17544,606,Antwerp,KVC Westerlo,,,pre,False
-401878185,2027-05-22 20:00:00,2026,22269,3610,Lommel SK,Cercle Brugge,,,pre,False
 401878182,2027-05-22 20:00:00,2026,13450,559,Waasland-Beveren,Standard Liège,,,pre,False

@@ -2005,3 +2005,4 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401876377,2026-12-06 15:00:00,2026,170,167,Troyes,Lyon,1.0,2.0,post
 401876380,2026-12-06 17:15:00,2026,169,6997,Rennes,Brest,4.0,3.0,post
 401876383,2026-12-06 20:45:00,2026,176,2502,Marseille,Nice,1.0,0.0,post
+401876375,2026-12-11 20:45:00,2026,172,179,Auxerre,Toulouse,1.0,1.0,post
