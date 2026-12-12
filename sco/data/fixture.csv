@@ -1,7 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,status_name,aplazado
-401878313,2026-12-12 15:00:00,2026,264,250,Dundee United,St Mirren,,,pre,STATUS_SCHEDULED,False
-401878312,2026-12-12 15:00:00,2026,254,263,Falkirk,Aberdeen,,,pre,STATUS_SCHEDULED,False
-401878310,2026-12-12 15:00:00,2026,260,261,Kilmarnock,Dundee,,,pre,STATUS_SCHEDULED,False
 401878311,2026-12-13 15:00:00,2026,262,266,Heart of Midlothian,Motherwell,,,pre,STATUS_SCHEDULED,False
 401878307,2026-12-19 15:00:00,2026,264,260,Dundee United,Kilmarnock,,,pre,STATUS_SCHEDULED,False
 401878306,2026-12-19 15:00:00,2026,258,267,Hibernian,St Johnstone,,,pre,STATUS_SCHEDULED,False

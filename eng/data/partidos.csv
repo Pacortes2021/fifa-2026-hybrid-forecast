@@ -2264,3 +2264,7 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401878748,2026-12-06 14:00:00,2026,361,366,Newcastle United,Sunderland,0.0,1.0,post
 401879212,2026-12-06 14:00:00,2026,368,370,Everton,Fulham,2.0,2.0,post
 401879209,2026-12-06 16:30:00,2026,367,359,Tottenham Hotspur,Arsenal,1.0,1.0,post
+401878744,2026-12-12 15:00:00,2026,373,361,Ipswich Town,Newcastle United,0.0,3.0,post
+401879206,2026-12-12 15:00:00,2026,370,337,Fulham,Brentford,0.0,2.0,post
+401878743,2026-12-12 15:00:00,2026,364,357,Liverpool,Leeds United,0.0,0.0,post
+401878742,2026-12-12 17:30:00,2026,382,363,Manchester City,Chelsea,3.0,3.0,post

@@ -1847,3 +1847,5 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401885380,2026-12-06 20:30:00,2026,12698,21607,Famalicao,Académico de Viseu,3.0,1.0,post
 401885384,2026-12-07 20:15:00,2026,21613,3696,Alverca,Moreirense,4.0,2.0,post
 401885375,2026-12-11 20:15:00,2026,21607,15784,Académico de Viseu,Arouca,1.0,1.0,post
+401885373,2026-12-12 15:30:00,2026,12216,12215,Estoril,Santa Clara,2.0,0.0,post
+401885371,2026-12-12 18:00:00,2026,552,3822,Maritimo,Rio Ave,1.0,2.0,post

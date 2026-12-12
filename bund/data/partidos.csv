@@ -1827,3 +1827,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401884711,2026-12-06 15:30:00,2026,133,124,Schalke 04,Borussia Dortmund,0.0,1.0,post
 401884710,2026-12-06 17:30:00,2026,10388,134,SV Elversberg,VfB Stuttgart,5.0,2.0,post
 401884704,2026-12-11 20:30:00,2026,127,133,Hamburg SV,Schalke 04,1.0,3.0,post
+401884708,2026-12-12 15:30:00,2026,134,598,VfB Stuttgart,1. FC Union Berlin,2.0,1.0,post
+401884701,2026-12-12 15:30:00,2026,3307,10388,SC Paderborn 07,SV Elversberg,1.0,4.0,post
+401884703,2026-12-12 15:30:00,2026,122,11420,FC Cologne,RB Leipzig,4.0,1.0,post
+401884709,2026-12-12 15:30:00,2026,124,3841,Borussia Dortmund,FC Augsburg,4.0,2.0,post
+401884705,2026-12-12 18:30:00,2026,268,125,Borussia Mönchengladbach,Eintracht Frankfurt,2.0,2.0,post

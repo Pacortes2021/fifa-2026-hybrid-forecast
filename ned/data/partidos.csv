@@ -1867,3 +1867,5 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401875524,2026-12-06 12:15:00,2026,146,3736,Heerenveen,SC Cambuur,2.0,1.0,post
 401875528,2026-12-06 14:30:00,2026,139,153,Ajax,Utrecht,4.0,0.0,post
 401875525,2026-12-06 14:30:00,2026,3706,152,Go Ahead Eagles,Twente,3.0,2.0,post
+401875516,2026-12-12 16:30:00,2026,153,143,Utrecht,Fortuna Sittard,1.0,0.0,post
+401875513,2026-12-12 18:45:00,2026,146,3706,Heerenveen,Go Ahead Eagles,3.0,0.0,post
