@@ -1,7 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,status_name,aplazado
-401881728,2026-12-13 14:30:00,2026,21846,3746,Grazer AK,SK Sturm Graz,,,pre,STATUS_SCHEDULED,False
-401881731,2026-12-13 14:30:00,2026,2790,13294,RB Salzburg,Wolfsberger,,,pre,STATUS_SCHEDULED,False
-401881730,2026-12-13 17:00:00,2026,4411,1382,LASK Linz,Austria Vienna,,,pre,STATUS_SCHEDULED,False
 401881201,2027-01-23 21:00:00,2026,21540,2790,Austria Lustenau,RB Salzburg,,,pre,STATUS_SCHEDULED,False
 401881203,2027-01-23 21:00:00,2026,1382,21846,Austria Vienna,Grazer AK,,,pre,STATUS_SCHEDULED,False
 401881725,2027-01-23 21:00:00,2026,3746,13294,SK Sturm Graz,Wolfsberger,,,pre,STATUS_SCHEDULED,False

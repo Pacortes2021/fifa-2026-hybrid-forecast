@@ -1849,3 +1849,7 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401885375,2026-12-11 20:15:00,2026,21607,15784,Académico de Viseu,Arouca,1.0,1.0,post
 401885373,2026-12-12 15:30:00,2026,12216,12215,Estoril,Santa Clara,2.0,0.0,post
 401885371,2026-12-12 18:00:00,2026,552,3822,Maritimo,Rio Ave,1.0,2.0,post
+401885372,2026-12-12 20:30:00,2026,3699,2250,Gil Vicente,Sporting CP,0.0,4.0,post
+401885374,2026-12-13 15:30:00,2026,21581,3472,Casa Pia,Nacional,0.0,1.0,post
+401885370,2026-12-13 15:30:00,2026,3696,12698,Moreirense,Famalicao,2.0,2.0,post
+401885367,2026-12-13 18:00:00,2026,5309,21613,Vitoria de Guimaraes,Alverca,2.0,1.0,post

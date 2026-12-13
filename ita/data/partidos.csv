@@ -2286,3 +2286,6 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401874820,2026-12-12 15:00:00,2026,2925,17530,Cagliari,Venezia,0.0,0.0,post
 401874982,2026-12-12 18:00:00,2026,113,3997,Lecce,Sassuolo,0.0,1.0,post
 401874821,2026-12-12 20:45:00,2026,2572,107,Como,Bologna,2.0,1.0,post
+401875007,2026-12-13 12:30:00,2026,112,104,Lazio,AS Roma,2.0,1.0,post
+401874766,2026-12-13 15:00:00,2026,110,239,Inter,Torino,3.0,3.0,post
+401874761,2026-12-13 18:00:00,2026,115,109,Parma,Fiorentina,1.0,0.0,post

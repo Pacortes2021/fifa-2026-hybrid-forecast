@@ -1176,3 +1176,4 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401878313,2026-12-12 15:00:00,2026,264,250,Dundee United,St Mirren,0,2,post,STATUS_FULL_TIME
 401878312,2026-12-12 15:00:00,2026,254,263,Falkirk,Aberdeen,0,0,post,STATUS_FULL_TIME
 401878310,2026-12-12 15:00:00,2026,260,261,Kilmarnock,Dundee,3,1,post,STATUS_FULL_TIME
+401878311,2026-12-13 15:00:00,2026,262,266,Heart of Midlothian,Motherwell,3,0,post,STATUS_FULL_TIME

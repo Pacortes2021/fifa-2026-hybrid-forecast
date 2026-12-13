@@ -1,8 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-401876376,2026-12-12 20:45:00,2026,7868,180,Angers,Strasbourg,,,pre,False
-401876374,2026-12-12 20:45:00,2026,6997,170,Brest,Troyes,,,pre,False
-401876372,2026-12-13 15:00:00,2026,273,166,Lorient,Lille,,,pre,False
-401876369,2026-12-13 17:15:00,2026,169,174,Rennes,Monaco,,,pre,False
 401876368,2026-12-13 20:45:00,2026,167,176,Lyon,Marseille,,,pre,False
 401876367,2027-01-02 17:00:00,2026,6997,176,Brest,Marseille,,,pre,False
 401876361,2027-01-02 21:00:00,2026,179,7868,Toulouse,Angers,,,pre,False

@@ -1,8 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-401878919,2026-12-13 13:30:00,2026,441,3616,Anderlecht,Charleroi,,,pre,False
-401878918,2026-12-13 16:00:00,2026,570,606,Club Brugge,KVC Westerlo,,,pre,False
-401878916,2026-12-13 18:30:00,2026,7879,5807,KV Mechelen,Union Saint-Gilloise,,,pre,False
-401878917,2026-12-13 19:15:00,2026,3611,936,Gent,Sint-Truiden,,,pre,False
 401878914,2026-12-18 20:45:00,2026,17544,5579,Antwerp,OH Leuven,,,pre,False
 401878915,2026-12-19 16:00:00,2026,13450,7879,Waasland-Beveren,KV Mechelen,,,pre,False
 401878913,2026-12-19 18:15:00,2026,3610,4691,Cercle Brugge,Zulte-Waregem,,,pre,False

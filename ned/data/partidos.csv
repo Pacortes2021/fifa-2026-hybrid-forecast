@@ -1869,3 +1869,9 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401875525,2026-12-06 14:30:00,2026,3706,152,Go Ahead Eagles,Twente,3.0,2.0,post
 401875516,2026-12-12 16:30:00,2026,153,143,Utrecht,Fortuna Sittard,1.0,0.0,post
 401875513,2026-12-12 18:45:00,2026,146,3706,Heerenveen,Go Ahead Eagles,3.0,0.0,post
+401875515,2026-12-12 21:00:00,2026,2565,2566,PEC Zwolle,Excelsior,0.0,2.0,post
+401875514,2026-12-13 12:15:00,2026,148,3735,PSV,Telstar,4.0,1.0,post
+401875518,2026-12-13 14:30:00,2026,145,142,Groningen,Feyenoord,6.0,5.0,post
+401875512,2026-12-13 14:30:00,2026,156,2726,Willem II,ADO Den Haag,0.0,0.0,post
+401875519,2026-12-13 16:45:00,2026,140,147,AZ Alkmaar,NEC,0.0,1.0,post
+401875520,2026-12-13 20:00:00,2026,139,3736,Ajax,SC Cambuur,2.0,1.0,post
