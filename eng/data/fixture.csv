@@ -1,5 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-401879205,2026-12-14 20:00:00,2026,306,367,Hull City,Tottenham Hotspur,,,pre,False
 401879203,2026-12-19 12:30:00,2026,337,361,Brentford,Newcastle United,,,pre,False
 401879201,2026-12-19 15:00:00,2026,357,370,Leeds United,Fulham,,,pre,False
 401879199,2026-12-19 15:00:00,2026,382,306,Manchester City,Hull City,,,pre,False

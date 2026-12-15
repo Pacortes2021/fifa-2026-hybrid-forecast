@@ -1,5 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,status_name,aplazado
-401896711,2026-12-14 19:00:00,2026,21969,1010,Kifisia,OFI Crete,,,pre,STATUS_SCHEDULED,False
 401896749,2026-12-16 19:00:00,2026,6790,887,Atromitos,AEK Athens,,,pre,STATUS_SCHEDULED,False
 401896706,2026-12-19 17:00:00,2026,20043,5276,Volos NFC,Levadiakos,,,pre,STATUS_SCHEDULED,False
 401896708,2026-12-19 19:30:00,2026,8354,605,Asteras Tripoli,PAOK,,,pre,STATUS_SCHEDULED,False

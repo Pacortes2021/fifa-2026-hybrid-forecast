@@ -2279,3 +2279,5 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401882776,2026-12-13 14:00:00,2026,1068,94,Atlético de Madrid,Valencia CF,2.0,2.0,post
 401882774,2026-12-13 16:15:00,2026,90,93,Deportivo,Athletic Club,1.0,1.0,post
 401882768,2026-12-13 18:30:00,2026,89,2922,Real Sociedad,Getafe,2.0,0.0,post
+401882769,2026-12-13 21:00:00,2026,86,97,Real Madrid,CA Osasuna,5.0,0.0,post
+401882772,2026-12-14 21:00:00,2026,88,85,Espanyol,Celta de Vigo,1.0,1.0,post

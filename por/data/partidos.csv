@@ -1853,3 +1853,5 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401885374,2026-12-13 15:30:00,2026,21581,3472,Casa Pia,Nacional,0.0,1.0,post
 401885370,2026-12-13 15:30:00,2026,3696,12698,Moreirense,Famalicao,2.0,2.0,post
 401885367,2026-12-13 18:00:00,2026,5309,21613,Vitoria de Guimaraes,Alverca,2.0,1.0,post
+401885369,2026-12-13 20:30:00,2026,437,21610,Porto,Estrela,3.0,2.0,post
+401885368,2026-12-14 20:15:00,2026,1929,2994,Benfica,Braga,3.0,2.0,post
