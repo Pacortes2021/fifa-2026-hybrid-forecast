@@ -19,30 +19,30 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401882751,2027-01-03 18:30:00,2026,87,93,Racing Santander,Athletic Club,,,pre,False
 401882755,2027-01-03 21:00:00,2026,85,90,Celta de Vigo,Deportivo,,,pre,False
 401882756,2027-01-04 21:00:00,2026,244,96,Real Betis,Alavés,,,pre,False
-401882737,2027-01-10 21:00:00,2026,94,99,Valencia CF,Málaga,,,pre,False
-401882738,2027-01-10 21:00:00,2026,243,85,Sevilla FC,Celta de Vigo,,,pre,False
-401882739,2027-01-10 21:00:00,2026,86,1538,Real Madrid,Levante,,,pre,False
+401882742,2027-01-08 21:00:00,2026,3751,2922,Elche CF,Getafe,,,pre,False
+401882744,2027-01-09 14:00:00,2026,1068,87,Atlético de Madrid,Racing Santander,,,pre,False
+401882743,2027-01-09 16:15:00,2026,90,101,Deportivo,Rayo Vallecano,,,pre,False
+401882737,2027-01-09 18:30:00,2026,94,99,Valencia CF,Málaga,,,pre,False
+401882739,2027-01-09 21:00:00,2026,86,1538,Real Madrid,Levante,,,pre,False
+401882746,2027-01-10 14:00:00,2026,96,89,Alavés,Real Sociedad,,,pre,False
+401882741,2027-01-10 16:15:00,2026,88,244,Espanyol,Real Betis,,,pre,False
+401882745,2027-01-10 18:30:00,2026,93,102,Athletic Club,Villarreal CF,,,pre,False
 401882740,2027-01-10 21:00:00,2026,97,83,CA Osasuna,FC Barcelona,,,pre,False
-401882741,2027-01-10 21:00:00,2026,88,244,Espanyol,Real Betis,,,pre,False
-401882742,2027-01-10 21:00:00,2026,3751,2922,Elche CF,Getafe,,,pre,False
-401882743,2027-01-10 21:00:00,2026,90,101,Deportivo,Rayo Vallecano,,,pre,False
-401882744,2027-01-10 21:00:00,2026,1068,87,Atlético de Madrid,Racing Santander,,,pre,False
-401882745,2027-01-10 21:00:00,2026,93,102,Athletic Club,Villarreal CF,,,pre,False
-401882746,2027-01-10 21:00:00,2026,96,89,Alavés,Real Sociedad,,,pre,False
+401882738,2027-01-11 21:00:00,2026,243,85,Sevilla FC,Celta de Vigo,,,pre,False
 401882727,2027-01-17 21:00:00,2026,102,96,Villarreal CF,Alavés,,,pre,False
 401882735,2027-01-17 21:00:00,2026,244,90,Real Betis,Deportivo,,,pre,False
 401882728,2027-01-17 21:00:00,2026,101,243,Rayo Vallecano,Sevilla FC,,,pre,False
 401882729,2027-01-17 21:00:00,2026,87,97,Racing Santander,CA Osasuna,,,pre,False
 401882730,2027-01-17 21:00:00,2026,99,86,Málaga,Real Madrid,,,pre,False
+401882731,2027-01-17 21:00:00,2026,1538,88,Levante,Espanyol,,,pre,False
 401882732,2027-01-17 21:00:00,2026,2922,93,Getafe,Athletic Club,,,pre,False
 401882734,2027-01-17 21:00:00,2026,85,94,Celta de Vigo,Valencia CF,,,pre,False
 401882733,2027-01-17 21:00:00,2026,83,3751,FC Barcelona,Elche CF,,,pre,False
 401882736,2027-01-17 21:00:00,2026,1068,89,Atlético de Madrid,Real Sociedad,,,pre,False
-401882731,2027-01-17 21:00:00,2026,1538,88,Levante,Espanyol,,,pre,False
-401882720,2027-01-24 21:00:00,2026,87,85,Racing Santander,Celta de Vigo,,,pre,False
 401882717,2027-01-24 21:00:00,2026,94,243,Valencia CF,Sevilla FC,,,pre,False
 401882718,2027-01-24 21:00:00,2026,89,99,Real Sociedad,Málaga,,,pre,False
 401882719,2027-01-24 21:00:00,2026,86,244,Real Madrid,Real Betis,,,pre,False
+401882720,2027-01-24 21:00:00,2026,87,85,Racing Santander,Celta de Vigo,,,pre,False
 401882721,2027-01-24 21:00:00,2026,2922,97,Getafe,CA Osasuna,,,pre,False
 401882722,2027-01-24 21:00:00,2026,88,102,Espanyol,Villarreal CF,,,pre,False
 401882723,2027-01-24 21:00:00,2026,3751,101,Elche CF,Rayo Vallecano,,,pre,False
