@@ -1,5 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-401875529,2026-12-06 16:45:00,2026,2726,2566,ADO Den Haag,Excelsior,,,pre,True
 401875503,2026-12-18 20:00:00,2026,3735,156,Telstar,Willem II,,,pre,False
 401875511,2026-12-19 16:30:00,2026,2566,140,Excelsior,AZ Alkmaar,,,pre,False
 401875508,2026-12-19 18:45:00,2026,143,151,Fortuna Sittard,Sparta Rotterdam,,,pre,False
@@ -18,9 +17,9 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401875496,2027-01-10 14:30:00,2026,2726,3735,ADO Den Haag,Telstar,,,pre,False
 401875495,2027-01-10 14:30:00,2026,142,148,Feyenoord,PSV,,,pre,False
 401875494,2027-01-10 16:45:00,2026,145,3706,Groningen,Go Ahead Eagles,,,pre,False
-401875446,2027-01-15 20:00:00,2026,146,151,Heerenveen,Sparta Rotterdam,,,pre,False
 401875676,2027-01-16 16:30:00,2026,3735,147,Telstar,NEC,,,pre,False
 401875491,2027-01-16 18:45:00,2026,2566,142,Excelsior,Feyenoord,,,pre,False
+401875446,2027-01-16 20:00:00,2026,146,151,Heerenveen,Sparta Rotterdam,,,pre,False
 401875493,2027-01-16 20:00:00,2026,2726,2565,ADO Den Haag,PEC Zwolle,,,pre,False
 401875489,2027-01-16 21:00:00,2026,143,148,Fortuna Sittard,PSV,,,pre,False
 401875490,2027-01-17 12:15:00,2026,153,152,Utrecht,Twente,,,pre,False
@@ -45,6 +44,7 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401875665,2027-01-31 14:30:00,2026,140,142,AZ Alkmaar,Feyenoord,,,pre,False
 401875663,2027-01-31 14:30:00,2026,152,3736,Twente,SC Cambuur,,,pre,False
 401875664,2027-01-31 16:45:00,2026,145,147,Groningen,NEC,,,pre,False
+401875529,2027-02-05 21:00:00,2026,2726,2566,ADO Den Haag,Excelsior,,,pre,False
 401875517,2027-02-06 21:00:00,2026,152,151,Twente,Sparta Rotterdam,,,pre,False
 401875703,2027-02-13 21:00:00,2026,156,151,Willem II,Sparta Rotterdam,,,pre,False
 401875704,2027-02-13 21:00:00,2026,3735,146,Telstar,Heerenveen,,,pre,False
