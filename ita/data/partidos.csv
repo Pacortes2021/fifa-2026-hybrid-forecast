@@ -2292,3 +2292,5 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401875028,2026-12-13 20:45:00,2026,114,103,Napoli,AC Milan,1.0,1.0,post
 401875032,2026-12-14 18:30:00,2026,105,3263,Atalanta,Genoa,3.0,0.0,post
 401874783,2026-12-14 20:45:00,2026,111,4007,Juventus,Monza,1.0,2.0,post
+401875016,2026-12-18 18:30:00,2026,4057,112,Frosinone,Lazio,2.0,6.0,post
+401874996,2026-12-18 20:45:00,2026,113,110,Lecce,Inter,1.0,5.0,post

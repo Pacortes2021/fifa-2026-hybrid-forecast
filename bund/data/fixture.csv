@@ -1,5 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-401884700,2026-12-18 20:30:00,2026,132,137,Bayern Munich,Werder Bremen,,,pre,False
 401884698,2026-12-19 15:30:00,2026,131,125,Bayer Leverkusen,Eintracht Frankfurt,,,pre,False
 401884696,2026-12-19 15:30:00,2026,3841,3307,FC Augsburg,SC Paderborn 07,,,pre,False
 401884695,2026-12-19 15:30:00,2026,2950,122,Mainz,FC Cologne,,,pre,False
@@ -44,44 +43,44 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401884661,2027-01-24 15:30:00,2026,125,598,Eintracht Frankfurt,1. FC Union Berlin,,,pre,False
 401884662,2027-01-24 17:30:00,2026,131,10388,Bayer Leverkusen,SV Elversberg,,,pre,False
 401884663,2027-01-24 19:30:00,2026,7911,122,TSG Hoffenheim,FC Cologne,,,pre,False
-401884647,2027-01-30 21:00:00,2026,10388,268,SV Elversberg,Borussia Mönchengladbach,,,pre,False
-401884649,2027-01-30 21:00:00,2026,598,131,1. FC Union Berlin,Bayer Leverkusen,,,pre,False
-401884655,2027-01-30 21:00:00,2026,132,133,Bayern Munich,Schalke 04,,,pre,False
-401884654,2027-01-30 21:00:00,2026,124,7911,Borussia Dortmund,TSG Hoffenheim,,,pre,False
-401884651,2027-01-30 21:00:00,2026,3841,125,FC Augsburg,Eintracht Frankfurt,,,pre,False
-401884648,2027-01-30 21:00:00,2026,122,134,FC Cologne,VfB Stuttgart,,,pre,False
-401884650,2027-01-30 21:00:00,2026,2950,127,Mainz,Hamburg SV,,,pre,False
-401884653,2027-01-30 21:00:00,2026,11420,137,RB Leipzig,Werder Bremen,,,pre,False
-401884652,2027-01-30 21:00:00,2026,126,3307,SC Freiburg,SC Paderborn 07,,,pre,False
-401884639,2027-02-06 21:00:00,2026,133,598,Schalke 04,1. FC Union Berlin,,,pre,False
-401884643,2027-02-06 21:00:00,2026,125,2950,Eintracht Frankfurt,Mainz,,,pre,False
-401884640,2027-02-06 21:00:00,2026,137,122,Werder Bremen,FC Cologne,,,pre,False
-401884645,2027-02-06 21:00:00,2026,134,7911,VfB Stuttgart,TSG Hoffenheim,,,pre,False
-401884638,2027-02-06 21:00:00,2026,3307,124,SC Paderborn 07,Borussia Dortmund,,,pre,False
-401884646,2027-02-06 21:00:00,2026,132,10388,Bayern Munich,SV Elversberg,,,pre,False
-401884642,2027-02-06 21:00:00,2026,268,126,Borussia Mönchengladbach,SC Freiburg,,,pre,False
-401884641,2027-02-06 21:00:00,2026,127,11420,Hamburg SV,RB Leipzig,,,pre,False
-401884644,2027-02-06 21:00:00,2026,131,3841,Bayer Leverkusen,FC Augsburg,,,pre,False
-401884631,2027-02-13 21:00:00,2026,598,132,1. FC Union Berlin,Bayern Munich,,,pre,False
-401884637,2027-02-13 21:00:00,2026,124,134,Borussia Dortmund,VfB Stuttgart,,,pre,False
-401884633,2027-02-13 21:00:00,2026,3841,137,FC Augsburg,Werder Bremen,,,pre,False
-401884630,2027-02-13 21:00:00,2026,122,127,FC Cologne,Hamburg SV,,,pre,False
-401884632,2027-02-13 21:00:00,2026,2950,268,Mainz,Borussia Mönchengladbach,,,pre,False
-401884636,2027-02-13 21:00:00,2026,11420,131,RB Leipzig,Bayer Leverkusen,,,pre,False
-401884634,2027-02-13 21:00:00,2026,126,125,SC Freiburg,Eintracht Frankfurt,,,pre,False
-401884629,2027-02-13 21:00:00,2026,10388,133,SV Elversberg,Schalke 04,,,pre,False
-401884635,2027-02-13 21:00:00,2026,7911,3307,TSG Hoffenheim,SC Paderborn 07,,,pre,False
-401884622,2027-02-20 21:00:00,2026,137,124,Werder Bremen,Borussia Dortmund,,,pre,False
-401884627,2027-02-20 21:00:00,2026,134,3307,VfB Stuttgart,SC Paderborn 07,,,pre,False
-401884620,2027-02-20 21:00:00,2026,10388,598,SV Elversberg,1. FC Union Berlin,,,pre,False
-401884621,2027-02-20 21:00:00,2026,133,126,Schalke 04,SC Freiburg,,,pre,False
-401884623,2027-02-20 21:00:00,2026,127,7911,Hamburg SV,TSG Hoffenheim,,,pre,False
-401884625,2027-02-20 21:00:00,2026,125,11420,Eintracht Frankfurt,RB Leipzig,,,pre,False
-401884624,2027-02-20 21:00:00,2026,268,122,Borussia Mönchengladbach,FC Cologne,,,pre,False
-401884628,2027-02-20 21:00:00,2026,132,3841,Bayern Munich,FC Augsburg,,,pre,False
-401884626,2027-02-20 21:00:00,2026,131,2950,Bayer Leverkusen,Mainz,,,pre,False
-401884617,2027-02-27 21:00:00,2026,134,127,VfB Stuttgart,Hamburg SV,,,pre,False
+401884651,2027-01-29 20:30:00,2026,3841,125,FC Augsburg,Eintracht Frankfurt,,,pre,False
+401884650,2027-01-30 15:30:00,2026,2950,127,Mainz,Hamburg SV,,,pre,False
+401884653,2027-01-30 15:30:00,2026,11420,137,RB Leipzig,Werder Bremen,,,pre,False
+401884652,2027-01-30 15:30:00,2026,126,3307,SC Freiburg,SC Paderborn 07,,,pre,False
+401884647,2027-01-30 15:30:00,2026,10388,268,SV Elversberg,Borussia Mönchengladbach,,,pre,False
+401884655,2027-01-30 18:30:00,2026,132,133,Bayern Munich,Schalke 04,,,pre,False
+401884649,2027-01-31 15:30:00,2026,598,131,1. FC Union Berlin,Bayer Leverkusen,,,pre,False
+401884654,2027-01-31 17:30:00,2026,124,7911,Borussia Dortmund,TSG Hoffenheim,,,pre,False
+401884648,2027-01-31 19:30:00,2026,122,134,FC Cologne,VfB Stuttgart,,,pre,False
+401884640,2027-02-05 20:30:00,2026,137,122,Werder Bremen,FC Cologne,,,pre,False
+401884639,2027-02-06 15:30:00,2026,133,598,Schalke 04,1. FC Union Berlin,,,pre,False
+401884645,2027-02-06 15:30:00,2026,134,7911,VfB Stuttgart,TSG Hoffenheim,,,pre,False
+401884643,2027-02-06 15:30:00,2026,125,2950,Eintracht Frankfurt,Mainz,,,pre,False
+401884644,2027-02-06 15:30:00,2026,131,3841,Bayer Leverkusen,FC Augsburg,,,pre,False
+401884642,2027-02-06 15:30:00,2026,268,126,Borussia Mönchengladbach,SC Freiburg,,,pre,False
+401884641,2027-02-06 18:30:00,2026,127,11420,Hamburg SV,RB Leipzig,,,pre,False
+401884646,2027-02-07 15:30:00,2026,132,10388,Bayern Munich,SV Elversberg,,,pre,False
+401884638,2027-02-07 17:30:00,2026,3307,124,SC Paderborn 07,Borussia Dortmund,,,pre,False
+401884629,2027-02-12 20:30:00,2026,10388,133,SV Elversberg,Schalke 04,,,pre,False
+401884631,2027-02-13 15:30:00,2026,598,132,1. FC Union Berlin,Bayern Munich,,,pre,False
+401884637,2027-02-13 15:30:00,2026,124,134,Borussia Dortmund,VfB Stuttgart,,,pre,False
+401884632,2027-02-13 15:30:00,2026,2950,268,Mainz,Borussia Mönchengladbach,,,pre,False
+401884636,2027-02-13 15:30:00,2026,11420,131,RB Leipzig,Bayer Leverkusen,,,pre,False
+401884635,2027-02-13 15:30:00,2026,7911,3307,TSG Hoffenheim,SC Paderborn 07,,,pre,False
+401884630,2027-02-13 18:30:00,2026,122,127,FC Cologne,Hamburg SV,,,pre,False
+401884633,2027-02-14 15:30:00,2026,3841,137,FC Augsburg,Werder Bremen,,,pre,False
+401884634,2027-02-14 17:30:00,2026,126,125,SC Freiburg,Eintracht Frankfurt,,,pre,False
+401884621,2027-02-19 20:30:00,2026,133,126,Schalke 04,SC Freiburg,,,pre,False
+401884628,2027-02-20 15:30:00,2026,132,3841,Bayern Munich,FC Augsburg,,,pre,False
+401884620,2027-02-20 15:30:00,2026,10388,598,SV Elversberg,1. FC Union Berlin,,,pre,False
+401884627,2027-02-20 15:30:00,2026,134,3307,VfB Stuttgart,SC Paderborn 07,,,pre,False
+401884622,2027-02-20 15:30:00,2026,137,124,Werder Bremen,Borussia Dortmund,,,pre,False
+401884625,2027-02-20 18:30:00,2026,125,11420,Eintracht Frankfurt,RB Leipzig,,,pre,False
+401884624,2027-02-21 15:30:00,2026,268,122,Borussia Mönchengladbach,FC Cologne,,,pre,False
+401884623,2027-02-21 17:30:00,2026,127,7911,Hamburg SV,TSG Hoffenheim,,,pre,False
+401884626,2027-02-21 19:30:00,2026,131,2950,Bayer Leverkusen,Mainz,,,pre,False
 401884616,2027-02-27 21:00:00,2026,7911,268,TSG Hoffenheim,Borussia Mönchengladbach,,,pre,False
+401884617,2027-02-27 21:00:00,2026,134,127,VfB Stuttgart,Hamburg SV,,,pre,False
 401884611,2027-02-27 21:00:00,2026,3307,137,SC Paderborn 07,Werder Bremen,,,pre,False
 401884615,2027-02-27 21:00:00,2026,126,131,SC Freiburg,Bayer Leverkusen,,,pre,False
 401884618,2027-02-27 21:00:00,2026,11420,132,RB Leipzig,Bayern Munich,,,pre,False
@@ -89,29 +88,29 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401884612,2027-02-27 21:00:00,2026,122,125,FC Cologne,Eintracht Frankfurt,,,pre,False
 401884614,2027-02-27 21:00:00,2026,3841,10388,FC Augsburg,SV Elversberg,,,pre,False
 401884619,2027-02-27 21:00:00,2026,124,598,Borussia Dortmund,1. FC Union Berlin,,,pre,False
-401884604,2027-03-03 21:00:00,2026,137,2950,Werder Bremen,Mainz,,,pre,False
 401884602,2027-03-03 21:00:00,2026,10388,11420,SV Elversberg,RB Leipzig,,,pre,False
 401884603,2027-03-03 21:00:00,2026,133,122,Schalke 04,FC Cologne,,,pre,False
 401884605,2027-03-03 21:00:00,2026,127,3307,Hamburg SV,SC Paderborn 07,,,pre,False
-401884607,2027-03-03 21:00:00,2026,598,3841,1. FC Union Berlin,FC Augsburg,,,pre,False
-401884606,2027-03-03 21:00:00,2026,268,134,Borussia Mönchengladbach,VfB Stuttgart,,,pre,False
+401884608,2027-03-03 21:00:00,2026,125,124,Eintracht Frankfurt,Borussia Dortmund,,,pre,False
+401884604,2027-03-03 21:00:00,2026,137,2950,Werder Bremen,Mainz,,,pre,False
 401884610,2027-03-03 21:00:00,2026,132,126,Bayern Munich,SC Freiburg,,,pre,False
 401884609,2027-03-03 21:00:00,2026,131,7911,Bayer Leverkusen,TSG Hoffenheim,,,pre,False
-401884608,2027-03-03 21:00:00,2026,125,124,Eintracht Frankfurt,Borussia Dortmund,,,pre,False
+401884607,2027-03-03 21:00:00,2026,598,3841,1. FC Union Berlin,FC Augsburg,,,pre,False
+401884606,2027-03-03 21:00:00,2026,268,134,Borussia Mönchengladbach,VfB Stuttgart,,,pre,False
+401884599,2027-03-06 21:00:00,2026,134,131,VfB Stuttgart,Bayer Leverkusen,,,pre,False
 401884598,2027-03-06 21:00:00,2026,7911,137,TSG Hoffenheim,Werder Bremen,,,pre,False
 401884593,2027-03-06 21:00:00,2026,3307,268,SC Paderborn 07,Borussia Mönchengladbach,,,pre,False
 401884597,2027-03-06 21:00:00,2026,126,3841,SC Freiburg,FC Augsburg,,,pre,False
 401884600,2027-03-06 21:00:00,2026,11420,133,RB Leipzig,Schalke 04,,,pre,False
-401884599,2027-03-06 21:00:00,2026,134,131,VfB Stuttgart,Bayer Leverkusen,,,pre,False
 401884595,2027-03-06 21:00:00,2026,127,125,Hamburg SV,Eintracht Frankfurt,,,pre,False
 401884594,2027-03-06 21:00:00,2026,122,598,FC Cologne,1. FC Union Berlin,,,pre,False
 401884601,2027-03-06 21:00:00,2026,124,132,Borussia Dortmund,Bayern Munich,,,pre,False
 401884596,2027-03-06 21:00:00,2026,2950,10388,Mainz,SV Elversberg,,,pre,False
-401884586,2027-03-13 21:00:00,2026,137,134,Werder Bremen,VfB Stuttgart,,,pre,False
+401884589,2027-03-13 21:00:00,2026,3841,11420,FC Augsburg,RB Leipzig,,,pre,False
 401884584,2027-03-13 21:00:00,2026,10388,124,SV Elversberg,Borussia Dortmund,,,pre,False
 401884585,2027-03-13 21:00:00,2026,133,7911,Schalke 04,TSG Hoffenheim,,,pre,False
-401884589,2027-03-13 21:00:00,2026,3841,11420,FC Augsburg,RB Leipzig,,,pre,False
 401884590,2027-03-13 21:00:00,2026,125,3307,Eintracht Frankfurt,SC Paderborn 07,,,pre,False
+401884586,2027-03-13 21:00:00,2026,137,134,Werder Bremen,VfB Stuttgart,,,pre,False
 401884592,2027-03-13 21:00:00,2026,132,2950,Bayern Munich,Mainz,,,pre,False
 401884591,2027-03-13 21:00:00,2026,131,122,Bayer Leverkusen,FC Cologne,,,pre,False
 401884588,2027-03-13 21:00:00,2026,598,126,1. FC Union Berlin,SC Freiburg,,,pre,False
@@ -122,62 +121,62 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401884579,2027-03-20 19:00:00,2026,126,10388,SC Freiburg,SV Elversberg,,,pre,False
 401884577,2027-03-20 19:00:00,2026,127,137,Hamburg SV,Werder Bremen,,,pre,False
 401884578,2027-03-20 19:00:00,2026,2950,3841,Mainz,FC Augsburg,,,pre,False
-401884576,2027-03-20 19:00:00,2026,122,132,FC Cologne,Bayern Munich,,,pre,False
 401884583,2027-03-20 19:00:00,2026,124,268,Borussia Dortmund,Borussia Mönchengladbach,,,pre,False
 401884582,2027-03-20 19:00:00,2026,11420,598,RB Leipzig,1. FC Union Berlin,,,pre,False
-401884567,2027-04-03 20:00:00,2026,133,3307,Schalke 04,SC Paderborn 07,,,pre,False
-401884573,2027-04-03 20:00:00,2026,11420,126,RB Leipzig,SC Freiburg,,,pre,False
-401884570,2027-04-03 20:00:00,2026,3841,7911,FC Augsburg,TSG Hoffenheim,,,pre,False
-401884571,2027-04-03 20:00:00,2026,125,134,Eintracht Frankfurt,VfB Stuttgart,,,pre,False
+401884576,2027-03-20 19:00:00,2026,122,132,FC Cologne,Bayern Munich,,,pre,False
 401884566,2027-04-03 20:00:00,2026,10388,122,SV Elversberg,FC Cologne,,,pre,False
-401884574,2027-04-03 20:00:00,2026,132,127,Bayern Munich,Hamburg SV,,,pre,False
-401884572,2027-04-03 20:00:00,2026,131,124,Bayer Leverkusen,Borussia Dortmund,,,pre,False
 401884569,2027-04-03 20:00:00,2026,598,2950,1. FC Union Berlin,Mainz,,,pre,False
+401884572,2027-04-03 20:00:00,2026,131,124,Bayer Leverkusen,Borussia Dortmund,,,pre,False
+401884574,2027-04-03 20:00:00,2026,132,127,Bayern Munich,Hamburg SV,,,pre,False
 401884568,2027-04-03 20:00:00,2026,268,137,Borussia Mönchengladbach,Werder Bremen,,,pre,False
+401884571,2027-04-03 20:00:00,2026,125,134,Eintracht Frankfurt,VfB Stuttgart,,,pre,False
+401884570,2027-04-03 20:00:00,2026,3841,7911,FC Augsburg,TSG Hoffenheim,,,pre,False
+401884573,2027-04-03 20:00:00,2026,11420,126,RB Leipzig,SC Freiburg,,,pre,False
+401884567,2027-04-03 20:00:00,2026,133,3307,Schalke 04,SC Paderborn 07,,,pre,False
 401884558,2027-04-10 20:00:00,2026,137,125,Werder Bremen,Eintracht Frankfurt,,,pre,False
 401884564,2027-04-10 20:00:00,2026,134,10388,VfB Stuttgart,SV Elversberg,,,pre,False
 401884563,2027-04-10 20:00:00,2026,7911,126,TSG Hoffenheim,SC Freiburg,,,pre,False
 401884557,2027-04-10 20:00:00,2026,3307,132,SC Paderborn 07,Bayern Munich,,,pre,False
-401884562,2027-04-10 20:00:00,2026,2950,11420,Mainz,RB Leipzig,,,pre,False
-401884559,2027-04-10 20:00:00,2026,122,3841,FC Cologne,FC Augsburg,,,pre,False
 401884561,2027-04-10 20:00:00,2026,268,131,Borussia Mönchengladbach,Bayer Leverkusen,,,pre,False
-401884565,2027-04-10 20:00:00,2026,124,133,Borussia Dortmund,Schalke 04,,,pre,False
 401884560,2027-04-10 20:00:00,2026,127,598,Hamburg SV,1. FC Union Berlin,,,pre,False
+401884559,2027-04-10 20:00:00,2026,122,3841,FC Cologne,FC Augsburg,,,pre,False
+401884565,2027-04-10 20:00:00,2026,124,133,Borussia Dortmund,Schalke 04,,,pre,False
+401884562,2027-04-10 20:00:00,2026,2950,11420,Mainz,RB Leipzig,,,pre,False
 401884555,2027-04-17 20:00:00,2026,11420,122,RB Leipzig,FC Cologne,,,pre,False
 401884549,2027-04-17 20:00:00,2026,133,127,Schalke 04,Hamburg SV,,,pre,False
-401884548,2027-04-17 20:00:00,2026,10388,3307,SV Elversberg,SC Paderborn 07,,,pre,False
-401884551,2027-04-17 20:00:00,2026,3841,124,FC Augsburg,Borussia Dortmund,,,pre,False
 401884553,2027-04-17 20:00:00,2026,126,2950,SC Freiburg,Mainz,,,pre,False
+401884548,2027-04-17 20:00:00,2026,10388,3307,SV Elversberg,SC Paderborn 07,,,pre,False
+401884552,2027-04-17 20:00:00,2026,125,268,Eintracht Frankfurt,Borussia Mönchengladbach,,,pre,False
 401884556,2027-04-17 20:00:00,2026,132,7911,Bayern Munich,TSG Hoffenheim,,,pre,False
 401884554,2027-04-17 20:00:00,2026,131,137,Bayer Leverkusen,Werder Bremen,,,pre,False
 401884550,2027-04-17 20:00:00,2026,598,134,1. FC Union Berlin,VfB Stuttgart,,,pre,False
-401884552,2027-04-17 20:00:00,2026,125,268,Eintracht Frankfurt,Borussia Mönchengladbach,,,pre,False
-401884540,2027-04-24 20:00:00,2026,137,132,Werder Bremen,Bayern Munich,,,pre,False
+401884551,2027-04-17 20:00:00,2026,3841,124,FC Augsburg,Borussia Dortmund,,,pre,False
 401884546,2027-04-24 20:00:00,2026,134,126,VfB Stuttgart,SC Freiburg,,,pre,False
 401884545,2027-04-24 20:00:00,2026,7911,598,TSG Hoffenheim,1. FC Union Berlin,,,pre,False
 401884539,2027-04-24 20:00:00,2026,3307,3841,SC Paderborn 07,FC Augsburg,,,pre,False
 401884542,2027-04-24 20:00:00,2026,127,10388,Hamburg SV,SV Elversberg,,,pre,False
+401884540,2027-04-24 20:00:00,2026,137,132,Werder Bremen,Bayern Munich,,,pre,False
 401884544,2027-04-24 20:00:00,2026,125,131,Eintracht Frankfurt,Bayer Leverkusen,,,pre,False
 401884543,2027-04-24 20:00:00,2026,268,133,Borussia Mönchengladbach,Schalke 04,,,pre,False
 401884547,2027-04-24 20:00:00,2026,124,11420,Borussia Dortmund,RB Leipzig,,,pre,False
 401884541,2027-04-24 20:00:00,2026,122,2950,FC Cologne,Mainz,,,pre,False
-401884530,2027-05-08 20:00:00,2026,10388,7911,SV Elversberg,TSG Hoffenheim,,,pre,False
-401884531,2027-05-08 20:00:00,2026,133,125,Schalke 04,Eintracht Frankfurt,,,pre,False
-401884535,2027-05-08 20:00:00,2026,126,122,SC Freiburg,FC Cologne,,,pre,False
-401884537,2027-05-08 20:00:00,2026,11420,3307,RB Leipzig,SC Paderborn 07,,,pre,False
+401884532,2027-05-08 20:00:00,2026,598,137,1. FC Union Berlin,Werder Bremen,,,pre,False
+401884536,2027-05-08 20:00:00,2026,131,127,Bayer Leverkusen,Hamburg SV,,,pre,False
 401884538,2027-05-08 20:00:00,2026,132,268,Bayern Munich,Borussia Mönchengladbach,,,pre,False
 401884534,2027-05-08 20:00:00,2026,3841,134,FC Augsburg,VfB Stuttgart,,,pre,False
-401884536,2027-05-08 20:00:00,2026,131,127,Bayer Leverkusen,Hamburg SV,,,pre,False
-401884532,2027-05-08 20:00:00,2026,598,137,1. FC Union Berlin,Werder Bremen,,,pre,False
 401884533,2027-05-08 20:00:00,2026,2950,124,Mainz,Borussia Dortmund,,,pre,False
-401884528,2027-05-15 20:00:00,2026,134,11420,VfB Stuttgart,RB Leipzig,,,pre,False
-401884526,2027-05-15 20:00:00,2026,131,132,Bayer Leverkusen,Bayern Munich,,,pre,False
-401884529,2027-05-15 20:00:00,2026,124,122,Borussia Dortmund,FC Cologne,,,pre,False
-401884524,2027-05-15 20:00:00,2026,268,3841,Borussia Mönchengladbach,FC Augsburg,,,pre,False
-401884525,2027-05-15 20:00:00,2026,125,10388,Eintracht Frankfurt,SV Elversberg,,,pre,False
-401884503,2027-05-15 20:00:00,2026,127,126,Hamburg SV,SC Freiburg,,,pre,False
+401884537,2027-05-08 20:00:00,2026,11420,3307,RB Leipzig,SC Paderborn 07,,,pre,False
+401884535,2027-05-08 20:00:00,2026,126,122,SC Freiburg,FC Cologne,,,pre,False
+401884531,2027-05-08 20:00:00,2026,133,125,Schalke 04,Eintracht Frankfurt,,,pre,False
+401884530,2027-05-08 20:00:00,2026,10388,7911,SV Elversberg,TSG Hoffenheim,,,pre,False
 401884501,2027-05-15 20:00:00,2026,3307,598,SC Paderborn 07,1. FC Union Berlin,,,pre,False
 401884527,2027-05-15 20:00:00,2026,7911,2950,TSG Hoffenheim,Mainz,,,pre,False
+401884503,2027-05-15 20:00:00,2026,127,126,Hamburg SV,SC Freiburg,,,pre,False
+401884528,2027-05-15 20:00:00,2026,134,11420,VfB Stuttgart,RB Leipzig,,,pre,False
+401884524,2027-05-15 20:00:00,2026,268,3841,Borussia Mönchengladbach,FC Augsburg,,,pre,False
+401884529,2027-05-15 20:00:00,2026,124,122,Borussia Dortmund,FC Cologne,,,pre,False
+401884526,2027-05-15 20:00:00,2026,131,132,Bayer Leverkusen,Bayern Munich,,,pre,False
+401884525,2027-05-15 20:00:00,2026,125,10388,Eintracht Frankfurt,SV Elversberg,,,pre,False
 401884502,2027-05-15 20:00:00,2026,137,133,Werder Bremen,Schalke 04,,,pre,False
 401884499,2027-05-22 15:30:00,2026,11420,7911,RB Leipzig,TSG Hoffenheim,,,pre,False
 401884498,2027-05-22 15:30:00,2026,126,124,SC Freiburg,Borussia Dortmund,,,pre,False

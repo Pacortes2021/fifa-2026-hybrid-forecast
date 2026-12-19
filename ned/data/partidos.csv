@@ -1875,3 +1875,4 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401875512,2026-12-13 14:30:00,2026,156,2726,Willem II,ADO Den Haag,0.0,0.0,post
 401875519,2026-12-13 16:45:00,2026,140,147,AZ Alkmaar,NEC,0.0,1.0,post
 401875520,2026-12-13 20:00:00,2026,139,3736,Ajax,SC Cambuur,2.0,1.0,post
+401875503,2026-12-18 20:00:00,2026,3735,156,Telstar,Willem II,2.0,0.0,post
