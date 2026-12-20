@@ -2281,3 +2281,7 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401882768,2026-12-13 18:30:00,2026,89,2922,Real Sociedad,Getafe,2.0,0.0,post
 401882769,2026-12-13 21:00:00,2026,86,97,Real Madrid,CA Osasuna,5.0,0.0,post
 401882772,2026-12-14 21:00:00,2026,88,85,Espanyol,Celta de Vigo,1.0,1.0,post
+401882758,2026-12-19 14:00:00,2026,243,87,Sevilla FC,Racing Santander,4.0,0.0,post
+401882757,2026-12-19 16:15:00,2026,94,88,Valencia CF,Espanyol,0.0,2.0,post
+401882760,2026-12-19 18:30:00,2026,97,102,CA Osasuna,Villarreal CF,1.0,3.0,post
+401882762,2026-12-19 21:00:00,2026,83,89,FC Barcelona,Real Sociedad,3.0,0.0,post
