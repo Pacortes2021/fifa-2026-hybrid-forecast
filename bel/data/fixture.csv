@@ -1,8 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-401878910,2026-12-20 13:30:00,2026,559,441,Standard Liège,Anderlecht,,,pre,False
-401878909,2026-12-20 16:00:00,2026,936,5786,Sint-Truiden,KV Kortrijk,,,pre,False
-401878908,2026-12-20 18:30:00,2026,5807,570,Union Saint-Gilloise,Club Brugge,,,pre,False
-401878907,2026-12-20 19:15:00,2026,606,3611,KVC Westerlo,Gent,,,pre,False
 401878906,2026-12-26 13:30:00,2026,570,3616,Club Brugge,Charleroi,,,pre,False
 401878903,2026-12-26 16:00:00,2026,5786,3610,KV Kortrijk,Cercle Brugge,,,pre,False
 401878902,2026-12-26 18:15:00,2026,5579,606,OH Leuven,KVC Westerlo,,,pre,False

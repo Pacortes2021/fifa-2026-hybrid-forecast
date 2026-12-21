@@ -1,6 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,status_name,aplazado
-401878308,2026-12-20 12:00:00,2026,263,256,Aberdeen,Celtic,,,pre,STATUS_SCHEDULED,False
-401878304,2026-12-20 14:30:00,2026,257,262,Rangers,Heart of Midlothian,,,pre,STATUS_SCHEDULED,False
 401878300,2026-12-26 15:00:00,2026,254,264,Falkirk,Dundee United,,,pre,STATUS_SCHEDULED,False
 401878297,2026-12-26 15:00:00,2026,267,263,St Johnstone,Aberdeen,,,pre,STATUS_SCHEDULED,False
 401878302,2026-12-26 15:00:00,2026,256,266,Celtic,Motherwell,,,pre,STATUS_SCHEDULED,False

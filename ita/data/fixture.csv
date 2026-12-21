@@ -1,9 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-401874836,2026-12-20 12:30:00,2026,109,107,Fiorentina,Bologna,,,pre,False
-401874785,2026-12-20 15:00:00,2026,239,2925,Torino,Cagliari,,,pre,False
-401875118,2026-12-20 15:00:00,2026,17530,4007,Venezia,Monza,,,pre,False
-401875045,2026-12-20 18:00:00,2026,3263,118,Genoa,Udinese,,,pre,False
-401874777,2026-12-20 20:45:00,2026,105,114,Atalanta,Napoli,,,pre,False
 401875057,2027-01-02 12:30:00,2026,2925,3263,Cagliari,Genoa,,,pre,False
 401875014,2027-01-02 15:00:00,2026,109,112,Fiorentina,Lazio,,,pre,False
 401875042,2027-01-02 15:00:00,2026,239,17530,Torino,Venezia,,,pre,False

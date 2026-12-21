@@ -1,7 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,status_name,aplazado
-401888362,2026-12-20 13:30:00,2026,996,132334,Genclerbirligi,Corum FK,,,pre,STATUS_SECOND_HALF,False
-401888214,2026-12-20 16:00:00,2026,11429,20070,Samsunspor,Gaziantep FK,,,pre,STATUS_SCHEDULED,False
-401888215,2026-12-20 19:00:00,2026,1895,7656,Besiktas,Caykur Rizespor,,,pre,STATUS_SCHEDULED,False
 401888220,2026-12-21 20:00:00,2026,997,995,Trabzonspor,Kocaelispor,,,pre,STATUS_SCHEDULED,False
 401888213,2027-01-15 20:00:00,2026,20070,432,Gaziantep FK,Galatasaray,,,pre,STATUS_SCHEDULED,False
 401888210,2027-01-16 13:30:00,2026,7656,996,Caykur Rizespor,Genclerbirligi,,,pre,STATUS_SCHEDULED,False

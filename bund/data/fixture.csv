@@ -1,7 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-401884697,2026-12-20 15:30:00,2026,126,134,SC Freiburg,VfB Stuttgart,,,pre,False
-401884694,2026-12-20 17:30:00,2026,598,7911,1. FC Union Berlin,TSG Hoffenheim,,,pre,False
-401884693,2026-12-20 19:30:00,2026,133,268,Schalke 04,Borussia Mönchengladbach,,,pre,False
 401884691,2027-01-08 20:30:00,2026,124,2950,Borussia Dortmund,Mainz,,,pre,False
 401884688,2027-01-09 15:30:00,2026,125,133,Eintracht Frankfurt,Schalke 04,,,pre,False
 401884685,2027-01-09 15:30:00,2026,122,126,FC Cologne,SC Freiburg,,,pre,False

@@ -1841,3 +1841,6 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401884695,2026-12-19 15:30:00,2026,2950,122,Mainz,FC Cologne,2.0,2.0,post
 401884692,2026-12-19 15:30:00,2026,10388,127,SV Elversberg,Hamburg SV,1.0,1.0,post
 401884699,2026-12-19 18:30:00,2026,11420,124,RB Leipzig,Borussia Dortmund,2.0,0.0,post
+401884697,2026-12-20 15:30:00,2026,126,134,SC Freiburg,VfB Stuttgart,2.0,1.0,post
+401884694,2026-12-20 17:30:00,2026,598,7911,1. FC Union Berlin,TSG Hoffenheim,1.0,5.0,post
+401884693,2026-12-20 19:30:00,2026,133,268,Schalke 04,Borussia Mönchengladbach,2.0,1.0,post
