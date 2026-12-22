@@ -1,5 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-401879202,2026-12-21 20:00:00,2026,363,362,Chelsea,Aston Villa,,,pre,False
 401878737,2026-12-26 12:30:00,2026,362,357,Aston Villa,Leeds United,,,pre,False
 401878731,2026-12-26 15:00:00,2026,367,349,Tottenham Hotspur,AFC Bournemouth,,,pre,False
 401879196,2026-12-26 15:00:00,2026,373,337,Ipswich Town,Brentford,,,pre,False

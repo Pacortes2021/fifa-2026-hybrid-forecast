@@ -1860,3 +1860,5 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401885361,2026-12-20 15:30:00,2026,3472,3696,Nacional,Moreirense,1.0,1.0,post
 401885365,2026-12-20 18:00:00,2026,21610,552,Estrela,Maritimo,1.0,1.0,post
 401885359,2026-12-20 20:30:00,2026,12215,5309,Santa Clara,Vitoria de Guimaraes,1.0,1.0,post
+401885360,2026-12-21 18:45:00,2026,3822,1929,Rio Ave,Benfica,2.0,5.0,post
+401885362,2026-12-21 20:45:00,2026,12698,437,Famalicao,Porto,3.0,4.0,post
