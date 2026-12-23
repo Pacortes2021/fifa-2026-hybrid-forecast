@@ -40,11 +40,11 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401875059,2027-01-17 20:45:00,2026,111,3263,Juventus,Genoa,,,pre,False
 401875132,2027-01-18 20:45:00,2026,17530,4057,Venezia,Frosinone,,,pre,False
 401875024,2027-01-22 20:45:00,2026,107,105,Bologna,Atalanta,,,pre,False
-401875135,2027-01-23 15:00:00,2026,3263,115,Genoa,Parma,,,pre,False
+401875022,2027-01-23 15:00:00,2026,109,3997,Fiorentina,Sassuolo,,,pre,False
 401874790,2027-01-23 15:00:00,2026,113,239,Lecce,Torino,,,pre,False
 401874856,2027-01-23 18:00:00,2026,110,17530,Inter,Venezia,,,pre,False
 401874824,2027-01-23 20:45:00,2026,104,118,AS Roma,Udinese,,,pre,False
-401875022,2027-01-24 12:30:00,2026,109,3997,Fiorentina,Sassuolo,,,pre,False
+401875135,2027-01-24 12:30:00,2026,3263,115,Genoa,Parma,,,pre,False
 401874804,2027-01-24 15:00:00,2026,2572,114,Como,Napoli,,,pre,False
 401875061,2027-01-24 18:00:00,2026,4057,103,Frosinone,AC Milan,,,pre,False
 401875012,2027-01-24 20:45:00,2026,111,2925,Juventus,Cagliari,,,pre,False

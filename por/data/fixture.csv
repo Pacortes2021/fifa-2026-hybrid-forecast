@@ -1,6 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-401885363,2026-12-22 18:45:00,2026,2994,21607,Braga,Académico de Viseu,,,pre,False
-401885358,2026-12-22 20:45:00,2026,2250,12216,Sporting CP,Estoril,,,pre,False
 401885351,2026-12-27 15:30:00,2026,12215,21610,Santa Clara,Estrela,,,pre,False
 401885354,2026-12-28 18:00:00,2026,552,2994,Maritimo,Braga,,,pre,False
 401885355,2026-12-28 18:45:00,2026,3699,15784,Gil Vicente,Arouca,,,pre,False

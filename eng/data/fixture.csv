@@ -69,69 +69,69 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401879153,2027-01-31 14:00:00,2026,367,366,Tottenham Hotspur,Sunderland,,,pre,False
 401879154,2027-01-31 16:30:00,2026,382,359,Manchester City,Arsenal,,,pre,False
 401878715,2027-02-01 20:00:00,2026,337,360,Brentford,Manchester United,,,pre,False
-401878709,2027-02-06 15:00:00,2026,366,362,Sunderland,Aston Villa,,,pre,False
-401879147,2027-02-06 15:00:00,2026,393,337,Nottingham Forest,Brentford,,,pre,False
-401878710,2027-02-06 15:00:00,2026,357,349,Leeds United,AFC Bournemouth,,,pre,False
-401879149,2027-02-06 15:00:00,2026,373,367,Ipswich Town,Tottenham Hotspur,,,pre,False
-401879148,2027-02-06 15:00:00,2026,360,363,Manchester United,Chelsea,,,pre,False
-401879151,2027-02-06 15:00:00,2026,368,361,Everton,Newcastle United,,,pre,False
-401879152,2027-02-06 15:00:00,2026,384,388,Crystal Palace,Coventry City,,,pre,False
+401878710,2027-02-05 20:00:00,2026,357,349,Leeds United,AFC Bournemouth,,,pre,False
+401879149,2027-02-06 12:30:00,2026,373,367,Ipswich Town,Tottenham Hotspur,,,pre,False
 401878711,2027-02-06 15:00:00,2026,331,306,Brighton & Hove Albion,Hull City,,,pre,False
-401878712,2027-02-06 15:00:00,2026,359,364,Arsenal,Liverpool,,,pre,False
-401879150,2027-02-06 15:00:00,2026,370,382,Fulham,Manchester City,,,pre,False
-401879140,2027-02-10 20:00:00,2026,367,382,Tottenham Hotspur,Manchester City,,,pre,False
-401879141,2027-02-10 20:00:00,2026,361,363,Newcastle United,Chelsea,,,pre,False
-401879142,2027-02-10 20:00:00,2026,360,331,Manchester United,Brighton & Hove Albion,,,pre,False
-401878706,2027-02-10 20:00:00,2026,373,359,Ipswich Town,Arsenal,,,pre,False
-401879143,2027-02-10 20:00:00,2026,306,366,Hull City,Sunderland,,,pre,False
-401879144,2027-02-10 20:00:00,2026,370,393,Fulham,Nottingham Forest,,,pre,False
-401878708,2027-02-10 20:00:00,2026,384,337,Crystal Palace,Brentford,,,pre,False
-401879145,2027-02-10 20:00:00,2026,388,364,Coventry City,Liverpool,,,pre,False
-401879146,2027-02-10 20:00:00,2026,362,349,Aston Villa,AFC Bournemouth,,,pre,False
-401878707,2027-02-10 20:00:00,2026,368,357,Everton,Leeds United,,,pre,False
-401878703,2027-02-20 15:00:00,2026,364,306,Liverpool,Hull City,,,pre,False
-401878702,2027-02-20 15:00:00,2026,366,368,Sunderland,Everton,,,pre,False
-401879134,2027-02-20 15:00:00,2026,393,360,Nottingham Forest,Manchester United,,,pre,False
+401879152,2027-02-06 15:00:00,2026,384,388,Crystal Palace,Coventry City,,,pre,False
+401879147,2027-02-06 15:00:00,2026,393,337,Nottingham Forest,Brentford,,,pre,False
+401878709,2027-02-06 15:00:00,2026,366,362,Sunderland,Aston Villa,,,pre,False
+401879148,2027-02-06 17:30:00,2026,360,363,Manchester United,Chelsea,,,pre,False
+401879150,2027-02-07 14:00:00,2026,370,382,Fulham,Manchester City,,,pre,False
+401879151,2027-02-07 14:00:00,2026,368,361,Everton,Newcastle United,,,pre,False
+401878712,2027-02-07 16:30:00,2026,359,364,Arsenal,Liverpool,,,pre,False
+401879146,2027-02-09 19:30:00,2026,362,349,Aston Villa,AFC Bournemouth,,,pre,False
+401878708,2027-02-09 19:30:00,2026,384,337,Crystal Palace,Brentford,,,pre,False
+401879143,2027-02-09 19:30:00,2026,306,366,Hull City,Sunderland,,,pre,False
+401879142,2027-02-09 20:15:00,2026,360,331,Manchester United,Brighton & Hove Albion,,,pre,False
+401879141,2027-02-10 19:30:00,2026,361,363,Newcastle United,Chelsea,,,pre,False
+401879145,2027-02-10 19:30:00,2026,388,364,Coventry City,Liverpool,,,pre,False
+401878707,2027-02-10 19:30:00,2026,368,357,Everton,Leeds United,,,pre,False
+401879144,2027-02-10 19:30:00,2026,370,393,Fulham,Nottingham Forest,,,pre,False
+401879140,2027-02-10 20:15:00,2026,367,382,Tottenham Hotspur,Manchester City,,,pre,False
+401878706,2027-02-11 20:00:00,2026,373,359,Ipswich Town,Arsenal,,,pre,False
+401878705,2027-02-20 12:30:00,2026,359,370,Arsenal,Fulham,,,pre,False
 401879136,2027-02-20 15:00:00,2026,357,362,Leeds United,Aston Villa,,,pre,False
-401879135,2027-02-20 15:00:00,2026,382,361,Manchester City,Newcastle United,,,pre,False
-401879137,2027-02-20 15:00:00,2026,331,367,Brighton & Hove Albion,Tottenham Hotspur,,,pre,False
-401879139,2027-02-20 15:00:00,2026,349,384,AFC Bournemouth,Crystal Palace,,,pre,False
-401878705,2027-02-20 15:00:00,2026,359,370,Arsenal,Fulham,,,pre,False
 401878704,2027-02-20 15:00:00,2026,363,373,Chelsea,Ipswich Town,,,pre,False
+401878702,2027-02-20 15:00:00,2026,366,368,Sunderland,Everton,,,pre,False
+401879139,2027-02-20 15:00:00,2026,349,384,AFC Bournemouth,Crystal Palace,,,pre,False
 401879138,2027-02-20 15:00:00,2026,337,388,Brentford,Coventry City,,,pre,False
-401879133,2027-02-27 15:00:00,2026,362,363,Aston Villa,Chelsea,,,pre,False
+401879135,2027-02-20 17:30:00,2026,382,361,Manchester City,Newcastle United,,,pre,False
+401878703,2027-02-21 14:00:00,2026,364,306,Liverpool,Hull City,,,pre,False
+401879134,2027-02-21 16:30:00,2026,393,360,Nottingham Forest,Manchester United,,,pre,False
+401879137,2027-02-22 20:00:00,2026,331,367,Brighton & Hove Albion,Tottenham Hotspur,,,pre,False
+401878699,2027-02-26 20:00:00,2026,370,357,Fulham,Leeds United,,,pre,False
+401878698,2027-02-27 12:30:00,2026,306,382,Hull City,Manchester City,,,pre,False
 401879132,2027-02-27 15:00:00,2026,388,349,Coventry City,AFC Bournemouth,,,pre,False
 401878701,2027-02-27 15:00:00,2026,384,366,Crystal Palace,Sunderland,,,pre,False
 401878700,2027-02-27 15:00:00,2026,368,393,Everton,Nottingham Forest,,,pre,False
-401878698,2027-02-27 15:00:00,2026,306,382,Hull City,Manchester City,,,pre,False
 401879131,2027-02-27 15:00:00,2026,373,331,Ipswich Town,Brighton & Hove Albion,,,pre,False
-401878697,2027-02-27 15:00:00,2026,360,359,Manchester United,Arsenal,,,pre,False
 401879130,2027-02-27 15:00:00,2026,361,337,Newcastle United,Brentford,,,pre,False
-401879129,2027-02-27 15:00:00,2026,367,364,Tottenham Hotspur,Liverpool,,,pre,False
-401878699,2027-02-27 15:00:00,2026,370,357,Fulham,Leeds United,,,pre,False
-401878694,2027-03-03 20:00:00,2026,357,306,Leeds United,Hull City,,,pre,False
+401879129,2027-02-27 17:30:00,2026,367,364,Tottenham Hotspur,Liverpool,,,pre,False
+401879133,2027-02-28 14:00:00,2026,362,363,Aston Villa,Chelsea,,,pre,False
+401878697,2027-02-28 16:30:00,2026,360,359,Manchester United,Arsenal,,,pre,False
+401879122,2027-03-03 20:00:00,2026,366,360,Sunderland,Manchester United,,,pre,False
 401879123,2027-03-03 20:00:00,2026,393,361,Nottingham Forest,Newcastle United,,,pre,False
 401879124,2027-03-03 20:00:00,2026,382,368,Manchester City,Everton,,,pre,False
 401879125,2027-03-03 20:00:00,2026,364,362,Liverpool,Aston Villa,,,pre,False
-401879122,2027-03-03 20:00:00,2026,366,360,Sunderland,Manchester United,,,pre,False
-401879126,2027-03-03 20:00:00,2026,363,388,Chelsea,Coventry City,,,pre,False
+401878694,2027-03-03 20:00:00,2026,357,306,Leeds United,Hull City,,,pre,False
+401878695,2027-03-03 20:00:00,2026,331,370,Brighton & Hove Albion,Fulham,,,pre,False
 401879127,2027-03-03 20:00:00,2026,337,373,Brentford,Ipswich Town,,,pre,False
 401878696,2027-03-03 20:00:00,2026,359,384,Arsenal,Crystal Palace,,,pre,False
 401879128,2027-03-03 20:00:00,2026,349,367,AFC Bournemouth,Tottenham Hotspur,,,pre,False
-401878695,2027-03-03 20:00:00,2026,331,370,Brighton & Hove Albion,Fulham,,,pre,False
-401879116,2027-03-13 15:00:00,2026,367,393,Tottenham Hotspur,Nottingham Forest,,,pre,False
-401879117,2027-03-13 15:00:00,2026,366,337,Sunderland,Brentford,,,pre,False
-401879118,2027-03-13 15:00:00,2026,360,368,Manchester United,Everton,,,pre,False
-401878690,2027-03-13 15:00:00,2026,364,373,Liverpool,Ipswich Town,,,pre,False
-401879119,2027-03-13 15:00:00,2026,357,331,Leeds United,Brighton & Hove Albion,,,pre,False
+401879126,2027-03-03 20:00:00,2026,363,388,Chelsea,Coventry City,,,pre,False
 401878691,2027-03-13 15:00:00,2026,384,370,Crystal Palace,Fulham,,,pre,False
-401878693,2027-03-13 15:00:00,2026,363,359,Chelsea,Arsenal,,,pre,False
-401879120,2027-03-13 15:00:00,2026,362,306,Aston Villa,Hull City,,,pre,False
 401879121,2027-03-13 15:00:00,2026,349,361,AFC Bournemouth,Newcastle United,,,pre,False
+401879120,2027-03-13 15:00:00,2026,362,306,Aston Villa,Hull City,,,pre,False
+401878693,2027-03-13 15:00:00,2026,363,359,Chelsea,Arsenal,,,pre,False
 401878692,2027-03-13 15:00:00,2026,388,382,Coventry City,Manchester City,,,pre,False
+401879119,2027-03-13 15:00:00,2026,357,331,Leeds United,Brighton & Hove Albion,,,pre,False
+401878690,2027-03-13 15:00:00,2026,364,373,Liverpool,Ipswich Town,,,pre,False
+401879118,2027-03-13 15:00:00,2026,360,368,Manchester United,Everton,,,pre,False
+401879117,2027-03-13 15:00:00,2026,366,337,Sunderland,Brentford,,,pre,False
+401879116,2027-03-13 15:00:00,2026,367,393,Tottenham Hotspur,Nottingham Forest,,,pre,False
+401879107,2027-03-20 15:00:00,2026,361,357,Newcastle United,Leeds United,,,pre,False
 401879108,2027-03-20 15:00:00,2026,382,360,Manchester City,Manchester United,,,pre,False
 401878689,2027-03-20 15:00:00,2026,393,362,Nottingham Forest,Aston Villa,,,pre,False
-401879107,2027-03-20 15:00:00,2026,361,357,Newcastle United,Leeds United,,,pre,False
 401879109,2027-03-20 15:00:00,2026,373,384,Ipswich Town,Crystal Palace,,,pre,False
 401879110,2027-03-20 15:00:00,2026,306,363,Hull City,Chelsea,,,pre,False
 401879111,2027-03-20 15:00:00,2026,370,364,Fulham,Liverpool,,,pre,False
