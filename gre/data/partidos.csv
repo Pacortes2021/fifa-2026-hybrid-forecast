@@ -1449,3 +1449,4 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401896801,2026-12-20 17:30:00,2026,443,2575,Panathinaikos,Iraklis,3,1,post,STATUS_FULL_TIME
 401896802,2026-12-20 18:30:00,2026,1010,132429,OFI Crete,Kalamata,1,0,post,STATUS_FULL_TIME
 401896707,2026-12-20 19:30:00,2026,11553,887,Aris,AEK Athens,0,0,post,STATUS_FULL_TIME
+401896717,2026-12-23 20:00:00,2026,435,887,Olympiacos,AEK Athens,1,1,post,STATUS_FULL_TIME

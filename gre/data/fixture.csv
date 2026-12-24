@@ -1,5 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,status_name,aplazado
-401896717,2026-12-23 20:00:00,2026,435,887,Olympiacos,AEK Athens,,,pre,STATUS_SCHEDULED,False
 401896700,2027-01-09 17:00:00,2026,5276,1010,Levadiakos,OFI Crete,,,pre,STATUS_SCHEDULED,False
 401896703,2027-01-09 19:00:00,2026,887,6790,AEK Athens,Atromitos,,,pre,STATUS_SCHEDULED,False
 401896800,2027-01-09 19:30:00,2026,132429,435,Kalamata,Olympiacos,,,pre,STATUS_SCHEDULED,False
