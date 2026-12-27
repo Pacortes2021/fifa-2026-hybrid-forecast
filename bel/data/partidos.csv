@@ -1894,3 +1894,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401878909,2026-12-20 16:00:00,2026,936,5786,Sint-Truiden,KV Kortrijk,5.0,1.0,post
 401878908,2026-12-20 18:30:00,2026,5807,570,Union Saint-Gilloise,Club Brugge,2.0,2.0,post
 401878907,2026-12-20 19:15:00,2026,606,3611,KVC Westerlo,Gent,3.0,2.0,post
+401878906,2026-12-26 13:30:00,2026,570,3616,Club Brugge,Charleroi,2.0,2.0,post
+401878903,2026-12-26 16:00:00,2026,5786,3610,KV Kortrijk,Cercle Brugge,0.0,1.0,post
+401878902,2026-12-26 18:15:00,2026,5579,606,OH Leuven,KVC Westerlo,0.0,0.0,post
+401878899,2026-12-26 20:45:00,2026,131235,13450,RAAL La Louvière,Waasland-Beveren,0.0,1.0,post
+401878898,2026-12-26 20:45:00,2026,559,5807,Standard Liège,Union Saint-Gilloise,0.0,3.0,post
