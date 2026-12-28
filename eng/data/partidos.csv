@@ -2291,3 +2291,6 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401878734,2026-12-26 15:00:00,2026,370,331,Fulham,Brighton & Hove Albion,0.0,4.0,post
 401878733,2026-12-26 17:30:00,2026,306,364,Hull City,Liverpool,1.0,1.0,post
 401878732,2026-12-26 20:00:00,2026,361,382,Newcastle United,Manchester City,1.0,2.0,post
+401878736,2026-12-27 14:00:00,2026,388,363,Coventry City,Chelsea,1.0,3.0,post
+401879195,2026-12-27 16:30:00,2026,360,393,Manchester United,Nottingham Forest,2.0,0.0,post
+401878735,2026-12-27 19:00:00,2026,384,359,Crystal Palace,Arsenal,1.0,1.0,post

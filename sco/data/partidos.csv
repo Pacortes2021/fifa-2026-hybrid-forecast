@@ -1188,3 +1188,4 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401878302,2026-12-26 15:00:00,2026,256,266,Celtic,Motherwell,1,1,post,STATUS_FULL_TIME
 401878301,2026-12-26 15:00:00,2026,261,250,Dundee,St Mirren,3,2,post,STATUS_FULL_TIME
 401878298,2026-12-26 17:45:00,2026,260,257,Kilmarnock,Rangers,1,4,post,STATUS_FULL_TIME
+401878299,2026-12-27 12:00:00,2026,262,258,Heart of Midlothian,Hibernian,1,0,post,STATUS_FULL_TIME

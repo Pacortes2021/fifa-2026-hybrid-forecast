@@ -1,8 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-401878901,2026-12-27 13:30:00,2026,441,936,Anderlecht,Sint-Truiden,,,pre,False
-401878905,2026-12-27 16:00:00,2026,938,22269,Genk,Lommel SK,,,pre,False
-401878904,2026-12-27 18:30:00,2026,3611,17544,Gent,Antwerp,,,pre,False
-401878900,2026-12-27 19:15:00,2026,7879,4691,KV Mechelen,Zulte-Waregem,,,pre,False
 401878896,2027-01-15 20:45:00,2026,13450,570,Waasland-Beveren,Club Brugge,,,pre,False
 401878890,2027-01-16 16:00:00,2026,22269,441,Lommel SK,Anderlecht,,,pre,False
 401878894,2027-01-16 18:15:00,2026,5807,131235,Union Saint-Gilloise,RAAL La Louvière,,,pre,False

@@ -1899,3 +1899,7 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401878902,2026-12-26 18:15:00,2026,5579,606,OH Leuven,KVC Westerlo,0.0,0.0,post
 401878899,2026-12-26 20:45:00,2026,131235,13450,RAAL La Louvière,Waasland-Beveren,0.0,1.0,post
 401878898,2026-12-26 20:45:00,2026,559,5807,Standard Liège,Union Saint-Gilloise,0.0,3.0,post
+401878901,2026-12-27 13:30:00,2026,441,936,Anderlecht,Sint-Truiden,2.0,2.0,post
+401878905,2026-12-27 16:00:00,2026,938,22269,Genk,Lommel SK,0.0,1.0,post
+401878904,2026-12-27 18:30:00,2026,3611,17544,Gent,Antwerp,3.0,0.0,post
+401878900,2026-12-27 19:15:00,2026,7879,4691,KV Mechelen,Zulte-Waregem,2.0,1.0,post

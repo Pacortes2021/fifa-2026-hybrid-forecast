@@ -1,5 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-401885351,2026-12-27 15:30:00,2026,12215,21610,Santa Clara,Estrela,,,pre,False
 401885354,2026-12-28 18:00:00,2026,552,2994,Maritimo,Braga,,,pre,False
 401885355,2026-12-28 18:45:00,2026,3699,15784,Gil Vicente,Arouca,,,pre,False
 401885352,2026-12-28 20:45:00,2026,437,3472,Porto,Nacional,,,pre,False
@@ -12,15 +11,15 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401885400,2027-01-04 20:15:00,2026,12216,552,Estoril,Maritimo,,,pre,False
 401885347,2027-01-10 15:30:00,2026,21613,552,Alverca,Maritimo,,,pre,False
 401885342,2027-01-10 15:30:00,2026,3472,3699,Nacional,Gil Vicente,,,pre,False
-401885348,2027-01-10 20:00:00,2026,21607,21581,Académico de Viseu,Casa Pia,,,pre,False
-401885345,2027-01-10 20:00:00,2026,15784,1929,Arouca,Benfica,,,pre,False
-401885344,2027-01-10 20:00:00,2026,2994,437,Braga,Porto,,,pre,False
-401885341,2027-01-10 20:00:00,2026,3822,3696,Rio Ave,Moreirense,,,pre,False
-401885346,2027-01-11 20:00:00,2026,21610,12216,Estrela,Estoril,,,pre,False
-401885343,2027-01-11 20:00:00,2026,12698,5309,Famalicao,Vitoria de Guimaraes,,,pre,False
+401885348,2027-01-10 18:00:00,2026,21607,21581,Académico de Viseu,Casa Pia,,,pre,False
+401885345,2027-01-10 18:00:00,2026,15784,1929,Arouca,Benfica,,,pre,False
+401885341,2027-01-10 18:00:00,2026,3822,3696,Rio Ave,Moreirense,,,pre,False
+401885344,2027-01-10 20:30:00,2026,2994,437,Braga,Porto,,,pre,False
+401885343,2027-01-11 18:45:00,2026,12698,5309,Famalicao,Vitoria de Guimaraes,,,pre,False
+401885346,2027-01-11 20:15:00,2026,21610,12216,Estrela,Estoril,,,pre,False
 401885334,2027-01-15 20:15:00,2026,21613,437,Alverca,Porto,,,pre,False
 401885333,2027-01-16 15:30:00,2026,3472,12215,Nacional,Santa Clara,,,pre,False
-401885335,2027-01-16 20:00:00,2026,2994,3696,Braga,Moreirense,,,pre,False
+401885335,2027-01-16 18:00:00,2026,2994,3696,Braga,Moreirense,,,pre,False
 401885339,2027-01-16 20:30:00,2026,2250,21610,Sporting CP,Estrela,,,pre,False
 401885336,2027-01-17 15:30:00,2026,21581,552,Casa Pia,Maritimo,,,pre,False
 401885332,2027-01-17 18:00:00,2026,21607,1929,Académico de Viseu,Benfica,,,pre,False
