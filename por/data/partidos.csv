@@ -1865,3 +1865,6 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401885363,2026-12-22 18:45:00,2026,2994,21607,Braga,Académico de Viseu,3.0,2.0,post
 401885358,2026-12-22 20:45:00,2026,2250,12216,Sporting CP,Estoril,3.0,1.0,post
 401885351,2026-12-27 15:30:00,2026,12215,21610,Santa Clara,Estrela,4.0,0.0,post
+401885354,2026-12-28 18:00:00,2026,552,2994,Maritimo,Braga,0.0,2.0,post
+401885355,2026-12-28 18:45:00,2026,3699,15784,Gil Vicente,Arouca,1.0,1.0,post
+401885352,2026-12-28 20:45:00,2026,437,3472,Porto,Nacional,3.0,1.0,post
