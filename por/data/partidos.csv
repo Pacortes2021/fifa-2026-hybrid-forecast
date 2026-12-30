@@ -1868,3 +1868,5 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401885354,2026-12-28 18:00:00,2026,552,2994,Maritimo,Braga,0.0,2.0,post
 401885355,2026-12-28 18:45:00,2026,3699,15784,Gil Vicente,Arouca,1.0,1.0,post
 401885352,2026-12-28 20:45:00,2026,437,3472,Porto,Nacional,3.0,1.0,post
+401885357,2026-12-29 18:45:00,2026,21581,12698,Casa Pia,Famalicao,2.0,2.0,post
+401885350,2026-12-29 20:45:00,2026,1929,2250,Benfica,Sporting CP,3.0,1.0,post
