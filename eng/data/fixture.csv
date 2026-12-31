@@ -1,11 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-401878730,2026-12-30 19:30:00,2026,388,337,Coventry City,Brentford,,,pre,False
-401879193,2026-12-30 19:30:00,2026,384,349,Crystal Palace,AFC Bournemouth,,,pre,False
-401879191,2026-12-30 19:30:00,2026,370,359,Fulham,Arsenal,,,pre,False
-401879188,2026-12-30 19:30:00,2026,360,366,Manchester United,Sunderland,,,pre,False
-401879187,2026-12-30 19:30:00,2026,361,393,Newcastle United,Nottingham Forest,,,pre,False
-401879194,2026-12-30 20:15:00,2026,362,364,Aston Villa,Liverpool,,,pre,False
-401879189,2026-12-30 20:15:00,2026,373,363,Ipswich Town,Chelsea,,,pre,False
 401879182,2027-01-01 20:00:00,2026,357,368,Leeds United,Everton,,,pre,False
 401878728,2027-01-02 12:30:00,2026,331,360,Brighton & Hove Albion,Manchester United,,,pre,False
 401879185,2027-01-02 15:00:00,2026,359,373,Arsenal,Ipswich Town,,,pre,False
