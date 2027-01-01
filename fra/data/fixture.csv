@@ -44,18 +44,18 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401876330,2027-02-06 21:00:00,2026,3236,179,Le Havre,Toulouse,,,pre,False
 401876331,2027-02-06 21:00:00,2026,172,174,Auxerre,Monaco,,,pre,False
 401876323,2027-02-07 20:45:00,2026,160,176,Paris Saint-Germain,Marseille,,,pre,False
-401876314,2027-02-13 21:00:00,2026,179,174,Toulouse,Monaco,,,pre,False
-401876315,2027-02-13 21:00:00,2026,6851,170,Paris FC,Troyes,,,pre,False
+401876322,2027-02-13 20:45:00,2026,172,180,Auxerre,Strasbourg,,,pre,False
+401876318,2027-02-13 20:45:00,2026,273,3236,Lorient,Le Havre,,,pre,False
+401876315,2027-02-13 20:45:00,2026,6851,170,Paris FC,Troyes,,,pre,False
 401876316,2027-02-13 21:00:00,2026,176,7868,Marseille,Angers,,,pre,False
 401876317,2027-02-13 21:00:00,2026,167,175,Lyon,Lens,,,pre,False
-401876318,2027-02-13 21:00:00,2026,273,3236,Lorient,Le Havre,,,pre,False
-401876319,2027-02-13 21:00:00,2026,166,2502,Lille,Nice,,,pre,False
 401876320,2027-02-13 21:00:00,2026,2697,160,Le Mans,Paris Saint-Germain,,,pre,False
 401876321,2027-02-13 21:00:00,2026,6997,169,Brest,Rennes,,,pre,False
-401876322,2027-02-13 21:00:00,2026,172,180,Auxerre,Strasbourg,,,pre,False
+401876319,2027-02-13 21:00:00,2026,166,2502,Lille,Nice,,,pre,False
+401876314,2027-02-14 15:00:00,2026,179,174,Toulouse,Monaco,,,pre,False
+401876307,2027-02-20 21:00:00,2026,160,6997,Paris Saint-Germain,Brest,,,pre,False
 401876305,2027-02-20 21:00:00,2026,180,176,Strasbourg,Marseille,,,pre,False
 401876306,2027-02-20 21:00:00,2026,169,179,Rennes,Toulouse,,,pre,False
-401876307,2027-02-20 21:00:00,2026,160,6997,Paris Saint-Germain,Brest,,,pre,False
 401876308,2027-02-20 21:00:00,2026,2502,172,Nice,Auxerre,,,pre,False
 401876309,2027-02-20 21:00:00,2026,174,2697,Monaco,Le Mans,,,pre,False
 401876311,2027-02-20 21:00:00,2026,175,170,Lens,Troyes,,,pre,False

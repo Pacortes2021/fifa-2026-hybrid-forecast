@@ -1,1 +1,451 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
+401949752,2027-01-24 17:00:00,2027,20,4,Unión de Santa Fe,Belgrano,,,pre,False
+401949755,2027-01-24 17:00:00,2027,19,2975,Talleres de Córdoba,Instituto,,,pre,False
+401949787,2027-01-24 17:00:00,2027,10158,9785,Sarmiento,Atlético Tucumán,,,pre,False
+401949769,2027-01-24 17:00:00,2027,16,9,River Plate,Gimnasia La Plata,,,pre,False
+401949767,2027-01-24 17:00:00,2027,15,6756,Racing Club,Godoy Cruz,,,pre,False
+401949774,2027-01-24 17:00:00,2027,14,10060,Newell's Old Boys,Barracas Central,,,pre,False
+401949753,2027-01-24 17:00:00,2027,12,18,Lanús,San Lorenzo,,,pre,False
+401949771,2027-01-24 17:00:00,2027,7767,21,Tigre,Vélez Sarsfield,,,pre,False
+401949756,2027-01-24 17:00:00,2027,10,235,Huracán,Banfield,,,pre,False
+401949773,2027-01-24 17:00:00,2027,8,5,Estudiantes de La Plata,Boca Juniors,,,pre,False
+401949750,2027-01-24 17:00:00,2027,17702,17,Deportivo Riestra,Rosario Central,,,pre,False
+401950048,2027-01-24 17:00:00,2027,18260,11,Deportivo Madryn,Independiente,,,pre,False
+401949782,2027-01-24 17:00:00,2027,11989,8950,Central Córdoba,Defensa y Justicia,,,pre,False
+401949766,2027-01-24 17:00:00,2027,3,11972,Argentinos Juniors,Gimnasia Mendoza,,,pre,False
+401949768,2027-01-24 17:00:00,2027,9744,7764,Independiente Rivadavia,Platense,,,pre,False
+401949770,2027-01-31 17:00:00,2027,21,9744,Vélez Sarsfield,Independiente Rivadavia,,,pre,False
+401949795,2027-01-31 17:00:00,2027,18,20,San Lorenzo,Unión de Santa Fe,,,pre,False
+401949786,2027-01-31 17:00:00,2027,17,10158,Rosario Central,Sarmiento,,,pre,False
+401950066,2027-01-31 17:00:00,2027,7764,18260,Platense,Deportivo Madryn,,,pre,False
+401949762,2027-01-31 17:00:00,2027,2975,10,Instituto,Huracán,,,pre,False
+401949781,2027-01-31 17:00:00,2027,11,8,Independiente,Estudiantes de La Plata,,,pre,False
+401949751,2027-01-31 17:00:00,2027,6756,3,Godoy Cruz,Argentinos Juniors,,,pre,False
+401949798,2027-01-31 17:00:00,2027,9,15,Gimnasia La Plata,Racing Club,,,pre,False
+401949772,2027-01-31 17:00:00,2027,8950,14,Defensa y Justicia,Newell's Old Boys,,,pre,False
+401949763,2027-01-31 17:00:00,2027,5,19,Boca Juniors,Talleres de Córdoba,,,pre,False
+401949784,2027-01-31 17:00:00,2027,4,16,Belgrano,River Plate,,,pre,False
+401949777,2027-01-31 17:00:00,2027,10060,12,Barracas Central,Lanús,,,pre,False
+401949806,2027-01-31 17:00:00,2027,235,17702,Banfield,Deportivo Riestra,,,pre,False
+401949749,2027-01-31 17:00:00,2027,9785,11989,Atlético Tucumán,Central Córdoba,,,pre,False
+401949778,2027-01-31 17:00:00,2027,11972,7767,Gimnasia Mendoza,Tigre,,,pre,False
+401949805,2027-02-07 17:00:00,2027,15,4,Racing Club,Belgrano,,,pre,False
+401949797,2027-02-07 17:00:00,2027,20,10060,Unión de Santa Fe,Barracas Central,,,pre,False
+401949810,2027-02-07 17:00:00,2027,7767,6756,Tigre,Godoy Cruz,,,pre,False
+401949828,2027-02-07 17:00:00,2027,19,11,Talleres de Córdoba,Independiente,,,pre,False
+401949790,2027-02-07 17:00:00,2027,10158,235,Sarmiento,Banfield,,,pre,False
+401949800,2027-02-07 17:00:00,2027,17,9785,Rosario Central,Atlético Tucumán,,,pre,False
+401950049,2027-02-07 17:00:00,2027,14,11989,Newell's Old Boys,Central Córdoba,,,pre,False
+401949757,2027-02-07 17:00:00,2027,11972,9744,Gimnasia Mendoza,Independiente Rivadavia,,,pre,False
+401949815,2027-02-07 17:00:00,2027,10,16,Huracán,River Plate,,,pre,False
+401949826,2027-02-07 17:00:00,2027,12,8950,Lanús,Defensa y Justicia,,,pre,False
+401949764,2027-02-07 17:00:00,2027,8,7764,Estudiantes de La Plata,Platense,,,pre,False
+401949783,2027-02-07 17:00:00,2027,17702,2975,Deportivo Riestra,Instituto,,,pre,False
+401949878,2027-02-07 17:00:00,2027,18260,21,Deportivo Madryn,Vélez Sarsfield,,,pre,False
+401949776,2027-02-07 17:00:00,2027,5,18,Boca Juniors,San Lorenzo,,,pre,False
+401949831,2027-02-07 17:00:00,2027,3,9,Argentinos Juniors,Gimnasia La Plata,,,pre,False
+401949779,2027-02-14 17:00:00,2027,18,15,San Lorenzo,Racing Club,,,pre,False
+401949814,2027-02-14 17:00:00,2027,16,17702,River Plate,Deportivo Riestra,,,pre,False
+401949785,2027-02-14 17:00:00,2027,7764,19,Platense,Talleres de Córdoba,,,pre,False
+401949760,2027-02-14 17:00:00,2027,14,17,Newell's Old Boys,Rosario Central,,,pre,False
+401949838,2027-02-14 17:00:00,2027,2975,10158,Instituto,Sarmiento,,,pre,False
+401949879,2027-02-14 17:00:00,2027,9744,18260,Independiente Rivadavia,Deportivo Madryn,,,pre,False
+401949758,2027-02-14 17:00:00,2027,11,10,Independiente,Huracán,,,pre,False
+401950074,2027-02-14 17:00:00,2027,21,8,Vélez Sarsfield,Estudiantes de La Plata,,,pre,False
+401949796,2027-02-14 17:00:00,2027,9,7767,Gimnasia La Plata,Tigre,,,pre,False
+401949754,2027-02-14 17:00:00,2027,8950,20,Defensa y Justicia,Unión de Santa Fe,,,pre,False
+401949788,2027-02-14 17:00:00,2027,11989,12,Central Córdoba,Lanús,,,pre,False
+401949818,2027-02-14 17:00:00,2027,4,3,Belgrano,Argentinos Juniors,,,pre,False
+401949807,2027-02-14 17:00:00,2027,10060,5,Barracas Central,Boca Juniors,,,pre,False
+401949820,2027-02-14 17:00:00,2027,235,9785,Banfield,Atlético Tucumán,,,pre,False
+401949883,2027-02-14 17:00:00,2027,6756,11972,Godoy Cruz,Gimnasia Mendoza,,,pre,False
+401949791,2027-02-21 17:00:00,2027,20,11989,Unión de Santa Fe,Central Córdoba,,,pre,False
+401950025,2027-02-21 17:00:00,2027,7767,4,Tigre,Belgrano,,,pre,False
+401950030,2027-02-21 17:00:00,2027,19,21,Talleres de Córdoba,Vélez Sarsfield,,,pre,False
+401950029,2027-02-21 17:00:00,2027,10158,5,Sarmiento,Boca Juniors,,,pre,False
+401949884,2027-02-21 17:00:00,2027,17,235,Rosario Central,Banfield,,,pre,False
+401950079,2027-02-21 17:00:00,2027,16,8950,River Plate,Defensa y Justicia,,,pre,False
+401949792,2027-02-21 17:00:00,2027,15,10060,Racing Club,Barracas Central,,,pre,False
+401950050,2027-02-21 17:00:00,2027,12,14,Lanús,Newell's Old Boys,,,pre,False
+401950058,2027-02-21 17:00:00,2027,6756,18260,Godoy Cruz,Deportivo Madryn,,,pre,False
+401949761,2027-02-21 17:00:00,2027,11972,9,Gimnasia Mendoza,Gimnasia La Plata,,,pre,False
+401950051,2027-02-21 17:00:00,2027,8,9744,Estudiantes de La Plata,Independiente Rivadavia,,,pre,False
+401949811,2027-02-21 17:00:00,2027,17702,11,Deportivo Riestra,Independiente,,,pre,False
+401949824,2027-02-21 17:00:00,2027,9785,2975,Atlético Tucumán,Instituto,,,pre,False
+401949817,2027-02-21 17:00:00,2027,3,18,Argentinos Juniors,San Lorenzo,,,pre,False
+401949799,2027-02-21 17:00:00,2027,10,7764,Huracán,Platense,,,pre,False
+401950034,2027-02-28 17:00:00,2027,2975,17,Instituto,Rosario Central,,,pre,False
+401949813,2027-02-28 17:00:00,2027,21,10,Vélez Sarsfield,Huracán,,,pre,False
+401950083,2027-02-28 17:00:00,2027,18,7767,San Lorenzo,Tigre,,,pre,False
+401950032,2027-02-28 17:00:00,2027,7764,17702,Platense,Deportivo Riestra,,,pre,False
+401949823,2027-02-28 17:00:00,2027,14,20,Newell's Old Boys,Unión de Santa Fe,,,pre,False
+401950067,2027-02-28 17:00:00,2027,12,235,Lanús,Banfield,,,pre,False
+401950061,2027-02-28 17:00:00,2027,9744,19,Independiente Rivadavia,Talleres de Córdoba,,,pre,False
+401949819,2027-02-28 17:00:00,2027,4,11972,Belgrano,Gimnasia Mendoza,,,pre,False
+401949848,2027-02-28 17:00:00,2027,9,6756,Gimnasia La Plata,Godoy Cruz,,,pre,False
+401949775,2027-02-28 17:00:00,2027,10060,3,Barracas Central,Argentinos Juniors,,,pre,False
+401949855,2027-02-28 17:00:00,2027,5,9785,Boca Juniors,Atlético Tucumán,,,pre,False
+401949802,2027-02-28 17:00:00,2027,11,10158,Independiente,Sarmiento,,,pre,False
+401949816,2027-02-28 17:00:00,2027,8950,15,Defensa y Justicia,Racing Club,,,pre,False
+401949808,2027-02-28 17:00:00,2027,11989,16,Central Córdoba,River Plate,,,pre,False
+401950062,2027-02-28 17:00:00,2027,18260,8,Deportivo Madryn,Estudiantes de La Plata,,,pre,False
+401949780,2027-03-07 17:00:00,2027,20,12,Unión de Santa Fe,Lanús,,,pre,False
+401950072,2027-03-07 17:00:00,2027,7767,10060,Tigre,Barracas Central,,,pre,False
+401950063,2027-03-07 17:00:00,2027,19,18260,Talleres de Córdoba,Deportivo Madryn,,,pre,False
+401950078,2027-03-07 17:00:00,2027,10158,7764,Sarmiento,Platense,,,pre,False
+401949835,2027-03-07 17:00:00,2027,17,16,Rosario Central,River Plate,,,pre,False
+401950052,2027-03-07 17:00:00,2027,10,9744,Huracán,Independiente Rivadavia,,,pre,False
+401949860,2027-03-07 17:00:00,2027,6756,4,Godoy Cruz,Belgrano,,,pre,False
+401949837,2027-03-07 17:00:00,2027,15,11989,Racing Club,Central Córdoba,,,pre,False
+401949827,2027-03-07 17:00:00,2027,11972,18,Gimnasia Mendoza,San Lorenzo,,,pre,False
+401949830,2027-03-07 17:00:00,2027,17702,21,Deportivo Riestra,Vélez Sarsfield,,,pre,False
+401949829,2027-03-07 17:00:00,2027,5,14,Boca Juniors,Newell's Old Boys,,,pre,False
+401950026,2027-03-07 17:00:00,2027,235,2975,Banfield,Instituto,,,pre,False
+401949839,2027-03-07 17:00:00,2027,9785,11,Atlético Tucumán,Independiente,,,pre,False
+401949801,2027-03-07 17:00:00,2027,3,8950,Argentinos Juniors,Defensa y Justicia,,,pre,False
+401949887,2027-03-07 17:00:00,2027,9,8,Gimnasia La Plata,Estudiantes de La Plata,,,pre,False
+401950087,2027-03-14 15:00:00,2027,14,15,Newell's Old Boys,Racing Club,,,pre,False
+401950090,2027-03-14 15:00:00,2027,20,2975,Unión de Santa Fe,Instituto,,,pre,False
+401949832,2027-03-14 15:00:00,2027,21,10158,Vélez Sarsfield,Sarmiento,,,pre,False
+401949841,2027-03-14 15:00:00,2027,18,6756,San Lorenzo,Godoy Cruz,,,pre,False
+401950070,2027-03-14 15:00:00,2027,16,235,River Plate,Banfield,,,pre,False
+401950040,2027-03-14 15:00:00,2027,7764,9785,Platense,Atlético Tucumán,,,pre,False
+401949849,2027-03-14 15:00:00,2027,12,5,Lanús,Boca Juniors,,,pre,False
+401949840,2027-03-14 15:00:00,2027,4,9,Belgrano,Gimnasia La Plata,,,pre,False
+401950036,2027-03-14 15:00:00,2027,11,17,Independiente,Rosario Central,,,pre,False
+401949843,2027-03-14 15:00:00,2027,8,19,Estudiantes de La Plata,Talleres de Córdoba,,,pre,False
+401949880,2027-03-14 15:00:00,2027,18260,10,Deportivo Madryn,Huracán,,,pre,False
+401950082,2027-03-14 15:00:00,2027,8950,7767,Defensa y Justicia,Tigre,,,pre,False
+401950035,2027-03-14 15:00:00,2027,11989,3,Central Córdoba,Argentinos Juniors,,,pre,False
+401950068,2027-03-14 15:00:00,2027,10060,11972,Barracas Central,Gimnasia Mendoza,,,pre,False
+401950076,2027-03-14 15:00:00,2027,9744,17702,Independiente Rivadavia,Deportivo Riestra,,,pre,False
+401949894,2027-03-21 15:00:00,2027,7767,11989,Tigre,Central Córdoba,,,pre,False
+401949793,2027-03-21 15:00:00,2027,10158,9744,Sarmiento,Independiente Rivadavia,,,pre,False
+401949865,2027-03-21 15:00:00,2027,17,7764,Rosario Central,Platense,,,pre,False
+401949853,2027-03-21 15:00:00,2027,16,20,River Plate,Unión de Santa Fe,,,pre,False
+401950073,2027-03-21 15:00:00,2027,15,12,Racing Club,Lanús,,,pre,False
+401949794,2027-03-21 15:00:00,2027,2975,5,Instituto,Boca Juniors,,,pre,False
+401949847,2027-03-21 15:00:00,2027,6756,10060,Godoy Cruz,Barracas Central,,,pre,False
+401950043,2027-03-21 15:00:00,2027,10,8,Huracán,Estudiantes de La Plata,,,pre,False
+401949845,2027-03-21 15:00:00,2027,11972,8950,Gimnasia Mendoza,Defensa y Justicia,,,pre,False
+401950053,2027-03-21 15:00:00,2027,17702,18260,Deportivo Riestra,Deportivo Madryn,,,pre,False
+401949870,2027-03-21 15:00:00,2027,4,19,Belgrano,Talleres de Córdoba,,,pre,False
+401949850,2027-03-21 15:00:00,2027,235,11,Banfield,Independiente,,,pre,False
+401949886,2027-03-21 15:00:00,2027,9785,21,Atlético Tucumán,Vélez Sarsfield,,,pre,False
+401949822,2027-03-21 15:00:00,2027,3,14,Argentinos Juniors,Newell's Old Boys,,,pre,False
+401949892,2027-03-21 15:00:00,2027,9,18,Gimnasia La Plata,San Lorenzo,,,pre,False
+401949858,2027-04-04 15:00:00,2027,20,15,Unión de Santa Fe,Racing Club,,,pre,False
+401950086,2027-04-04 15:00:00,2027,19,10,Talleres de Córdoba,Huracán,,,pre,False
+401949789,2027-04-04 15:00:00,2027,18,4,San Lorenzo,Belgrano,,,pre,False
+401949857,2027-04-04 15:00:00,2027,7764,235,Platense,Banfield,,,pre,False
+401950054,2027-04-04 15:00:00,2027,14,7767,Newell's Old Boys,Tigre,,,pre,False
+401949852,2027-04-04 15:00:00,2027,12,3,Lanús,Argentinos Juniors,,,pre,False
+401950031,2027-04-04 15:00:00,2027,9744,9785,Independiente Rivadavia,Atlético Tucumán,,,pre,False
+401949871,2027-04-04 15:00:00,2027,21,17,Vélez Sarsfield,Rosario Central,,,pre,False
+401950046,2027-04-04 15:00:00,2027,8,17702,Estudiantes de La Plata,Deportivo Riestra,,,pre,False
+401950092,2027-04-04 15:00:00,2027,18260,10158,Deportivo Madryn,Sarmiento,,,pre,False
+401949896,2027-04-04 15:00:00,2027,8950,6756,Defensa y Justicia,Godoy Cruz,,,pre,False
+401949804,2027-04-04 15:00:00,2027,11989,11972,Central Córdoba,Gimnasia Mendoza,,,pre,False
+401949803,2027-04-04 15:00:00,2027,5,16,Boca Juniors,River Plate,,,pre,False
+401949854,2027-04-04 15:00:00,2027,10060,9,Barracas Central,Gimnasia La Plata,,,pre,False
+401949759,2027-04-04 15:00:00,2027,11,2975,Independiente,Instituto,,,pre,False
+401949856,2027-04-11 15:00:00,2027,7767,12,Tigre,Lanús,,,pre,False
+401950039,2027-04-11 15:00:00,2027,10158,8,Sarmiento,Estudiantes de La Plata,,,pre,False
+401949889,2027-04-11 15:00:00,2027,18,10,San Lorenzo,Huracán,,,pre,False
+401949885,2027-04-11 15:00:00,2027,17,9744,Rosario Central,Independiente Rivadavia,,,pre,False
+401949866,2027-04-11 15:00:00,2027,15,16,Racing Club,River Plate,,,pre,False
+401950094,2027-04-11 15:00:00,2027,2975,7764,Instituto,Platense,,,pre,False
+401950055,2027-04-11 15:00:00,2027,6756,11989,Godoy Cruz,Central Córdoba,,,pre,False
+401949890,2027-04-11 15:00:00,2027,11972,14,Gimnasia Mendoza,Newell's Old Boys,,,pre,False
+401949872,2027-04-11 15:00:00,2027,17702,19,Deportivo Riestra,Talleres de Córdoba,,,pre,False
+401950042,2027-04-11 15:00:00,2027,5,11,Boca Juniors,Independiente,,,pre,False
+401949862,2027-04-11 15:00:00,2027,4,10060,Belgrano,Barracas Central,,,pre,False
+401950056,2027-04-11 15:00:00,2027,235,21,Banfield,Vélez Sarsfield,,,pre,False
+401949881,2027-04-11 15:00:00,2027,9785,18260,Atlético Tucumán,Deportivo Madryn,,,pre,False
+401949861,2027-04-11 15:00:00,2027,3,20,Argentinos Juniors,Unión de Santa Fe,,,pre,False
+401950077,2027-04-11 15:00:00,2027,9,8950,Gimnasia La Plata,Defensa y Justicia,,,pre,False
+401949888,2027-04-18 15:00:00,2027,21,2975,Vélez Sarsfield,Instituto,,,pre,False
+401950027,2027-04-18 15:00:00,2027,20,7767,Unión de Santa Fe,Tigre,,,pre,False
+401950038,2027-04-18 15:00:00,2027,19,10158,Talleres de Córdoba,Sarmiento,,,pre,False
+401949859,2027-04-18 15:00:00,2027,16,3,River Plate,Argentinos Juniors,,,pre,False
+401949891,2027-04-18 15:00:00,2027,15,11,Racing Club,Independiente,,,pre,False
+401949825,2027-04-18 15:00:00,2027,14,6756,Newell's Old Boys,Godoy Cruz,,,pre,False
+401949873,2027-04-18 15:00:00,2027,7764,5,Platense,Boca Juniors,,,pre,False
+401950057,2027-04-18 15:00:00,2027,12,11972,Lanús,Gimnasia Mendoza,,,pre,False
+401949809,2027-04-18 15:00:00,2027,10060,18,Barracas Central,San Lorenzo,,,pre,False
+401949882,2027-04-18 15:00:00,2027,11989,9,Central Córdoba,Gimnasia La Plata,,,pre,False
+401950081,2027-04-18 15:00:00,2027,8950,4,Defensa y Justicia,Belgrano,,,pre,False
+401949821,2027-04-18 15:00:00,2027,9744,235,Independiente Rivadavia,Banfield,,,pre,False
+401950080,2027-04-18 15:00:00,2027,8,9785,Estudiantes de La Plata,Atlético Tucumán,,,pre,False
+401949893,2027-04-18 15:00:00,2027,10,17702,Huracán,Deportivo Riestra,,,pre,False
+401950059,2027-04-18 15:00:00,2027,18260,17,Deportivo Madryn,Rosario Central,,,pre,False
+401949812,2027-04-25 15:00:00,2027,10158,10,Sarmiento,Huracán,,,pre,False
+401949874,2027-04-25 15:00:00,2027,18,8950,San Lorenzo,Defensa y Justicia,,,pre,False
+401949836,2027-04-25 15:00:00,2027,17,8,Rosario Central,Estudiantes de La Plata,,,pre,False
+401950095,2027-04-25 15:00:00,2027,2975,9744,Instituto,Independiente Rivadavia,,,pre,False
+401949863,2027-04-25 15:00:00,2027,11,7764,Independiente,Platense,,,pre,False
+401949875,2027-04-25 15:00:00,2027,6756,12,Godoy Cruz,Lanús,,,pre,False
+401950028,2027-04-25 15:00:00,2027,9,14,Gimnasia La Plata,Newell's Old Boys,,,pre,False
+401949869,2027-04-25 15:00:00,2027,7767,16,Tigre,River Plate,,,pre,False
+401950085,2027-04-25 15:00:00,2027,5,21,Boca Juniors,Vélez Sarsfield,,,pre,False
+401949864,2027-04-25 15:00:00,2027,4,11989,Belgrano,Central Córdoba,,,pre,False
+401950084,2027-04-25 15:00:00,2027,10060,17702,Barracas Central,Deportivo Riestra,,,pre,False
+401950064,2027-04-25 15:00:00,2027,235,18260,Banfield,Deportivo Madryn,,,pre,False
+401949834,2027-04-25 15:00:00,2027,9785,19,Atlético Tucumán,Talleres de Córdoba,,,pre,False
+401949833,2027-04-25 15:00:00,2027,3,15,Argentinos Juniors,Racing Club,,,pre,False
+401949898,2027-04-25 15:00:00,2027,11972,20,Gimnasia Mendoza,Unión de Santa Fe,,,pre,False
+401949900,2027-05-02 15:00:00,2027,21,11,Vélez Sarsfield,Independiente,,,pre,False
+401950060,2027-05-02 15:00:00,2027,20,6756,Unión de Santa Fe,Godoy Cruz,,,pre,False
+401949846,2027-05-02 15:00:00,2027,19,17,Talleres de Córdoba,Rosario Central,,,pre,False
+401950033,2027-05-02 15:00:00,2027,16,11972,River Plate,Gimnasia Mendoza,,,pre,False
+401950047,2027-05-02 15:00:00,2027,15,7767,Racing Club,Tigre,,,pre,False
+401950088,2027-05-02 15:00:00,2027,14,4,Newell's Old Boys,Belgrano,,,pre,False
+401949899,2027-05-02 15:00:00,2027,12,9,Lanús,Gimnasia La Plata,,,pre,False
+401950096,2027-05-02 15:00:00,2027,9744,5,Independiente Rivadavia,Boca Juniors,,,pre,False
+401950089,2027-05-02 15:00:00,2027,8,235,Estudiantes de La Plata,Banfield,,,pre,False
+401949895,2027-05-02 15:00:00,2027,17702,10158,Deportivo Riestra,Sarmiento,,,pre,False
+401950065,2027-05-02 15:00:00,2027,18260,2975,Deportivo Madryn,Instituto,,,pre,False
+401949867,2027-05-02 15:00:00,2027,8950,10060,Defensa y Justicia,Barracas Central,,,pre,False
+401949851,2027-05-02 15:00:00,2027,3,7764,Argentinos Juniors,Platense,,,pre,False
+401950069,2027-05-02 15:00:00,2027,10,9785,Huracán,Atlético Tucumán,,,pre,False
+401949842,2027-05-02 15:00:00,2027,11989,18,Central Córdoba,San Lorenzo,,,pre,False
+401949868,2027-05-09 15:00:00,2027,7767,3,Tigre,Argentinos Juniors,,,pre,False
+401949876,2027-05-09 15:00:00,2027,2975,8,Instituto,Estudiantes de La Plata,,,pre,False
+401949901,2027-05-09 15:00:00,2027,19,12,Talleres de Córdoba,Lanús,,,pre,False
+401950044,2027-05-09 15:00:00,2027,10158,8950,Sarmiento,Defensa y Justicia,,,pre,False
+401949844,2027-05-09 15:00:00,2027,18,14,San Lorenzo,Newell's Old Boys,,,pre,False
+401950075,2027-05-09 15:00:00,2027,17,10,Rosario Central,Huracán,,,pre,False
+401949897,2027-05-09 15:00:00,2027,7764,21,Platense,Vélez Sarsfield,,,pre,False
+401950071,2027-05-09 15:00:00,2027,6756,16,Godoy Cruz,River Plate,,,pre,False
+401950091,2027-05-09 15:00:00,2027,9,20,Gimnasia La Plata,Unión de Santa Fe,,,pre,False
+401950037,2027-05-09 15:00:00,2027,11972,15,Gimnasia Mendoza,Racing Club,,,pre,False
+401949877,2027-05-09 15:00:00,2027,5,18260,Boca Juniors,Deportivo Madryn,,,pre,False
+401950045,2027-05-09 15:00:00,2027,10060,11989,Barracas Central,Central Córdoba,,,pre,False
+401950093,2027-05-09 15:00:00,2027,235,4,Banfield,Belgrano,,,pre,False
+401950041,2027-05-09 15:00:00,2027,9785,17702,Atlético Tucumán,Deportivo Riestra,,,pre,False
+401949902,2027-05-09 15:00:00,2027,11,9744,Independiente,Independiente Rivadavia,,,pre,False
+401951188,2027-07-04 15:00:00,2027,19,20,Talleres de Córdoba,Unión de Santa Fe,,,pre,False
+401951185,2027-07-04 15:00:00,2027,10158,11989,Sarmiento,Central Córdoba,,,pre,False
+401951179,2027-07-04 15:00:00,2027,17,10060,Rosario Central,Barracas Central,,,pre,False
+401951184,2027-07-04 15:00:00,2027,7764,11972,Platense,Gimnasia Mendoza,,,pre,False
+401951181,2027-07-04 15:00:00,2027,2975,4,Instituto,Belgrano,,,pre,False
+401951191,2027-07-04 15:00:00,2027,9744,3,Independiente Rivadavia,Argentinos Juniors,,,pre,False
+401951183,2027-07-04 15:00:00,2027,11,6756,Independiente,Godoy Cruz,,,pre,False
+401951177,2027-07-04 15:00:00,2027,21,7767,Vélez Sarsfield,Tigre,,,pre,False
+401951189,2027-07-04 15:00:00,2027,8,16,Estudiantes de La Plata,River Plate,,,pre,False
+401951186,2027-07-04 15:00:00,2027,17702,14,Deportivo Riestra,Newell's Old Boys,,,pre,False
+401951190,2027-07-04 15:00:00,2027,18260,15,Deportivo Madryn,Racing Club,,,pre,False
+401951182,2027-07-04 15:00:00,2027,5,9,Boca Juniors,Gimnasia La Plata,,,pre,False
+401951180,2027-07-04 15:00:00,2027,235,18,Banfield,San Lorenzo,,,pre,False
+401951178,2027-07-04 15:00:00,2027,9785,8950,Atlético Tucumán,Defensa y Justicia,,,pre,False
+401951187,2027-07-04 15:00:00,2027,10,12,Huracán,Lanús,,,pre,False
+401951174,2027-07-11 15:00:00,2027,20,10,Unión de Santa Fe,Huracán,,,pre,False
+401951170,2027-07-11 15:00:00,2027,7767,9744,Tigre,Independiente Rivadavia,,,pre,False
+401951167,2027-07-11 15:00:00,2027,18,2975,San Lorenzo,Instituto,,,pre,False
+401951173,2027-07-11 15:00:00,2027,16,19,River Plate,Talleres de Córdoba,,,pre,False
+401951172,2027-07-11 15:00:00,2027,15,8,Racing Club,Estudiantes de La Plata,,,pre,False
+401951176,2027-07-11 15:00:00,2027,14,10158,Newell's Old Boys,Sarmiento,,,pre,False
+401951175,2027-07-11 15:00:00,2027,12,17702,Lanús,Deportivo Riestra,,,pre,False
+401951164,2027-07-11 15:00:00,2027,6756,7764,Godoy Cruz,Platense,,,pre,False
+401951163,2027-07-11 15:00:00,2027,11972,21,Gimnasia Mendoza,Vélez Sarsfield,,,pre,False
+401951169,2027-07-11 15:00:00,2027,8950,17,Defensa y Justicia,Rosario Central,,,pre,False
+401951162,2027-07-11 15:00:00,2027,11989,9785,Central Córdoba,Atlético Tucumán,,,pre,False
+401951166,2027-07-11 15:00:00,2027,4,5,Belgrano,Boca Juniors,,,pre,False
+401951168,2027-07-11 15:00:00,2027,10060,235,Barracas Central,Banfield,,,pre,False
+401951171,2027-07-11 15:00:00,2027,3,18260,Argentinos Juniors,Deportivo Madryn,,,pre,False
+401951165,2027-07-11 15:00:00,2027,9,11,Gimnasia La Plata,Independiente,,,pre,False
+401951154,2027-07-18 15:00:00,2027,21,6756,Vélez Sarsfield,Godoy Cruz,,,pre,False
+401951159,2027-07-18 15:00:00,2027,19,15,Talleres de Córdoba,Racing Club,,,pre,False
+401951156,2027-07-18 15:00:00,2027,10158,12,Sarmiento,Lanús,,,pre,False
+401951151,2027-07-18 15:00:00,2027,16,18,River Plate,San Lorenzo,,,pre,False
+401951153,2027-07-18 15:00:00,2027,7764,9,Platense,Gimnasia La Plata,,,pre,False
+401951150,2027-07-18 15:00:00,2027,2975,10060,Instituto,Barracas Central,,,pre,False
+401951147,2027-07-18 15:00:00,2027,9744,11972,Independiente Rivadavia,Gimnasia Mendoza,,,pre,False
+401951158,2027-07-18 15:00:00,2027,10,5,Huracán,Boca Juniors,,,pre,False
+401951160,2027-07-18 15:00:00,2027,8,3,Estudiantes de La Plata,Argentinos Juniors,,,pre,False
+401951155,2027-07-18 15:00:00,2027,9785,14,Atlético Tucumán,Newell's Old Boys,,,pre,False
+401951149,2027-07-18 15:00:00,2027,235,8950,Banfield,Defensa y Justicia,,,pre,False
+401951152,2027-07-18 15:00:00,2027,11,4,Independiente,Belgrano,,,pre,False
+401951161,2027-07-18 15:00:00,2027,18260,7767,Deportivo Madryn,Tigre,,,pre,False
+401951157,2027-07-18 15:00:00,2027,17702,20,Deportivo Riestra,Unión de Santa Fe,,,pre,False
+401951148,2027-07-18 15:00:00,2027,11989,17,Central Córdoba,Rosario Central,,,pre,False
+401951145,2027-07-25 15:00:00,2027,20,10158,Unión de Santa Fe,Sarmiento,,,pre,False
+401951141,2027-07-25 15:00:00,2027,7767,8,Tigre,Estudiantes de La Plata,,,pre,False
+401951136,2027-07-25 15:00:00,2027,18,11,San Lorenzo,Independiente,,,pre,False
+401951132,2027-07-25 15:00:00,2027,17,14,Rosario Central,Newell's Old Boys,,,pre,False
+401951143,2027-07-25 15:00:00,2027,15,10,Racing Club,Huracán,,,pre,False
+401951133,2027-07-25 15:00:00,2027,6756,9744,Godoy Cruz,Independiente Rivadavia,,,pre,False
+401951134,2027-07-25 15:00:00,2027,9,21,Gimnasia La Plata,Vélez Sarsfield,,,pre,False
+401951146,2027-07-25 15:00:00,2027,12,9785,Lanús,Atlético Tucumán,,,pre,False
+401951138,2027-07-25 15:00:00,2027,8950,2975,Defensa y Justicia,Instituto,,,pre,False
+401951139,2027-07-25 15:00:00,2027,11989,235,Central Córdoba,Banfield,,,pre,False
+401951144,2027-07-25 15:00:00,2027,5,17702,Boca Juniors,Deportivo Riestra,,,pre,False
+401951135,2027-07-25 15:00:00,2027,4,7764,Belgrano,Platense,,,pre,False
+401951137,2027-07-25 15:00:00,2027,10060,16,Barracas Central,River Plate,,,pre,False
+401951142,2027-07-25 15:00:00,2027,3,19,Argentinos Juniors,Talleres de Córdoba,,,pre,False
+401951140,2027-07-25 15:00:00,2027,11972,18260,Gimnasia Mendoza,Deportivo Madryn,,,pre,False
+401951125,2027-08-01 15:00:00,2027,12,17,Lanús,Rosario Central,,,pre,False
+401951130,2027-08-01 15:00:00,2027,19,7767,Talleres de Córdoba,Tigre,,,pre,False
+401951123,2027-08-01 15:00:00,2027,21,4,Vélez Sarsfield,Belgrano,,,pre,False
+401951127,2027-08-01 15:00:00,2027,10158,16,Sarmiento,River Plate,,,pre,False
+401951122,2027-08-01 15:00:00,2027,7764,18,Platense,San Lorenzo,,,pre,False
+401951118,2027-08-01 15:00:00,2027,14,235,Newell's Old Boys,Banfield,,,pre,False
+401951119,2027-08-01 15:00:00,2027,2975,11989,Instituto,Central Córdoba,,,pre,False
+401951120,2027-08-01 15:00:00,2027,5,8950,Boca Juniors,Defensa y Justicia,,,pre,False
+401951121,2027-08-01 15:00:00,2027,11,10060,Independiente,Barracas Central,,,pre,False
+401951129,2027-08-01 15:00:00,2027,10,3,Huracán,Argentinos Juniors,,,pre,False
+401951131,2027-08-01 15:00:00,2027,8,11972,Estudiantes de La Plata,Gimnasia Mendoza,,,pre,False
+401951128,2027-08-01 15:00:00,2027,17702,15,Deportivo Riestra,Racing Club,,,pre,False
+401951117,2027-08-01 15:00:00,2027,18260,6756,Deportivo Madryn,Godoy Cruz,,,pre,False
+401951126,2027-08-01 15:00:00,2027,9785,20,Atlético Tucumán,Unión de Santa Fe,,,pre,False
+401951124,2027-08-01 15:00:00,2027,9744,9,Independiente Rivadavia,Gimnasia La Plata,,,pre,False
+401951116,2027-08-15 15:00:00,2027,20,17,Unión de Santa Fe,Rosario Central,,,pre,False
+401951112,2027-08-15 15:00:00,2027,7767,10,Tigre,Huracán,,,pre,False
+401951105,2027-08-15 15:00:00,2027,18,21,San Lorenzo,Vélez Sarsfield,,,pre,False
+401951115,2027-08-15 15:00:00,2027,16,9785,River Plate,Atlético Tucumán,,,pre,False
+401951114,2027-08-15 15:00:00,2027,15,10158,Racing Club,Sarmiento,,,pre,False
+401951110,2027-08-15 15:00:00,2027,6756,8,Godoy Cruz,Estudiantes de La Plata,,,pre,False
+401951109,2027-08-15 15:00:00,2027,14,2975,Newell's Old Boys,Instituto,,,pre,False
+401951103,2027-08-15 15:00:00,2027,9,18260,Gimnasia La Plata,Deportivo Madryn,,,pre,False
+401951107,2027-08-15 15:00:00,2027,8950,11,Defensa y Justicia,Independiente,,,pre,False
+401951108,2027-08-15 15:00:00,2027,11989,5,Central Córdoba,Boca Juniors,,,pre,False
+401951104,2027-08-15 15:00:00,2027,4,9744,Belgrano,Independiente Rivadavia,,,pre,False
+401951106,2027-08-15 15:00:00,2027,10060,7764,Barracas Central,Platense,,,pre,False
+401951102,2027-08-15 15:00:00,2027,235,12,Banfield,Lanús,,,pre,False
+401951113,2027-08-15 15:00:00,2027,3,17702,Argentinos Juniors,Deportivo Riestra,,,pre,False
+401951111,2027-08-15 15:00:00,2027,11972,19,Gimnasia Mendoza,Talleres de Córdoba,,,pre,False
+401951101,2027-08-22 15:00:00,2027,19,6756,Talleres de Córdoba,Godoy Cruz,,,pre,False
+401951098,2027-08-22 15:00:00,2027,10158,3,Sarmiento,Argentinos Juniors,,,pre,False
+401951096,2027-08-22 15:00:00,2027,17,5,Rosario Central,Boca Juniors,,,pre,False
+401951089,2027-08-22 15:00:00,2027,16,14,River Plate,Newell's Old Boys,,,pre,False
+401951091,2027-08-22 15:00:00,2027,7764,8950,Platense,Defensa y Justicia,,,pre,False
+401951088,2027-08-22 15:00:00,2027,2975,12,Instituto,Lanús,,,pre,False
+401951093,2027-08-22 15:00:00,2027,9744,18,Independiente Rivadavia,San Lorenzo,,,pre,False
+401951092,2027-08-22 15:00:00,2027,21,10060,Vélez Sarsfield,Barracas Central,,,pre,False
+401951100,2027-08-22 15:00:00,2027,10,11972,Huracán,Gimnasia Mendoza,,,pre,False
+401951087,2027-08-22 15:00:00,2027,8,9,Estudiantes de La Plata,Gimnasia La Plata,,,pre,False
+401951099,2027-08-22 15:00:00,2027,17702,7767,Deportivo Riestra,Tigre,,,pre,False
+401951094,2027-08-22 15:00:00,2027,18260,4,Deportivo Madryn,Belgrano,,,pre,False
+401951095,2027-08-22 15:00:00,2027,235,20,Banfield,Unión de Santa Fe,,,pre,False
+401951097,2027-08-22 15:00:00,2027,9785,15,Atlético Tucumán,Racing Club,,,pre,False
+401951090,2027-08-22 15:00:00,2027,11,11989,Independiente,Central Córdoba,,,pre,False
+401951083,2027-08-29 15:00:00,2027,7767,10158,Tigre,Sarmiento,,,pre,False
+401951074,2027-08-29 15:00:00,2027,18,18260,San Lorenzo,Deportivo Madryn,,,pre,False
+401951085,2027-08-29 15:00:00,2027,15,17,Racing Club,Rosario Central,,,pre,False
+401951078,2027-08-29 15:00:00,2027,14,11,Newell's Old Boys,Independiente,,,pre,False
+401951079,2027-08-29 15:00:00,2027,12,16,Lanús,River Plate,,,pre,False
+401951072,2027-08-29 15:00:00,2027,2975,20,Instituto,Unión de Santa Fe,,,pre,False
+401951081,2027-08-29 15:00:00,2027,6756,10,Godoy Cruz,Huracán,,,pre,False
+401951080,2027-08-29 15:00:00,2027,9,19,Gimnasia La Plata,Talleres de Córdoba,,,pre,False
+401951076,2027-08-29 15:00:00,2027,8950,21,Defensa y Justicia,Vélez Sarsfield,,,pre,False
+401951077,2027-08-29 15:00:00,2027,11989,7764,Central Córdoba,Platense,,,pre,False
+401951086,2027-08-29 15:00:00,2027,5,235,Boca Juniors,Banfield,,,pre,False
+401951073,2027-08-29 15:00:00,2027,4,8,Belgrano,Estudiantes de La Plata,,,pre,False
+401951075,2027-08-29 15:00:00,2027,10060,9744,Barracas Central,Independiente Rivadavia,,,pre,False
+401951084,2027-08-29 15:00:00,2027,3,9785,Argentinos Juniors,Atlético Tucumán,,,pre,False
+401951082,2027-08-29 15:00:00,2027,11972,17702,Gimnasia Mendoza,Deportivo Riestra,,,pre,False
+401951061,2027-09-05 15:00:00,2027,21,11989,Vélez Sarsfield,Central Córdoba,,,pre,False
+401951058,2027-09-05 15:00:00,2027,20,5,Unión de Santa Fe,Boca Juniors,,,pre,False
+401951057,2027-09-05 15:00:00,2027,19,4,Talleres de Córdoba,Belgrano,,,pre,False
+401951069,2027-09-05 15:00:00,2027,10158,11972,Sarmiento,Gimnasia Mendoza,,,pre,False
+401951067,2027-09-05 15:00:00,2027,17,3,Rosario Central,Argentinos Juniors,,,pre,False
+401951065,2027-09-05 15:00:00,2027,16,2975,River Plate,Instituto,,,pre,False
+401951060,2027-09-05 15:00:00,2027,7764,14,Platense,Newell's Old Boys,,,pre,False
+401951059,2027-09-05 15:00:00,2027,11,12,Independiente,Lanús,,,pre,False
+401951071,2027-09-05 15:00:00,2027,10,9,Huracán,Gimnasia La Plata,,,pre,False
+401951068,2027-09-05 15:00:00,2027,9785,7767,Atlético Tucumán,Tigre,,,pre,False
+401951066,2027-09-05 15:00:00,2027,235,15,Banfield,Racing Club,,,pre,False
+401951062,2027-09-05 15:00:00,2027,9744,8950,Independiente Rivadavia,Defensa y Justicia,,,pre,False
+401951070,2027-09-05 15:00:00,2027,17702,6756,Deportivo Riestra,Godoy Cruz,,,pre,False
+401951064,2027-09-05 15:00:00,2027,8,18,Estudiantes de La Plata,San Lorenzo,,,pre,False
+401951063,2027-09-05 15:00:00,2027,18260,10060,Deportivo Madryn,Barracas Central,,,pre,False
+401951054,2027-09-12 15:00:00,2027,7767,17,Tigre,Rosario Central,,,pre,False
+401951043,2027-09-12 15:00:00,2027,18,19,San Lorenzo,Talleres de Córdoba,,,pre,False
+401951042,2027-09-12 15:00:00,2027,16,5,River Plate,Boca Juniors,,,pre,False
+401951056,2027-09-12 15:00:00,2027,15,2975,Racing Club,Instituto,,,pre,False
+401951047,2027-09-12 15:00:00,2027,14,21,Newell's Old Boys,Vélez Sarsfield,,,pre,False
+401951048,2027-09-12 15:00:00,2027,12,7764,Lanús,Platense,,,pre,False
+401951052,2027-09-12 15:00:00,2027,6756,10158,Godoy Cruz,Sarmiento,,,pre,False
+401951049,2027-09-12 15:00:00,2027,20,11,Unión de Santa Fe,Independiente,,,pre,False
+401951053,2027-09-12 15:00:00,2027,11972,9785,Gimnasia Mendoza,Atlético Tucumán,,,pre,False
+401951045,2027-09-12 15:00:00,2027,8950,18260,Defensa y Justicia,Deportivo Madryn,,,pre,False
+401951046,2027-09-12 15:00:00,2027,11989,9744,Central Córdoba,Independiente Rivadavia,,,pre,False
+401951050,2027-09-12 15:00:00,2027,4,10,Belgrano,Huracán,,,pre,False
+401951044,2027-09-12 15:00:00,2027,10060,8,Barracas Central,Estudiantes de La Plata,,,pre,False
+401951055,2027-09-12 15:00:00,2027,3,235,Argentinos Juniors,Banfield,,,pre,False
+401951051,2027-09-12 15:00:00,2027,9,17702,Gimnasia La Plata,Deportivo Riestra,,,pre,False
+401951030,2027-09-19 15:00:00,2027,21,12,Vélez Sarsfield,Lanús,,,pre,False
+401951034,2027-09-19 15:00:00,2027,19,10060,Talleres de Córdoba,Barracas Central,,,pre,False
+401951040,2027-09-19 15:00:00,2027,10158,9,Sarmiento,Gimnasia La Plata,,,pre,False
+401951038,2027-09-19 15:00:00,2027,17,11972,Rosario Central,Gimnasia Mendoza,,,pre,False
+401951029,2027-09-19 15:00:00,2027,7764,20,Platense,Unión de Santa Fe,,,pre,False
+401951036,2027-09-19 15:00:00,2027,2975,3,Instituto,Argentinos Juniors,,,pre,False
+401951031,2027-09-19 15:00:00,2027,9744,14,Independiente Rivadavia,Newell's Old Boys,,,pre,False
+401951028,2027-09-19 15:00:00,2027,11,16,Independiente,River Plate,,,pre,False
+401951033,2027-09-19 15:00:00,2027,8,8950,Estudiantes de La Plata,Defensa y Justicia,,,pre,False
+401951041,2027-09-19 15:00:00,2027,17702,4,Deportivo Riestra,Belgrano,,,pre,False
+401951032,2027-09-19 15:00:00,2027,18260,11989,Deportivo Madryn,Central Córdoba,,,pre,False
+401951035,2027-09-19 15:00:00,2027,5,15,Boca Juniors,Racing Club,,,pre,False
+401951039,2027-09-19 15:00:00,2027,9785,6756,Atlético Tucumán,Godoy Cruz,,,pre,False
+401951027,2027-09-19 15:00:00,2027,10,18,Huracán,San Lorenzo,,,pre,False
+401951037,2027-09-19 15:00:00,2027,235,7767,Banfield,Tigre,,,pre,False
+401951018,2027-10-10 15:00:00,2027,20,21,Unión de Santa Fe,Vélez Sarsfield,,,pre,False
+401951012,2027-10-10 15:00:00,2027,11,15,Independiente,Racing Club,,,pre,False
+401951025,2027-10-10 15:00:00,2027,7767,2975,Tigre,Instituto,,,pre,False
+401951020,2027-10-10 15:00:00,2027,18,17702,San Lorenzo,Deportivo Riestra,,,pre,False
+401951019,2027-10-10 15:00:00,2027,16,7764,River Plate,Platense,,,pre,False
+401951016,2027-10-10 15:00:00,2027,14,18260,Newell's Old Boys,Deportivo Madryn,,,pre,False
+401951017,2027-10-10 15:00:00,2027,12,9744,Lanús,Independiente Rivadavia,,,pre,False
+401951022,2027-10-10 15:00:00,2027,9,9785,Gimnasia La Plata,Atlético Tucumán,,,pre,False
+401951024,2027-10-10 15:00:00,2027,11972,235,Gimnasia Mendoza,Banfield,,,pre,False
+401951014,2027-10-10 15:00:00,2027,8950,19,Defensa y Justicia,Talleres de Córdoba,,,pre,False
+401951015,2027-10-10 15:00:00,2027,11989,8,Central Córdoba,Estudiantes de La Plata,,,pre,False
+401951021,2027-10-10 15:00:00,2027,4,10158,Belgrano,Sarmiento,,,pre,False
+401951013,2027-10-10 15:00:00,2027,10060,10,Barracas Central,Huracán,,,pre,False
+401951026,2027-10-10 15:00:00,2027,3,5,Argentinos Juniors,Boca Juniors,,,pre,False
+401951023,2027-10-10 15:00:00,2027,6756,17,Godoy Cruz,Rosario Central,,,pre,False
+401951003,2027-10-17 15:00:00,2027,19,11989,Talleres de Córdoba,Central Córdoba,,,pre,False
+401951011,2027-10-17 15:00:00,2027,10158,18,Sarmiento,San Lorenzo,,,pre,False
+401951009,2027-10-17 15:00:00,2027,17,9,Rosario Central,Gimnasia La Plata,,,pre,False
+401950998,2027-10-17 15:00:00,2027,15,7764,Racing Club,Platense,,,pre,False
+401951007,2027-10-17 15:00:00,2027,2975,11972,Instituto,Gimnasia Mendoza,,,pre,False
+401951000,2027-10-17 15:00:00,2027,9744,20,Independiente Rivadavia,Unión de Santa Fe,,,pre,False
+401951004,2027-10-17 15:00:00,2027,10,8950,Huracán,Defensa y Justicia,,,pre,False
+401950999,2027-10-17 15:00:00,2027,21,16,Vélez Sarsfield,River Plate,,,pre,False
+401950997,2027-10-17 15:00:00,2027,17702,10060,Deportivo Riestra,Barracas Central,,,pre,False
+401951001,2027-10-17 15:00:00,2027,18260,12,Deportivo Madryn,Lanús,,,pre,False
+401951006,2027-10-17 15:00:00,2027,5,7767,Boca Juniors,Tigre,,,pre,False
+401951008,2027-10-17 15:00:00,2027,235,6756,Banfield,Godoy Cruz,,,pre,False
+401951010,2027-10-17 15:00:00,2027,9785,4,Atlético Tucumán,Belgrano,,,pre,False
+401951005,2027-10-17 15:00:00,2027,3,11,Argentinos Juniors,Independiente,,,pre,False
+401951002,2027-10-17 15:00:00,2027,8,14,Estudiantes de La Plata,Newell's Old Boys,,,pre,False
+401950987,2027-10-31 15:00:00,2027,20,18260,Unión de Santa Fe,Deportivo Madryn,,,pre,False
+401950996,2027-10-31 15:00:00,2027,7767,11,Tigre,Independiente,,,pre,False
+401950991,2027-10-31 15:00:00,2027,18,9785,San Lorenzo,Atlético Tucumán,,,pre,False
+401950988,2027-10-31 15:00:00,2027,16,9744,River Plate,Independiente Rivadavia,,,pre,False
+401950989,2027-10-31 15:00:00,2027,15,21,Racing Club,Vélez Sarsfield,,,pre,False
+401950982,2027-10-31 15:00:00,2027,7764,3,Platense,Argentinos Juniors,,,pre,False
+401950985,2027-10-31 15:00:00,2027,14,19,Newell's Old Boys,Talleres de Córdoba,,,pre,False
+401950994,2027-10-31 15:00:00,2027,6756,2975,Godoy Cruz,Instituto,,,pre,False
+401950993,2027-10-31 15:00:00,2027,9,235,Gimnasia La Plata,Banfield,,,pre,False
+401950995,2027-10-31 15:00:00,2027,11972,5,Gimnasia Mendoza,Boca Juniors,,,pre,False
+401950983,2027-10-31 15:00:00,2027,8950,17702,Defensa y Justicia,Deportivo Riestra,,,pre,False
+401950984,2027-10-31 15:00:00,2027,11989,10,Central Córdoba,Huracán,,,pre,False
+401950992,2027-10-31 15:00:00,2027,4,17,Belgrano,Rosario Central,,,pre,False
+401950990,2027-10-31 15:00:00,2027,10060,10158,Barracas Central,Sarmiento,,,pre,False
+401950986,2027-10-31 15:00:00,2027,12,8,Lanús,Estudiantes de La Plata,,,pre,False
+401950933,2027-11-07 17:00:00,2027,10,14,Huracán,Newell's Old Boys,,,pre,False
+401950975,2027-11-07 17:00:00,2027,7764,7767,Platense,Tigre,,,pre,False
+401950978,2027-11-07 17:00:00,2027,2975,9,Instituto,Gimnasia La Plata,,,pre,False
+401950929,2027-11-07 17:00:00,2027,9744,15,Independiente Rivadavia,Racing Club,,,pre,False
+401950976,2027-11-07 17:00:00,2027,11,11972,Independiente,Gimnasia Mendoza,,,pre,False
+401950931,2027-11-07 17:00:00,2027,8,20,Estudiantes de La Plata,Unión de Santa Fe,,,pre,False
+401950980,2027-11-07 17:00:00,2027,17,18,Rosario Central,San Lorenzo,,,pre,False
+401950930,2027-11-07 17:00:00,2027,18260,16,Deportivo Madryn,River Plate,,,pre,False
+401950927,2027-11-07 17:00:00,2027,8950,10158,Defensa y Justicia,Sarmiento,,,pre,False
+401950977,2027-11-07 17:00:00,2027,5,6756,Boca Juniors,Godoy Cruz,,,pre,False
+401950932,2027-11-07 17:00:00,2027,4,12,Belgrano,Lanús,,,pre,False
+401950979,2027-11-07 17:00:00,2027,235,19,Banfield,Talleres de Córdoba,,,pre,False
+401950981,2027-11-07 17:00:00,2027,9785,10060,Atlético Tucumán,Barracas Central,,,pre,False
+401950934,2027-11-07 17:00:00,2027,17702,11989,Deportivo Riestra,Central Córdoba,,,pre,False
+401950928,2027-11-07 17:00:00,2027,21,3,Vélez Sarsfield,Argentinos Juniors,,,pre,False

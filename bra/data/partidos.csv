@@ -33,28 +33,28 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 569684,2021-01-20 20:30:00,2021,3456,3445,Coritiba,Fluminense,3.0,3.0,post
 569689,2021-01-20 21:30:00,2021,6079,3454,Red Bull Bragantino,Vasco da Gama,4.0,1.0,post
 569685,2021-01-20 21:30:00,2021,2026,1936,São Paulo,Internacional,1.0,5.0,post
+569686,2021-01-21 19:00:00,2021,819,2029,Flamengo,Palmeiras,2.0,0.0,post
 569687,2021-01-21 19:00:00,2021,6272,2674,Fortaleza,Santos,2.0,0.0,post
 569683,2021-01-21 19:00:00,2021,3395,9969,Goiás,Ceará,0.0,4.0,post
-569686,2021-01-21 19:00:00,2021,819,2029,Flamengo,Palmeiras,2.0,0.0,post
 569688,2021-01-21 21:00:00,2021,874,7635,Corinthians,Sport,3.0,0.0,post
 569674,2021-01-23 19:00:00,2021,2026,3456,São Paulo,Coritiba,1.0,1.0,post
 569670,2021-01-23 21:00:00,2021,3454,7632,Vasco da Gama,Atlético Mineiro,3.0,2.0,post
-569675,2021-01-24 16:00:00,2021,3458,819,Athletico Paranaense,Flamengo,2.0,1.0,post
-569679,2021-01-24 16:00:00,2021,9969,2029,Ceará,Palmeiras,2.0,1.0,post
 569678,2021-01-24 16:00:00,2021,1936,6273,Internacional,Grêmio,2.0,1.0,post
-569671,2021-01-24 18:15:00,2021,7635,9967,Sport,Bahia,2.0,0.0,post
-569677,2021-01-24 18:15:00,2021,2674,3395,Santos,Goiás,3.0,4.0,post
+569679,2021-01-24 16:00:00,2021,9969,2029,Ceará,Palmeiras,2.0,1.0,post
+569675,2021-01-24 16:00:00,2021,3458,819,Athletico Paranaense,Flamengo,2.0,1.0,post
 569676,2021-01-24 18:15:00,2021,10357,6272,Atlético Goianiense,Fortaleza,2.0,0.0,post
+569677,2021-01-24 18:15:00,2021,2674,3395,Santos,Goiás,3.0,4.0,post
+569671,2021-01-24 18:15:00,2021,7635,9967,Sport,Bahia,2.0,0.0,post
 569672,2021-01-24 20:30:00,2021,3445,6086,Fluminense,Botafogo,2.0,0.0,post
 569673,2021-01-25 20:00:00,2021,874,6079,Corinthians,Red Bull Bragantino,0.0,2.0,post
 569717,2021-01-26 20:00:00,2021,7632,2674,Atlético Mineiro,Santos,2.0,0.0,post
 569989,2021-01-26 20:00:00,2021,2029,3454,Palmeiras,Vasco da Gama,1.0,1.0,post
 569693,2021-01-28 19:00:00,2021,9967,874,Bahia,Corinthians,2.0,1.0,post
 569765,2021-01-28 20:00:00,2021,6273,819,Grêmio,Flamengo,2.0,4.0,post
-569661,2021-01-31 16:00:00,2021,3454,9967,Vasco da Gama,Bahia,0.0,0.0,post
-569668,2021-01-31 16:00:00,2021,3456,6273,Coritiba,Grêmio,1.0,1.0,post
-569660,2021-01-31 16:00:00,2021,9969,3458,Ceará,Athletico Paranaense,0.0,2.0,post
 569669,2021-01-31 16:00:00,2021,10357,2026,Atlético Goianiense,São Paulo,2.0,1.0,post
+569660,2021-01-31 16:00:00,2021,9969,3458,Ceará,Athletico Paranaense,0.0,2.0,post
+569668,2021-01-31 16:00:00,2021,3456,6273,Coritiba,Grêmio,1.0,1.0,post
+569661,2021-01-31 16:00:00,2021,3454,9967,Vasco da Gama,Bahia,0.0,0.0,post
 569666,2021-01-31 17:00:00,2021,7632,6272,Atlético Mineiro,Fortaleza,2.0,0.0,post
 569663,2021-01-31 18:15:00,2021,1936,6079,Internacional,Red Bull Bragantino,2.0,1.0,post
 569667,2021-01-31 20:30:00,2021,3445,3395,Fluminense,Goiás,3.0,0.0,post
@@ -83,8 +83,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 569635,2021-02-13 19:00:00,2021,2674,3456,Santos,Coritiba,2.0,0.0,post
 569634,2021-02-14 16:00:00,2021,819,874,Flamengo,Corinthians,2.0,1.0,post
 569638,2021-02-14 16:00:00,2021,3454,1936,Vasco da Gama,Internacional,0.0,2.0,post
-569630,2021-02-14 18:15:00,2021,3458,10357,Athletico Paranaense,Atlético Goianiense,2.0,1.0,post
 569637,2021-02-14 18:15:00,2021,2029,6272,Palmeiras,Fortaleza,3.0,0.0,post
+569630,2021-02-14 18:15:00,2021,3458,10357,Athletico Paranaense,Atlético Goianiense,2.0,1.0,post
 569639,2021-02-14 20:30:00,2021,6273,2026,Grêmio,São Paulo,1.0,2.0,post
 569636,2021-02-15 18:00:00,2021,9969,3445,Ceará,Fluminense,1.0,3.0,post
 569633,2021-02-15 20:00:00,2021,7635,6079,Sport,Red Bull Bragantino,0.0,0.0,post
@@ -93,33 +93,33 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 569656,2021-02-19 21:30:00,2021,2026,2029,São Paulo,Palmeiras,1.0,1.0,post
 569625,2021-02-20 18:30:00,2021,3456,9969,Coritiba,Ceará,0.0,2.0,post
 569623,2021-02-20 21:00:00,2021,6272,9967,Fortaleza,Bahia,0.0,4.0,post
-569629,2021-02-21 16:00:00,2021,874,3454,Corinthians,Vasco da Gama,0.0,0.0,post
-569627,2021-02-21 16:00:00,2021,819,1936,Flamengo,Internacional,2.0,1.0,post
 569620,2021-02-21 16:00:00,2021,7635,7632,Sport,Atlético Mineiro,2.0,3.0,post
+569627,2021-02-21 16:00:00,2021,819,1936,Flamengo,Internacional,2.0,1.0,post
+569629,2021-02-21 16:00:00,2021,874,3454,Corinthians,Vasco da Gama,0.0,0.0,post
 569622,2021-02-21 18:15:00,2021,6273,3458,Grêmio,Athletico Paranaense,1.0,0.0,post
 569626,2021-02-21 18:15:00,2021,2674,3445,Santos,Fluminense,1.0,1.0,post
 569624,2021-02-21 20:30:00,2021,3395,6079,Goiás,Red Bull Bragantino,0.0,0.0,post
 569621,2021-02-22 18:00:00,2021,2029,10357,Palmeiras,Atlético Goianiense,1.0,1.0,post
 569628,2021-02-22 20:00:00,2021,6086,2026,Botafogo,São Paulo,1.0,0.0,post
 569615,2021-02-25 21:30:00,2021,3454,3395,Vasco da Gama,Goiás,3.0,2.0,post
+569613,2021-02-25 21:30:00,2021,2026,819,São Paulo,Flamengo,2.0,1.0,post
 569616,2021-02-25 21:30:00,2021,6079,6273,Red Bull Bragantino,Grêmio,1.0,0.0,post
 569611,2021-02-25 21:30:00,2021,1936,874,Internacional,Corinthians,0.0,0.0,post
 569614,2021-02-25 21:30:00,2021,3445,6272,Fluminense,Fortaleza,2.0,0.0,post
-569613,2021-02-25 21:30:00,2021,2026,819,São Paulo,Flamengo,2.0,1.0,post
 569618,2021-02-25 21:30:00,2021,9967,2674,Bahia,Santos,2.0,0.0,post
-569619,2021-02-25 21:30:00,2021,3458,7635,Athletico Paranaense,Sport,2.0,0.0,post
-569610,2021-02-25 21:30:00,2021,9969,6086,Ceará,Botafogo,2.0,1.0,post
 569617,2021-02-25 21:30:00,2021,7632,2029,Atlético Mineiro,Palmeiras,2.0,0.0,post
 569612,2021-02-25 21:30:00,2021,10357,3456,Atlético Goianiense,Coritiba,3.0,1.0,post
+569619,2021-02-25 21:30:00,2021,3458,7635,Athletico Paranaense,Sport,2.0,0.0,post
+569610,2021-02-25 21:30:00,2021,9969,6086,Ceará,Botafogo,2.0,1.0,post
 598601,2021-05-29 19:00:00,2021,17313,6270,Cuiabá,Juventude,2.0,2.0,post
 598603,2021-05-29 20:00:00,2021,9967,2674,Bahia,Santos,3.0,0.0,post
 598598,2021-05-29 21:00:00,2021,2026,3445,São Paulo,Fluminense,0.0,0.0,post
 598599,2021-05-30 11:00:00,2021,7632,6272,Atlético Mineiro,Fortaleza,1.0,2.0,post
-598600,2021-05-30 16:00:00,2021,9969,6273,Ceará,Grêmio,3.0,2.0,post
 598602,2021-05-30 16:00:00,2021,819,2029,Flamengo,Palmeiras,1.0,0.0,post
-598596,2021-05-30 18:15:00,2021,874,10357,Corinthians,Atlético Goianiense,0.0,1.0,post
+598600,2021-05-30 16:00:00,2021,9969,6273,Ceará,Grêmio,3.0,2.0,post
 598595,2021-05-30 18:15:00,2021,3458,6154,Athletico Paranaense,América Mineiro,1.0,0.0,post
 598597,2021-05-30 18:15:00,2021,9318,6079,Chapecoense,Red Bull Bragantino,0.0,3.0,post
+598596,2021-05-30 18:15:00,2021,874,10357,Corinthians,Atlético Goianiense,0.0,1.0,post
 598604,2021-05-30 20:30:00,2021,1936,7635,Internacional,Sport,2.0,2.0,post
 598594,2021-06-05 19:00:00,2021,10357,2026,Atlético Goianiense,São Paulo,2.0,0.0,post
 598587,2021-06-05 21:00:00,2021,6079,9967,Red Bull Bragantino,Bahia,3.0,3.0,post
@@ -157,21 +157,21 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 598564,2021-06-20 18:15:00,2021,2674,2026,Santos,São Paulo,2.0,0.0,post
 598563,2021-06-20 20:30:00,2021,6270,7635,Juventude,Sport,1.0,0.0,post
 598559,2021-06-21 20:00:00,2021,7632,9318,Atlético Mineiro,Chapecoense,1.0,1.0,post
+598547,2021-06-23 19:00:00,2021,2026,17313,São Paulo,Cuiabá,2.0,2.0,post
+598552,2021-06-23 19:00:00,2021,6079,2029,Red Bull Bragantino,Palmeiras,3.0,1.0,post
 598548,2021-06-23 19:00:00,2021,10357,3445,Atlético Goianiense,Fluminense,1.0,0.0,post
 598549,2021-06-23 19:00:00,2021,819,6272,Flamengo,Fortaleza,2.0,1.0,post
-598552,2021-06-23 19:00:00,2021,6079,2029,Red Bull Bragantino,Palmeiras,3.0,1.0,post
-598547,2021-06-23 19:00:00,2021,2026,17313,São Paulo,Cuiabá,2.0,2.0,post
 598551,2021-06-24 16:00:00,2021,6154,6270,América Mineiro,Juventude,1.0,1.0,post
 598550,2021-06-24 19:00:00,2021,9318,1936,Chapecoense,Internacional,1.0,2.0,post
-598554,2021-06-24 19:00:00,2021,874,7635,Corinthians,Sport,2.0,1.0,post
 598545,2021-06-24 19:00:00,2021,9969,7632,Ceará,Atlético Mineiro,2.0,1.0,post
-598546,2021-06-24 21:30:00,2021,9967,3458,Bahia,Athletico Paranaense,2.0,1.0,post
+598554,2021-06-24 19:00:00,2021,874,7635,Corinthians,Sport,2.0,1.0,post
 598553,2021-06-24 21:30:00,2021,6273,2674,Grêmio,Santos,2.0,2.0,post
+598546,2021-06-24 21:30:00,2021,9967,3458,Bahia,Athletico Paranaense,2.0,1.0,post
 598541,2021-06-27 11:00:00,2021,6270,819,Juventude,Flamengo,1.0,0.0,post
 598539,2021-06-27 16:00:00,2021,3445,874,Fluminense,Corinthians,1.0,1.0,post
-598538,2021-06-27 20:00:00,2021,3458,9318,Athletico Paranaense,Chapecoense,2.0,2.0,post
 598542,2021-06-27 20:00:00,2021,6273,6272,Grêmio,Fortaleza,0.0,0.0,post
 598536,2021-06-27 20:00:00,2021,2029,9967,Palmeiras,Bahia,3.0,2.0,post
+598538,2021-06-27 20:00:00,2021,3458,9318,Athletico Paranaense,Chapecoense,2.0,2.0,post
 598543,2021-06-27 20:30:00,2021,6154,1936,América Mineiro,Internacional,1.0,1.0,post
 598544,2021-06-27 20:30:00,2021,9969,2026,Ceará,São Paulo,1.0,1.0,post
 598535,2021-06-27 20:30:00,2021,2674,7632,Santos,Atlético Mineiro,2.0,0.0,post
@@ -179,11 +179,11 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 598537,2021-06-28 20:00:00,2021,10357,6079,Atlético Goianiense,Red Bull Bragantino,0.0,1.0,post
 598527,2021-06-30 16:00:00,2021,3445,3458,Fluminense,Athletico Paranaense,1.0,4.0,post
 598529,2021-06-30 16:00:00,2021,6272,9318,Fortaleza,Chapecoense,3.0,2.0,post
-598532,2021-06-30 19:00:00,2021,1936,2029,Internacional,Palmeiras,1.0,2.0,post
 598525,2021-06-30 19:00:00,2021,9967,6154,Bahia,América Mineiro,3.0,4.0,post
+598532,2021-06-30 19:00:00,2021,1936,2029,Internacional,Palmeiras,1.0,2.0,post
 598533,2021-06-30 20:30:00,2021,2674,7635,Santos,Sport,0.0,0.0,post
-598531,2021-06-30 21:30:00,2021,6270,6273,Juventude,Grêmio,2.0,0.0,post
 598534,2021-06-30 21:30:00,2021,874,2026,Corinthians,São Paulo,0.0,0.0,post
+598531,2021-06-30 21:30:00,2021,6270,6273,Juventude,Grêmio,2.0,0.0,post
 598528,2021-07-01 16:00:00,2021,6079,9969,Red Bull Bragantino,Ceará,0.0,0.0,post
 598526,2021-07-01 19:00:00,2021,7632,10357,Atlético Mineiro,Atlético Goianiense,4.0,1.0,post
 598530,2021-07-01 20:00:00,2021,17313,819,Cuiabá,Flamengo,0.0,2.0,post
@@ -210,8 +210,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 598503,2021-07-10 16:30:00,2021,6273,1936,Grêmio,Internacional,0.0,0.0,post
 598504,2021-07-10 16:30:00,2021,2029,2674,Palmeiras,Santos,3.0,2.0,post
 598498,2021-07-10 17:30:00,2021,3458,6079,Athletico Paranaense,Red Bull Bragantino,2.0,2.0,post
-598495,2021-07-10 19:00:00,2021,6154,7632,América Mineiro,Atlético Mineiro,0.0,1.0,post
 598497,2021-07-10 19:00:00,2021,2026,9967,São Paulo,Bahia,1.0,0.0,post
+598495,2021-07-10 19:00:00,2021,6154,7632,América Mineiro,Atlético Mineiro,0.0,1.0,post
 598502,2021-07-10 19:00:00,2021,7635,3445,Sport,Fluminense,1.0,2.0,post
 598496,2021-07-11 11:00:00,2021,6270,10357,Juventude,Atlético Goianiense,1.0,1.0,post
 598499,2021-07-11 18:15:00,2021,17313,9969,Cuiabá,Ceará,2.0,2.0,post
@@ -224,8 +224,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 598487,2021-07-18 11:00:00,2021,9318,17313,Chapecoense,Cuiabá,2.0,3.0,post
 598492,2021-07-18 16:00:00,2021,10357,2029,Atlético Goianiense,Palmeiras,0.0,3.0,post
 598488,2021-07-18 18:15:00,2021,9967,819,Bahia,Flamengo,0.0,5.0,post
-598491,2021-07-18 20:30:00,2021,1936,6270,Internacional,Juventude,1.0,0.0,post
 598493,2021-07-18 20:30:00,2021,6079,2674,Red Bull Bragantino,Santos,2.0,2.0,post
+598491,2021-07-18 20:30:00,2021,1936,6270,Internacional,Juventude,1.0,0.0,post
 598494,2021-07-19 20:00:00,2021,6154,7635,América Mineiro,Sport,0.0,1.0,post
 598576,2021-07-21 19:00:00,2021,17313,10357,Cuiabá,Atlético Goianiense,2.0,1.0,post
 598475,2021-07-24 17:00:00,2021,6273,6154,Grêmio,América Mineiro,1.0,1.0,post
@@ -245,8 +245,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 598468,2021-08-01 16:00:00,2021,874,819,Corinthians,Flamengo,1.0,3.0,post
 598474,2021-08-01 18:15:00,2021,9967,7635,Bahia,Sport,0.0,1.0,post
 598473,2021-08-01 18:15:00,2021,9318,2674,Chapecoense,Santos,0.0,1.0,post
-598465,2021-08-01 20:30:00,2021,10357,6154,Atlético Goianiense,América Mineiro,1.0,1.0,post
 598469,2021-08-01 20:30:00,2021,9969,6272,Ceará,Fortaleza,3.0,1.0,post
+598465,2021-08-01 20:30:00,2021,10357,6154,Atlético Goianiense,América Mineiro,1.0,1.0,post
 598458,2021-08-06 19:00:00,2021,7635,6079,Sport,Red Bull Bragantino,0.0,0.0,post
 598464,2021-08-07 18:00:00,2021,3458,2026,Athletico Paranaense,São Paulo,1.0,2.0,post
 598457,2021-08-07 21:00:00,2021,17313,9967,Cuiabá,Bahia,1.0,1.0,post
@@ -254,8 +254,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 598461,2021-08-08 16:00:00,2021,6154,3445,América Mineiro,Fluminense,1.0,0.0,post
 598455,2021-08-08 16:00:00,2021,6270,7632,Juventude,Atlético Mineiro,1.0,2.0,post
 598460,2021-08-08 16:00:00,2021,2674,874,Santos,Corinthians,0.0,0.0,post
-598456,2021-08-08 18:15:00,2021,9969,10357,Ceará,Atlético Goianiense,0.0,0.0,post
 598463,2021-08-08 18:15:00,2021,819,1936,Flamengo,Internacional,0.0,4.0,post
+598456,2021-08-08 18:15:00,2021,9969,10357,Ceará,Atlético Goianiense,0.0,0.0,post
 598459,2021-08-09 20:00:00,2021,6273,9318,Grêmio,Chapecoense,2.0,1.0,post
 598451,2021-08-14 17:00:00,2021,6079,6270,Red Bull Bragantino,Juventude,1.0,2.0,post
 598452,2021-08-14 19:00:00,2021,7632,2029,Atlético Mineiro,Palmeiras,2.0,0.0,post
@@ -276,8 +276,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 598441,2021-08-22 16:00:00,2021,9969,819,Ceará,Flamengo,1.0,1.0,post
 598443,2021-08-22 18:15:00,2021,2674,1936,Santos,Internacional,2.0,2.0,post
 598444,2021-08-22 20:30:00,2021,7635,2026,Sport,São Paulo,0.0,1.0,post
-598435,2021-08-23 20:00:00,2021,3445,7632,Fluminense,Atlético Mineiro,1.0,1.0,post
 598437,2021-08-23 20:00:00,2021,6154,6079,América Mineiro,Red Bull Bragantino,0.0,2.0,post
+598435,2021-08-23 20:00:00,2021,3445,7632,Fluminense,Atlético Mineiro,1.0,1.0,post
 598429,2021-08-28 17:00:00,2021,7635,9318,Sport,Chapecoense,0.0,0.0,post
 598432,2021-08-28 19:00:00,2021,2674,819,Santos,Flamengo,0.0,4.0,post
 598430,2021-08-28 21:00:00,2021,6273,874,Grêmio,Corinthians,0.0,1.0,post
@@ -289,8 +289,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 598427,2021-08-30 19:00:00,2021,3445,9967,Fluminense,Bahia,2.0,0.0,post
 598431,2021-08-30 21:30:00,2021,6272,17313,Fortaleza,Cuiabá,0.0,0.0,post
 598471,2021-09-02 19:00:00,2021,3445,6270,Fluminense,Juventude,1.0,1.0,post
-598419,2021-09-04 21:00:00,2021,9967,6272,Bahia,Fortaleza,4.0,2.0,post
 598423,2021-09-04 21:00:00,2021,17313,2674,Cuiabá,Santos,2.0,1.0,post
+598419,2021-09-04 21:00:00,2021,9967,6272,Bahia,Fortaleza,4.0,2.0,post
 598424,2021-09-05 18:15:00,2021,3458,7635,Athletico Paranaense,Sport,0.0,0.0,post
 598418,2021-09-07 21:30:00,2021,9318,3445,Chapecoense,Fluminense,1.0,2.0,post
 598421,2021-09-07 21:30:00,2021,874,6270,Corinthians,Juventude,1.0,1.0,post
@@ -318,9 +318,9 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 598393,2021-09-25 19:00:00,2021,874,2029,Corinthians,Palmeiras,2.0,1.0,post
 598385,2021-09-25 21:00:00,2021,2026,7632,São Paulo,Atlético Mineiro,0.0,0.0,post
 598390,2021-09-26 11:00:00,2021,6154,819,América Mineiro,Flamengo,1.0,1.0,post
-598387,2021-09-26 16:00:00,2021,3445,6079,Fluminense,Red Bull Bragantino,2.0,1.0,post
 598386,2021-09-26 16:00:00,2021,1936,9967,Internacional,Bahia,2.0,0.0,post
 598394,2021-09-26 16:00:00,2021,6270,2674,Juventude,Santos,3.0,0.0,post
+598387,2021-09-26 16:00:00,2021,3445,6079,Fluminense,Red Bull Bragantino,2.0,1.0,post
 598392,2021-09-26 18:15:00,2021,3458,6273,Athletico Paranaense,Grêmio,4.0,2.0,post
 598391,2021-09-26 18:15:00,2021,7635,6272,Sport,Fortaleza,0.0,1.0,post
 598389,2021-09-26 20:30:00,2021,10357,17313,Atlético Goianiense,Cuiabá,0.0,0.0,post
@@ -338,13 +338,13 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 598365,2021-10-06 19:00:00,2021,9318,7632,Chapecoense,Atlético Mineiro,2.0,2.0,post
 598372,2021-10-06 19:00:00,2021,7635,6270,Sport,Juventude,3.0,1.0,post
 598369,2021-10-06 20:30:00,2021,6079,819,Red Bull Bragantino,Flamengo,1.0,1.0,post
-598373,2021-10-06 21:30:00,2021,6154,2029,América Mineiro,Palmeiras,2.0,1.0,post
 598370,2021-10-06 21:30:00,2021,3445,6272,Fluminense,Fortaleza,0.0,2.0,post
+598373,2021-10-06 21:30:00,2021,6154,2029,América Mineiro,Palmeiras,2.0,1.0,post
 598368,2021-10-06 21:30:00,2021,6273,17313,Grêmio,Cuiabá,2.0,2.0,post
 598374,2021-10-07 18:30:00,2021,2026,2674,São Paulo,Santos,1.0,1.0,post
-598359,2021-10-09 16:30:00,2021,7632,9969,Atlético Mineiro,Ceará,3.0,1.0,post
-598356,2021-10-09 16:30:00,2021,3445,10357,Fluminense,Atlético Goianiense,0.0,0.0,post
 598361,2021-10-09 16:30:00,2021,7635,874,Sport,Corinthians,1.0,0.0,post
+598356,2021-10-09 16:30:00,2021,3445,10357,Fluminense,Atlético Goianiense,0.0,0.0,post
+598359,2021-10-09 16:30:00,2021,7632,9969,Atlético Mineiro,Ceará,3.0,1.0,post
 598357,2021-10-09 19:00:00,2021,3458,9967,Athletico Paranaense,Bahia,0.0,2.0,post
 598362,2021-10-09 19:00:00,2021,6272,819,Fortaleza,Flamengo,0.0,3.0,post
 598355,2021-10-09 21:00:00,2021,6270,6154,Juventude,América Mineiro,1.0,1.0,post
@@ -354,9 +354,9 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 598364,2021-10-11 20:00:00,2021,17313,2026,Cuiabá,São Paulo,0.0,0.0,post
 598346,2021-10-12 19:00:00,2021,6079,10357,Red Bull Bragantino,Atlético Goianiense,1.0,0.0,post
 598352,2021-10-12 21:30:00,2021,9967,2029,Bahia,Palmeiras,0.0,0.0,post
+598351,2021-10-13 19:00:00,2021,819,6270,Flamengo,Juventude,3.0,1.0,post
 598353,2021-10-13 19:00:00,2021,7632,2674,Atlético Mineiro,Santos,3.0,1.0,post
 598347,2021-10-13 19:00:00,2021,9318,3458,Chapecoense,Athletico Paranaense,1.0,1.0,post
-598351,2021-10-13 19:00:00,2021,819,6270,Flamengo,Juventude,3.0,1.0,post
 598350,2021-10-13 20:30:00,2021,6272,6273,Fortaleza,Grêmio,1.0,0.0,post
 598349,2021-10-13 21:00:00,2021,874,3445,Corinthians,Fluminense,1.0,0.0,post
 598345,2021-10-13 21:30:00,2021,1936,6154,Internacional,América Mineiro,3.0,1.0,post
@@ -364,22 +364,22 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 598348,2021-10-14 19:00:00,2021,2026,9969,São Paulo,Ceará,1.0,1.0,post
 598341,2021-10-16 19:00:00,2021,9318,6272,Chapecoense,Fortaleza,1.0,2.0,post
 598336,2021-10-16 21:00:00,2021,6154,9967,América Mineiro,Bahia,0.0,0.0,post
-598340,2021-10-17 16:00:00,2021,3458,3445,Athletico Paranaense,Fluminense,0.0,1.0,post
 598342,2021-10-17 16:00:00,2021,2029,1936,Palmeiras,Internacional,1.0,0.0,post
+598340,2021-10-17 16:00:00,2021,3458,3445,Athletico Paranaense,Fluminense,0.0,1.0,post
 598335,2021-10-17 18:15:00,2021,10357,7632,Atlético Goianiense,Atlético Mineiro,2.0,1.0,post
 598337,2021-10-17 18:15:00,2021,9969,6079,Ceará,Red Bull Bragantino,2.0,2.0,post
 598343,2021-10-17 18:15:00,2021,6273,6270,Grêmio,Juventude,3.0,2.0,post
-598344,2021-10-17 20:30:00,2021,7635,2674,Sport,Santos,0.0,0.0,post
 598339,2021-10-17 20:30:00,2021,819,17313,Flamengo,Cuiabá,0.0,0.0,post
+598344,2021-10-17 20:30:00,2021,7635,2674,Sport,Santos,0.0,0.0,post
 598338,2021-10-18 20:00:00,2021,2026,874,São Paulo,Corinthians,1.0,0.0,post
 598422,2021-10-20 19:00:00,2021,9969,2029,Ceará,Palmeiras,1.0,2.0,post
 598417,2021-10-21 20:00:00,2021,1936,6079,Internacional,Red Bull Bragantino,1.0,1.0,post
-598327,2021-10-23 17:00:00,2021,6270,9969,Juventude,Ceará,0.0,0.0,post
 598325,2021-10-23 17:00:00,2021,2674,6154,Santos,América Mineiro,0.0,2.0,post
+598327,2021-10-23 17:00:00,2021,6270,9969,Juventude,Ceará,0.0,0.0,post
 598331,2021-10-23 19:00:00,2021,3445,819,Fluminense,Flamengo,3.0,1.0,post
 598326,2021-10-23 19:15:00,2021,6272,3458,Fortaleza,Athletico Paranaense,3.0,0.0,post
-598329,2021-10-24 16:00:00,2021,1936,874,Internacional,Corinthians,2.0,2.0,post
 598330,2021-10-24 16:00:00,2021,7632,17313,Atlético Mineiro,Cuiabá,2.0,1.0,post
+598329,2021-10-24 16:00:00,2021,1936,874,Internacional,Corinthians,2.0,2.0,post
 598334,2021-10-24 18:15:00,2021,6079,2026,Red Bull Bragantino,São Paulo,1.0,0.0,post
 598328,2021-10-24 20:30:00,2021,9967,9318,Bahia,Chapecoense,3.0,0.0,post
 598332,2021-10-25 20:00:00,2021,10357,6273,Atlético Goianiense,Grêmio,2.0,0.0,post
@@ -415,9 +415,9 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 598301,2021-11-10 19:00:00,2021,7632,874,Atlético Mineiro,Corinthians,3.0,0.0,post
 598298,2021-11-10 19:00:00,2021,2674,6079,Santos,Red Bull Bragantino,2.0,0.0,post
 598296,2021-11-10 20:30:00,2021,2029,10357,Palmeiras,Atlético Goianiense,4.0,0.0,post
-598295,2021-11-10 21:30:00,2021,7635,6154,Sport,América Mineiro,2.0,3.0,post
-598303,2021-11-10 21:30:00,2021,6270,1936,Juventude,Internacional,2.0,1.0,post
 598304,2021-11-10 21:30:00,2021,6272,2026,Fortaleza,São Paulo,1.0,1.0,post
+598303,2021-11-10 21:30:00,2021,6270,1936,Juventude,Internacional,2.0,1.0,post
+598295,2021-11-10 21:30:00,2021,7635,6154,Sport,América Mineiro,2.0,3.0,post
 598297,2021-11-11 19:00:00,2021,819,9967,Flamengo,Bahia,3.0,0.0,post
 598293,2021-11-13 17:00:00,2021,10357,2674,Atlético Goianiense,Santos,0.0,0.0,post
 598290,2021-11-13 18:30:00,2021,6154,6273,América Mineiro,Grêmio,3.0,1.0,post
@@ -434,13 +434,13 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 598283,2021-11-17 19:00:00,2021,17313,1936,Cuiabá,Internacional,1.0,0.0,post
 598280,2021-11-17 19:00:00,2021,2674,9318,Santos,Chapecoense,2.0,0.0,post
 598279,2021-11-17 20:00:00,2021,6272,9969,Fortaleza,Ceará,0.0,4.0,post
-598284,2021-11-17 20:30:00,2021,2029,2026,Palmeiras,São Paulo,0.0,2.0,post
 598282,2021-11-17 20:30:00,2021,6270,3445,Juventude,Fluminense,1.0,0.0,post
+598284,2021-11-17 20:30:00,2021,2029,2026,Palmeiras,São Paulo,0.0,2.0,post
 598281,2021-11-17 21:30:00,2021,819,874,Flamengo,Corinthians,1.0,0.0,post
 598277,2021-11-18 21:00:00,2021,7635,9967,Sport,Bahia,1.0,0.0,post
-598271,2021-11-20 19:00:00,2021,7632,6270,Atlético Mineiro,Juventude,2.0,0.0,post
-598270,2021-11-20 19:00:00,2021,9318,6273,Chapecoense,Grêmio,1.0,3.0,post
 598272,2021-11-20 19:00:00,2021,6272,2029,Fortaleza,Palmeiras,1.0,0.0,post
+598270,2021-11-20 19:00:00,2021,9318,6273,Chapecoense,Grêmio,1.0,3.0,post
+598271,2021-11-20 19:00:00,2021,7632,6270,Atlético Mineiro,Juventude,2.0,0.0,post
 598267,2021-11-20 21:00:00,2021,10357,9969,Atlético Goianiense,Ceará,1.0,1.0,post
 598269,2021-11-20 21:30:00,2021,1936,819,Internacional,Flamengo,1.0,2.0,post
 598273,2021-11-21 16:00:00,2021,874,2674,Corinthians,Santos,2.0,0.0,post
@@ -449,8 +449,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 598311,2021-11-23 19:00:00,2021,10357,6270,Atlético Goianiense,Juventude,1.0,1.0,post
 598592,2021-11-23 21:00:00,2021,6273,819,Grêmio,Flamengo,2.0,2.0,post
 598255,2021-11-23 21:30:00,2021,2029,7632,Palmeiras,Atlético Mineiro,2.0,2.0,post
-598263,2021-11-24 21:30:00,2021,3445,1936,Fluminense,Internacional,1.0,0.0,post
 598266,2021-11-24 21:30:00,2021,2026,3458,São Paulo,Athletico Paranaense,0.0,0.0,post
+598263,2021-11-24 21:30:00,2021,3445,1936,Fluminense,Internacional,1.0,0.0,post
 598262,2021-11-25 19:00:00,2021,2674,6272,Santos,Fortaleza,2.0,0.0,post
 598259,2021-11-25 20:00:00,2021,9969,874,Ceará,Corinthians,2.0,1.0,post
 598250,2021-11-26 19:00:00,2021,9967,6273,Bahia,Grêmio,3.0,1.0,post
@@ -470,32 +470,32 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 598246,2021-12-03 20:00:00,2021,9318,10357,Chapecoense,Atlético Goianiense,0.0,1.0,post
 598261,2021-12-03 20:00:00,2021,7635,819,Sport,Flamengo,1.0,1.0,post
 598251,2021-12-03 21:00:00,2021,6272,6270,Fortaleza,Juventude,1.0,0.0,post
-598237,2021-12-05 16:00:00,2021,7632,6079,Atlético Mineiro,Red Bull Bragantino,4.0,3.0,post
 598238,2021-12-05 16:00:00,2021,9967,3445,Bahia,Fluminense,2.0,0.0,post
 598240,2021-12-05 16:00:00,2021,874,6273,Corinthians,Grêmio,1.0,1.0,post
+598237,2021-12-05 16:00:00,2021,7632,6079,Atlético Mineiro,Red Bull Bragantino,4.0,3.0,post
 598235,2021-12-05 19:00:00,2021,9969,6154,Ceará,América Mineiro,0.0,0.0,post
-598241,2021-12-06 19:00:00,2021,2026,6270,São Paulo,Juventude,3.0,1.0,post
 598242,2021-12-06 19:00:00,2021,3458,2029,Athletico Paranaense,Palmeiras,0.0,0.0,post
+598241,2021-12-06 19:00:00,2021,2026,6270,São Paulo,Juventude,3.0,1.0,post
 598239,2021-12-06 20:00:00,2021,17313,6272,Cuiabá,Fortaleza,1.0,0.0,post
 598243,2021-12-06 20:00:00,2021,819,2674,Flamengo,Santos,0.0,1.0,post
 598236,2021-12-06 20:00:00,2021,1936,10357,Internacional,Atlético Goianiense,1.0,2.0,post
 598244,2021-12-06 21:00:00,2021,9318,7635,Chapecoense,Sport,0.0,1.0,post
-598228,2021-12-09 21:30:00,2021,2029,9969,Palmeiras,Ceará,1.0,0.0,post
 598226,2021-12-09 21:30:00,2021,7635,3458,Sport,Athletico Paranaense,1.0,1.0,post
 598231,2021-12-09 21:30:00,2021,2674,17313,Santos,Cuiabá,1.0,1.0,post
 598233,2021-12-09 21:30:00,2021,6079,1936,Red Bull Bragantino,Internacional,1.0,0.0,post
+598228,2021-12-09 21:30:00,2021,2029,9969,Palmeiras,Ceará,1.0,0.0,post
 598230,2021-12-09 21:30:00,2021,6270,874,Juventude,Corinthians,1.0,0.0,post
-598227,2021-12-09 21:30:00,2021,6272,9967,Fortaleza,Bahia,2.0,1.0,post
-598225,2021-12-09 21:30:00,2021,6273,7632,Grêmio,Atlético Mineiro,4.0,3.0,post
 598229,2021-12-09 21:30:00,2021,3445,9318,Fluminense,Chapecoense,3.0,0.0,post
+598227,2021-12-09 21:30:00,2021,6272,9967,Fortaleza,Bahia,2.0,1.0,post
 598232,2021-12-09 21:30:00,2021,10357,819,Atlético Goianiense,Flamengo,2.0,0.0,post
 598234,2021-12-09 21:30:00,2021,6154,2026,América Mineiro,São Paulo,2.0,0.0,post
+598225,2021-12-09 21:30:00,2021,6273,7632,Grêmio,Atlético Mineiro,4.0,3.0,post
 631142,2022-04-09 16:30:00,2022,3445,2674,Fluminense,Santos,0.0,0.0,post
 631139,2022-04-09 19:00:00,2022,10357,819,Atlético Goianiense,Flamengo,1.0,1.0,post
 631136,2022-04-09 21:00:00,2022,2029,9969,Palmeiras,Ceará,2.0,3.0,post
 631140,2022-04-10 11:00:00,2022,3456,3395,Coritiba,Goiás,3.0,0.0,post
-631137,2022-04-10 16:00:00,2022,6086,874,Botafogo,Corinthians,1.0,3.0,post
 631141,2022-04-10 16:00:00,2022,7632,1936,Atlético Mineiro,Internacional,2.0,0.0,post
+631137,2022-04-10 16:00:00,2022,6086,874,Botafogo,Corinthians,1.0,3.0,post
 631138,2022-04-10 18:00:00,2022,6272,17313,Fortaleza,Cuiabá,0.0,1.0,post
 631133,2022-04-10 19:00:00,2022,9966,6154,Avaí,América Mineiro,1.0,0.0,post
 631134,2022-04-10 19:00:00,2022,2026,3458,São Paulo,Athletico Paranaense,4.0,0.0,post
@@ -513,15 +513,15 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 631111,2022-04-20 19:30:00,2022,819,2029,Flamengo,Palmeiras,0.0,0.0,post
 631119,2022-04-23 16:30:00,2022,3458,819,Athletico Paranaense,Flamengo,1.0,0.0,post
 631122,2022-04-23 16:30:00,2022,6079,2026,Red Bull Bragantino,São Paulo,1.0,1.0,post
-631121,2022-04-23 19:00:00,2022,3445,1936,Fluminense,Internacional,0.0,1.0,post
 631116,2022-04-23 19:00:00,2022,2029,874,Palmeiras,Corinthians,3.0,0.0,post
+631121,2022-04-23 19:00:00,2022,3445,1936,Fluminense,Internacional,0.0,1.0,post
 631117,2022-04-23 21:00:00,2022,7632,3456,Atlético Mineiro,Coritiba,2.0,2.0,post
 631113,2022-04-24 16:00:00,2022,2674,6154,Santos,América Mineiro,3.0,0.0,post
 631118,2022-04-24 18:00:00,2022,6270,17313,Juventude,Cuiabá,0.0,1.0,post
 631114,2022-04-24 18:30:00,2022,10357,6086,Atlético Goianiense,Botafogo,1.0,1.0,post
 631120,2022-04-25 20:00:00,2022,9966,3395,Avaí,Goiás,3.0,2.0,post
-631107,2022-04-30 16:30:00,2022,9969,6079,Ceará,Red Bull Bragantino,0.0,1.0,post
 631105,2022-04-30 16:30:00,2022,6154,3458,América Mineiro,Athletico Paranaense,1.0,0.0,post
+631107,2022-04-30 16:30:00,2022,9969,6079,Ceará,Red Bull Bragantino,0.0,1.0,post
 631103,2022-04-30 18:30:00,2022,3395,7632,Goiás,Atlético Mineiro,2.0,2.0,post
 631104,2022-04-30 19:00:00,2022,17313,10357,Cuiabá,Atlético Goianiense,1.0,1.0,post
 631110,2022-05-01 11:00:00,2022,6086,6270,Botafogo,Juventude,1.0,1.0,post
@@ -547,8 +547,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 631085,2022-05-14 21:00:00,2022,3445,3458,Fluminense,Athletico Paranaense,2.0,1.0,post
 631088,2022-05-15 16:00:00,2022,2026,17313,São Paulo,Cuiabá,2.0,1.0,post
 631083,2022-05-15 17:30:00,2022,3456,6154,Coritiba,América Mineiro,1.0,0.0,post
-631090,2022-05-15 18:00:00,2022,6086,6272,Botafogo,Fortaleza,3.0,1.0,post
 631091,2022-05-15 18:00:00,2022,9966,6270,Avaí,Juventude,1.0,2.0,post
+631090,2022-05-15 18:00:00,2022,6086,6272,Botafogo,Fortaleza,3.0,1.0,post
 631092,2022-05-15 19:00:00,2022,3395,2674,Goiás,Santos,1.0,0.0,post
 631077,2022-05-21 16:30:00,2022,10357,3456,Atlético Goianiense,Coritiba,2.0,0.0,post
 631079,2022-05-21 16:30:00,2022,819,3395,Flamengo,Goiás,1.0,0.0,post
@@ -576,33 +576,33 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 631055,2022-06-04 19:00:00,2022,9969,3456,Ceará,Coritiba,1.0,1.0,post
 631054,2022-06-04 20:30:00,2022,10357,874,Atlético Goianiense,Corinthians,0.0,1.0,post
 631057,2022-06-05 11:00:00,2022,6270,3445,Juventude,Fluminense,1.0,0.0,post
-631053,2022-06-05 16:00:00,2022,2029,7632,Palmeiras,Atlético Mineiro,0.0,0.0,post
 631058,2022-06-05 16:00:00,2022,819,6272,Flamengo,Fortaleza,1.0,2.0,post
+631053,2022-06-05 16:00:00,2022,2029,7632,Palmeiras,Atlético Mineiro,0.0,0.0,post
 631060,2022-06-05 19:00:00,2022,6079,1936,Red Bull Bragantino,Internacional,0.0,2.0,post
 631059,2022-06-06 20:00:00,2022,6086,3395,Botafogo,Goiás,1.0,2.0,post
 631048,2022-06-07 21:30:00,2022,17313,874,Cuiabá,Corinthians,1.0,0.0,post
-631047,2022-06-08 19:00:00,2022,6154,9969,América Mineiro,Ceará,0.0,2.0,post
 631044,2022-06-08 19:00:00,2022,6270,3458,Juventude,Athletico Paranaense,1.0,3.0,post
+631047,2022-06-08 19:00:00,2022,6154,9969,América Mineiro,Ceará,0.0,2.0,post
 631045,2022-06-08 20:30:00,2022,10357,9966,Atlético Goianiense,Avaí,2.0,1.0,post
 631049,2022-06-08 20:30:00,2022,6079,819,Red Bull Bragantino,Flamengo,1.0,0.0,post
-631051,2022-06-08 21:30:00,2022,2674,1936,Santos,Internacional,1.0,1.0,post
 631043,2022-06-08 21:30:00,2022,3445,7632,Fluminense,Atlético Mineiro,5.0,3.0,post
+631051,2022-06-08 21:30:00,2022,2674,1936,Santos,Internacional,1.0,1.0,post
 631046,2022-06-09 19:00:00,2022,2029,6086,Palmeiras,Botafogo,4.0,0.0,post
 631052,2022-06-09 20:00:00,2022,3456,2026,Coritiba,São Paulo,1.0,1.0,post
 631050,2022-06-09 20:00:00,2022,6272,3395,Fortaleza,Goiás,1.0,1.0,post
 631040,2022-06-11 16:30:00,2022,874,6270,Corinthians,Juventude,2.0,0.0,post
+631037,2022-06-11 19:00:00,2022,17313,6079,Cuiabá,Red Bull Bragantino,1.0,1.0,post
 631034,2022-06-11 19:00:00,2022,3445,10357,Fluminense,Atlético Goianiense,0.0,2.0,post
 631042,2022-06-11 19:00:00,2022,7632,2674,Atlético Mineiro,Santos,1.0,1.0,post
-631037,2022-06-11 19:00:00,2022,17313,6079,Cuiabá,Red Bull Bragantino,1.0,1.0,post
 631039,2022-06-11 21:00:00,2022,1936,819,Internacional,Flamengo,3.0,1.0,post
-631033,2022-06-12 16:00:00,2022,2026,6154,São Paulo,América Mineiro,1.0,0.0,post
 631038,2022-06-12 16:00:00,2022,3395,9969,Goiás,Ceará,1.0,1.0,post
+631033,2022-06-12 16:00:00,2022,2026,6154,São Paulo,América Mineiro,1.0,0.0,post
 631041,2022-06-12 18:00:00,2022,3456,2029,Coritiba,Palmeiras,0.0,2.0,post
 631035,2022-06-12 19:00:00,2022,6272,3458,Fortaleza,Athletico Paranaense,0.0,0.0,post
 631036,2022-06-13 19:00:00,2022,6086,9966,Botafogo,Avaí,0.0,1.0,post
 631031,2022-06-14 21:30:00,2022,6270,2674,Juventude,Santos,1.0,2.0,post
-631023,2022-06-15 19:00:00,2022,9969,7632,Ceará,Atlético Mineiro,0.0,0.0,post
 631026,2022-06-15 19:00:00,2022,6079,3456,Red Bull Bragantino,Coritiba,4.0,2.0,post
+631023,2022-06-15 19:00:00,2022,9969,7632,Ceará,Atlético Mineiro,0.0,0.0,post
 631030,2022-06-15 20:30:00,2022,3395,1936,Goiás,Internacional,1.0,2.0,post
 631027,2022-06-15 20:30:00,2022,819,17313,Flamengo,Cuiabá,2.0,0.0,post
 631028,2022-06-15 21:30:00,2022,6154,3445,América Mineiro,Fluminense,0.0,0.0,post
@@ -612,28 +612,28 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 631029,2022-06-16 19:00:00,2022,9966,6272,Avaí,Fortaleza,3.0,2.0,post
 631018,2022-06-18 19:00:00,2022,17313,9969,Cuiabá,Ceará,0.0,0.0,post
 631017,2022-06-18 21:00:00,2022,2674,6079,Santos,Red Bull Bragantino,2.0,2.0,post
+631019,2022-06-19 16:00:00,2022,7632,819,Atlético Mineiro,Flamengo,2.0,0.0,post
 631020,2022-06-19 16:00:00,2022,874,3395,Corinthians,Goiás,1.0,0.0,post
 631014,2022-06-19 16:00:00,2022,3456,3458,Coritiba,Athletico Paranaense,0.0,1.0,post
-631019,2022-06-19 16:00:00,2022,7632,819,Atlético Mineiro,Flamengo,2.0,0.0,post
+631016,2022-06-19 18:00:00,2022,1936,6086,Internacional,Botafogo,2.0,3.0,post
 631021,2022-06-19 18:00:00,2022,10357,6270,Atlético Goianiense,Juventude,3.0,1.0,post
 631013,2022-06-19 18:00:00,2022,6272,6154,Fortaleza,América Mineiro,1.0,0.0,post
-631016,2022-06-19 18:00:00,2022,1936,6086,Internacional,Botafogo,2.0,3.0,post
 631015,2022-06-19 19:00:00,2022,3445,9966,Fluminense,Avaí,2.0,0.0,post
 631022,2022-06-20 20:00:00,2022,2026,2029,São Paulo,Palmeiras,1.0,2.0,post
 631006,2022-06-24 21:30:00,2022,1936,3456,Internacional,Coritiba,3.0,0.0,post
 631005,2022-06-25 16:30:00,2022,3458,6079,Athletico Paranaense,Red Bull Bragantino,4.0,2.0,post
-631003,2022-06-25 19:00:00,2022,819,6154,Flamengo,América Mineiro,3.0,0.0,post
 631012,2022-06-25 19:00:00,2022,874,2674,Corinthians,Santos,0.0,0.0,post
+631003,2022-06-25 19:00:00,2022,819,6154,Flamengo,América Mineiro,3.0,0.0,post
 631009,2022-06-25 21:00:00,2022,7632,6272,Atlético Mineiro,Fortaleza,3.0,2.0,post
-631011,2022-06-26 16:00:00,2022,9966,2029,Avaí,Palmeiras,2.0,2.0,post
 631008,2022-06-26 16:00:00,2022,6086,3445,Botafogo,Fluminense,0.0,1.0,post
+631011,2022-06-26 16:00:00,2022,9966,2029,Avaí,Palmeiras,2.0,2.0,post
 631004,2022-06-26 18:00:00,2022,9969,10357,Ceará,Atlético Goianiense,1.0,1.0,post
 631007,2022-06-26 18:00:00,2022,3395,17313,Goiás,Cuiabá,1.0,0.0,post
 631010,2022-06-26 18:00:00,2022,2026,6270,São Paulo,Juventude,0.0,0.0,post
-630993,2022-07-02 16:30:00,2022,6270,7632,Juventude,Atlético Mineiro,1.0,2.0,post
 630996,2022-07-02 16:30:00,2022,3445,874,Fluminense,Corinthians,4.0,0.0,post
-630998,2022-07-02 19:00:00,2022,2674,819,Santos,Flamengo,1.0,2.0,post
+630993,2022-07-02 16:30:00,2022,6270,7632,Juventude,Atlético Mineiro,1.0,2.0,post
 631001,2022-07-02 19:00:00,2022,9969,1936,Ceará,Internacional,1.0,1.0,post
+630998,2022-07-02 19:00:00,2022,2674,819,Santos,Flamengo,1.0,2.0,post
 630994,2022-07-02 21:00:00,2022,2029,3458,Palmeiras,Athletico Paranaense,0.0,2.0,post
 630997,2022-07-03 11:00:00,2022,9966,17313,Avaí,Cuiabá,1.0,2.0,post
 631002,2022-07-03 16:00:00,2022,10357,2026,Atlético Goianiense,São Paulo,1.0,2.0,post
@@ -645,24 +645,24 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 630985,2022-07-09 20:30:00,2022,3395,3458,Goiás,Athletico Paranaense,2.0,1.0,post
 630990,2022-07-10 11:00:00,2022,3456,6270,Coritiba,Juventude,2.0,2.0,post
 630989,2022-07-10 16:00:00,2022,874,819,Corinthians,Flamengo,1.0,0.0,post
-630992,2022-07-10 18:00:00,2022,7632,2026,Atlético Mineiro,São Paulo,0.0,0.0,post
 630991,2022-07-10 18:00:00,2022,6272,2029,Fortaleza,Palmeiras,0.0,0.0,post
 630984,2022-07-10 18:00:00,2022,2674,10357,Santos,Atlético Goianiense,1.0,0.0,post
+630992,2022-07-10 18:00:00,2022,7632,2026,Atlético Mineiro,São Paulo,0.0,0.0,post
 630987,2022-07-10 19:00:00,2022,17313,6086,Cuiabá,Botafogo,2.0,0.0,post
 630983,2022-07-11 20:00:00,2022,1936,6154,Internacional,América Mineiro,1.0,0.0,post
 630981,2022-07-16 16:30:00,2022,3458,1936,Athletico Paranaense,Internacional,0.0,0.0,post
-630976,2022-07-16 19:00:00,2022,819,3456,Flamengo,Coritiba,2.0,0.0,post
 630982,2022-07-16 19:00:00,2022,9966,2674,Avaí,Santos,1.0,0.0,post
+630976,2022-07-16 19:00:00,2022,819,3456,Flamengo,Coritiba,2.0,0.0,post
 630975,2022-07-16 21:00:00,2022,9969,874,Ceará,Corinthians,3.0,1.0,post
 630980,2022-07-17 11:00:00,2022,6270,3395,Juventude,Goiás,0.0,0.0,post
 630978,2022-07-17 16:00:00,2022,2026,3445,São Paulo,Fluminense,2.0,2.0,post
-630979,2022-07-17 18:00:00,2022,10357,6272,Atlético Goianiense,Fortaleza,0.0,1.0,post
 630973,2022-07-17 18:00:00,2022,6086,7632,Botafogo,Atlético Mineiro,0.0,1.0,post
+630979,2022-07-17 18:00:00,2022,10357,6272,Atlético Goianiense,Fortaleza,0.0,1.0,post
 630974,2022-07-17 19:00:00,2022,6154,6079,América Mineiro,Red Bull Bragantino,0.0,3.0,post
 630977,2022-07-18 20:00:00,2022,2029,17313,Palmeiras,Cuiabá,1.0,0.0,post
 630965,2022-07-19 21:30:00,2022,9969,9966,Ceará,Avaí,1.0,0.0,post
-630969,2022-07-20 19:00:00,2022,6079,6272,Red Bull Bragantino,Fortaleza,2.0,1.0,post
 630968,2022-07-20 19:00:00,2022,3395,3445,Goiás,Fluminense,2.0,3.0,post
+630969,2022-07-20 19:00:00,2022,6079,6272,Red Bull Bragantino,Fortaleza,2.0,1.0,post
 630964,2022-07-20 19:30:00,2022,3458,10357,Athletico Paranaense,Atlético Goianiense,4.0,1.0,post
 630970,2022-07-20 20:30:00,2022,819,6270,Flamengo,Juventude,4.0,0.0,post
 630972,2022-07-20 20:30:00,2022,1936,2026,Internacional,São Paulo,3.0,3.0,post
@@ -690,8 +690,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 630949,2022-07-31 18:00:00,2022,17313,6272,Cuiabá,Fortaleza,0.0,1.0,post
 630950,2022-07-31 19:00:00,2022,6079,6270,Red Bull Bragantino,Juventude,1.0,0.0,post
 630948,2022-08-01 20:00:00,2022,2674,3445,Santos,Fluminense,2.0,2.0,post
-630936,2022-08-06 16:30:00,2022,6086,9969,Botafogo,Ceará,1.0,1.0,post
 630933,2022-08-06 16:30:00,2022,6270,6154,Juventude,América Mineiro,0.0,1.0,post
+630936,2022-08-06 16:30:00,2022,6086,9969,Botafogo,Ceará,1.0,1.0,post
 630935,2022-08-06 19:00:00,2022,10357,6079,Atlético Goianiense,Red Bull Bragantino,2.0,1.0,post
 630937,2022-08-06 19:00:00,2022,9966,874,Avaí,Corinthians,1.0,1.0,post
 630939,2022-08-06 20:30:00,2022,2026,819,São Paulo,Flamengo,0.0,2.0,post
@@ -714,29 +714,29 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 630917,2022-08-20 19:00:00,2022,3445,3456,Fluminense,Coritiba,5.0,2.0,post
 630914,2022-08-21 11:00:00,2022,6270,6086,Juventude,Botafogo,2.0,2.0,post
 630919,2022-08-21 16:00:00,2022,2029,819,Palmeiras,Flamengo,1.0,1.0,post
-630916,2022-08-21 18:00:00,2022,6272,874,Fortaleza,Corinthians,1.0,0.0,post
-630915,2022-08-21 18:00:00,2022,6079,9969,Red Bull Bragantino,Ceará,1.0,1.0,post
 630913,2022-08-21 18:00:00,2022,3458,6154,Athletico Paranaense,América Mineiro,1.0,1.0,post
 630918,2022-08-21 18:00:00,2022,10357,17313,Atlético Goianiense,Cuiabá,1.0,1.0,post
+630916,2022-08-21 18:00:00,2022,6272,874,Fortaleza,Corinthians,1.0,0.0,post
+630915,2022-08-21 18:00:00,2022,6079,9969,Red Bull Bragantino,Ceará,1.0,1.0,post
 630922,2022-08-21 19:00:00,2022,2674,2026,Santos,São Paulo,1.0,0.0,post
 630921,2022-08-22 20:00:00,2022,9966,1936,Avaí,Internacional,0.0,1.0,post
-630906,2022-08-27 16:30:00,2022,3456,9966,Coritiba,Avaí,1.0,0.0,post
 630904,2022-08-27 16:30:00,2022,3395,10357,Goiás,Atlético Goianiense,2.0,1.0,post
+630906,2022-08-27 16:30:00,2022,3456,9966,Coritiba,Avaí,1.0,0.0,post
 630911,2022-08-27 19:00:00,2022,3445,2029,Fluminense,Palmeiras,1.0,1.0,post
 630905,2022-08-27 21:00:00,2022,9969,3458,Ceará,Athletico Paranaense,0.0,0.0,post
 630903,2022-08-28 16:00:00,2022,6154,7632,América Mineiro,Atlético Mineiro,1.0,1.0,post
 630909,2022-08-28 16:00:00,2022,2026,6272,São Paulo,Fortaleza,0.0,1.0,post
-630912,2022-08-28 18:00:00,2022,17313,2674,Cuiabá,Santos,0.0,0.0,post
 630908,2022-08-28 18:00:00,2022,6086,819,Botafogo,Flamengo,0.0,1.0,post
+630912,2022-08-28 18:00:00,2022,17313,2674,Cuiabá,Santos,0.0,0.0,post
 630910,2022-08-29 20:00:00,2022,1936,6270,Internacional,Juventude,4.0,0.0,post
 630907,2022-08-29 21:30:00,2022,874,6079,Corinthians,Red Bull Bragantino,1.0,0.0,post
 630894,2022-09-03 16:30:00,2022,6270,9966,Juventude,Avaí,1.0,1.0,post
-630898,2022-09-03 19:00:00,2022,3458,3445,Athletico Paranaense,Fluminense,1.0,0.0,post
 630901,2022-09-03 19:00:00,2022,6079,2029,Red Bull Bragantino,Palmeiras,2.0,2.0,post
+630898,2022-09-03 19:00:00,2022,3458,3445,Athletico Paranaense,Fluminense,1.0,0.0,post
 630897,2022-09-03 20:30:00,2022,6154,3456,América Mineiro,Coritiba,2.0,0.0,post
 630896,2022-09-04 11:00:00,2022,819,9969,Flamengo,Ceará,1.0,1.0,post
-630895,2022-09-04 16:00:00,2022,6272,6086,Fortaleza,Botafogo,1.0,3.0,post
 630900,2022-09-04 16:00:00,2022,874,1936,Corinthians,Internacional,2.0,2.0,post
+630895,2022-09-04 16:00:00,2022,6272,6086,Fortaleza,Botafogo,1.0,3.0,post
 630893,2022-09-04 18:00:00,2022,10357,7632,Atlético Goianiense,Atlético Mineiro,0.0,2.0,post
 630902,2022-09-04 19:00:00,2022,17313,2026,Cuiabá,São Paulo,1.0,1.0,post
 630899,2022-09-05 20:00:00,2022,2674,3395,Santos,Goiás,1.0,2.0,post
@@ -745,62 +745,62 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 630888,2022-09-10 16:30:00,2022,1936,17313,Internacional,Cuiabá,1.0,0.0,post
 630890,2022-09-10 19:00:00,2022,3445,6272,Fluminense,Fortaleza,2.0,1.0,post
 630891,2022-09-10 21:00:00,2022,2029,6270,Palmeiras,Juventude,2.0,1.0,post
-630883,2022-09-11 11:00:00,2022,6086,6154,Botafogo,América Mineiro,0.0,0.0,post
 630885,2022-09-11 11:00:00,2022,9966,3458,Avaí,Athletico Paranaense,1.0,1.0,post
+630883,2022-09-11 11:00:00,2022,6086,6154,Botafogo,América Mineiro,0.0,0.0,post
 630884,2022-09-11 16:00:00,2022,3456,10357,Coritiba,Atlético Goianiense,2.0,0.0,post
 630887,2022-09-11 16:00:00,2022,2026,874,São Paulo,Corinthians,1.0,1.0,post
 630889,2022-09-11 19:00:00,2022,3395,819,Goiás,Flamengo,1.0,1.0,post
 630873,2022-09-17 16:30:00,2022,9966,7632,Avaí,Atlético Mineiro,1.0,0.0,post
 630875,2022-09-17 19:00:00,2022,6086,3456,Botafogo,Coritiba,2.0,0.0,post
 630879,2022-09-18 11:00:00,2022,6079,3395,Red Bull Bragantino,Goiás,1.0,1.0,post
-630882,2022-09-18 16:00:00,2022,9969,2026,Ceará,São Paulo,0.0,2.0,post
 630877,2022-09-18 16:00:00,2022,819,3445,Flamengo,Fluminense,1.0,2.0,post
-630878,2022-09-18 18:00:00,2022,6270,6272,Juventude,Fortaleza,1.0,1.0,post
+630882,2022-09-18 16:00:00,2022,9969,2026,Ceará,São Paulo,0.0,2.0,post
 630874,2022-09-18 18:00:00,2022,6154,874,América Mineiro,Corinthians,1.0,0.0,post
+630878,2022-09-18 18:00:00,2022,6270,6272,Juventude,Fortaleza,1.0,1.0,post
 630881,2022-09-18 18:30:00,2022,2029,2674,Palmeiras,Santos,1.0,0.0,post
 630876,2022-09-18 19:00:00,2022,3458,17313,Athletico Paranaense,Cuiabá,2.0,2.0,post
 630880,2022-09-19 20:00:00,2022,10357,1936,Atlético Goianiense,Internacional,1.0,2.0,post
 630866,2022-09-25 20:00:00,2022,2026,9966,São Paulo,Avaí,4.0,0.0,post
 630865,2022-09-27 21:00:00,2022,2674,3458,Santos,Athletico Paranaense,2.0,0.0,post
-630870,2022-09-28 19:00:00,2022,6272,819,Fortaleza,Flamengo,3.0,2.0,post
-630871,2022-09-28 19:00:00,2022,3445,6270,Fluminense,Juventude,4.0,0.0,post
 630869,2022-09-28 19:00:00,2022,3456,9969,Coritiba,Ceará,1.0,0.0,post
+630870,2022-09-28 19:00:00,2022,6272,819,Fortaleza,Flamengo,3.0,2.0,post
 630864,2022-09-28 19:00:00,2022,874,10357,Corinthians,Atlético Goianiense,2.0,1.0,post
+630871,2022-09-28 19:00:00,2022,3445,6270,Fluminense,Juventude,4.0,0.0,post
 630863,2022-09-28 21:00:00,2022,17313,6154,Cuiabá,América Mineiro,2.0,1.0,post
+630868,2022-09-28 21:45:00,2022,1936,6079,Internacional,Red Bull Bragantino,0.0,0.0,post
 630872,2022-09-28 21:45:00,2022,7632,2029,Atlético Mineiro,Palmeiras,0.0,1.0,post
 630867,2022-09-28 21:45:00,2022,3395,6086,Goiás,Botafogo,0.0,1.0,post
-630868,2022-09-28 21:45:00,2022,1936,6079,Internacional,Red Bull Bragantino,0.0,0.0,post
-630858,2022-10-01 15:00:00,2022,7632,3445,Atlético Mineiro,Fluminense,2.0,0.0,post
 630853,2022-10-01 15:00:00,2022,9969,6154,Ceará,América Mineiro,1.0,2.0,post
 630862,2022-10-01 15:00:00,2022,1936,2674,Internacional,Santos,1.0,0.0,post
-630860,2022-10-01 19:00:00,2022,3458,6270,Athletico Paranaense,Juventude,2.0,0.0,post
-630854,2022-10-01 19:00:00,2022,9966,10357,Avaí,Atlético Goianiense,1.0,2.0,post
+630858,2022-10-01 15:00:00,2022,7632,3445,Atlético Mineiro,Fluminense,2.0,0.0,post
 630855,2022-10-01 19:00:00,2022,819,6079,Flamengo,Red Bull Bragantino,4.0,1.0,post
 630859,2022-10-01 19:00:00,2022,3395,6272,Goiás,Fortaleza,0.0,1.0,post
+630860,2022-10-01 19:00:00,2022,3458,6270,Athletico Paranaense,Juventude,2.0,0.0,post
+630854,2022-10-01 19:00:00,2022,9966,10357,Avaí,Atlético Goianiense,1.0,2.0,post
 630857,2022-10-01 21:00:00,2022,874,17313,Corinthians,Cuiabá,2.0,0.0,post
 630861,2022-10-03 20:00:00,2022,6086,2029,Botafogo,Palmeiras,1.0,3.0,post
 630845,2022-10-04 21:30:00,2022,6270,874,Juventude,Corinthians,2.0,2.0,post
+630848,2022-10-05 19:00:00,2022,10357,3445,Atlético Goianiense,Fluminense,3.0,2.0,post
 630850,2022-10-05 19:00:00,2022,9969,3395,Ceará,Goiás,1.0,1.0,post
 630847,2022-10-05 19:00:00,2022,6079,17313,Red Bull Bragantino,Cuiabá,2.0,1.0,post
-630848,2022-10-05 19:00:00,2022,10357,3445,Atlético Goianiense,Fluminense,3.0,2.0,post
 630849,2022-10-05 19:30:00,2022,3458,6272,Athletico Paranaense,Fortaleza,1.0,1.0,post
 630851,2022-10-05 21:30:00,2022,819,1936,Flamengo,Internacional,0.0,0.0,post
 630843,2022-10-05 21:30:00,2022,2674,7632,Santos,Atlético Mineiro,1.0,2.0,post
 630846,2022-10-06 19:00:00,2022,2029,3456,Palmeiras,Coritiba,4.0,0.0,post
-630852,2022-10-06 20:00:00,2022,6154,2026,América Mineiro,São Paulo,1.0,2.0,post
 630844,2022-10-06 20:00:00,2022,9966,6086,Avaí,Botafogo,1.0,2.0,post
+630852,2022-10-06 20:00:00,2022,6154,2026,América Mineiro,São Paulo,1.0,2.0,post
 630839,2022-10-08 19:00:00,2022,17313,819,Cuiabá,Flamengo,1.0,2.0,post
 630834,2022-10-08 21:00:00,2022,874,3458,Corinthians,Athletico Paranaense,2.0,1.0,post
 630840,2022-10-09 11:00:00,2022,1936,3395,Internacional,Goiás,4.0,2.0,post
 630835,2022-10-09 16:00:00,2022,6272,9966,Fortaleza,Avaí,2.0,0.0,post
 630836,2022-10-09 16:00:00,2022,2026,6086,São Paulo,Botafogo,0.0,1.0,post
+630833,2022-10-09 18:00:00,2022,3445,6154,Fluminense,América Mineiro,0.0,2.0,post
 630838,2022-10-09 18:00:00,2022,7632,9969,Atlético Mineiro,Ceará,0.0,0.0,post
 630837,2022-10-09 18:00:00,2022,3456,6079,Coritiba,Red Bull Bragantino,2.0,1.0,post
-630833,2022-10-09 18:00:00,2022,3445,6154,Fluminense,América Mineiro,0.0,2.0,post
 630842,2022-10-10 18:30:00,2022,10357,2029,Atlético Goianiense,Palmeiras,1.0,1.0,post
 630841,2022-10-10 20:00:00,2022,2674,6270,Santos,Juventude,4.0,1.0,post
-630823,2022-10-15 20:30:00,2022,819,7632,Flamengo,Atlético Mineiro,1.0,0.0,post
 630829,2022-10-15 20:30:00,2022,6154,6272,América Mineiro,Fortaleza,1.0,2.0,post
+630823,2022-10-15 20:30:00,2022,819,7632,Flamengo,Atlético Mineiro,1.0,0.0,post
 630827,2022-10-16 16:00:00,2022,9969,17313,Ceará,Cuiabá,1.0,1.0,post
 630832,2022-10-16 16:00:00,2022,2029,2026,Palmeiras,São Paulo,0.0,0.0,post
 630830,2022-10-16 18:00:00,2022,6086,1936,Botafogo,Internacional,0.0,1.0,post
@@ -813,11 +813,11 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 630819,2022-10-22 19:00:00,2022,6154,819,América Mineiro,Flamengo,1.0,2.0,post
 630818,2022-10-22 19:00:00,2022,2674,874,Santos,Corinthians,0.0,1.0,post
 630815,2022-10-22 21:00:00,2022,2029,9966,Palmeiras,Avaí,3.0,0.0,post
-630822,2022-10-23 16:00:00,2022,6270,2026,Juventude,São Paulo,1.0,2.0,post
 630816,2022-10-23 16:00:00,2022,3445,6086,Fluminense,Botafogo,2.0,2.0,post
+630822,2022-10-23 16:00:00,2022,6270,2026,Juventude,São Paulo,1.0,2.0,post
+630817,2022-10-23 18:00:00,2022,10357,9969,Atlético Goianiense,Ceará,1.0,0.0,post
 630821,2022-10-23 18:00:00,2022,3456,1936,Coritiba,Internacional,1.0,1.0,post
 630820,2022-10-23 18:00:00,2022,17313,3395,Cuiabá,Goiás,1.0,2.0,post
-630817,2022-10-23 18:00:00,2022,10357,9969,Atlético Goianiense,Ceará,1.0,0.0,post
 630813,2022-10-24 20:00:00,2022,6272,7632,Fortaleza,Atlético Mineiro,0.0,0.0,post
 630812,2022-10-25 21:45:00,2022,819,2674,Flamengo,Santos,3.0,2.0,post
 630811,2022-10-25 21:45:00,2022,3458,2029,Athletico Paranaense,Palmeiras,1.0,3.0,post
@@ -835,19 +835,19 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 630793,2022-11-01 21:30:00,2022,2026,7632,São Paulo,Atlético Mineiro,2.0,2.0,post
 630801,2022-11-02 16:00:00,2022,6154,1936,América Mineiro,Internacional,1.0,0.0,post
 630800,2022-11-02 16:00:00,2022,3458,3395,Athletico Paranaense,Goiás,3.0,2.0,post
+630802,2022-11-02 19:00:00,2022,10357,2674,Atlético Goianiense,Santos,2.0,3.0,post
 630794,2022-11-02 19:00:00,2022,9966,6079,Avaí,Red Bull Bragantino,1.0,2.0,post
 630796,2022-11-02 19:00:00,2022,6270,3456,Juventude,Coritiba,0.0,1.0,post
-630802,2022-11-02 19:00:00,2022,10357,2674,Atlético Goianiense,Santos,2.0,3.0,post
 630795,2022-11-02 21:30:00,2022,819,874,Flamengo,Corinthians,1.0,2.0,post
 630799,2022-11-02 21:30:00,2022,2029,6272,Palmeiras,Fortaleza,4.0,0.0,post
-630792,2022-11-05 16:30:00,2022,3445,2026,Fluminense,São Paulo,3.0,1.0,post
 630786,2022-11-05 16:30:00,2022,2674,9966,Santos,Avaí,1.0,1.0,post
+630792,2022-11-05 16:30:00,2022,3445,2026,Fluminense,São Paulo,3.0,1.0,post
 630790,2022-11-05 19:00:00,2022,3395,6270,Goiás,Juventude,1.0,0.0,post
 630783,2022-11-05 19:00:00,2022,6079,6154,Red Bull Bragantino,América Mineiro,1.0,4.0,post
 630788,2022-11-05 20:30:00,2022,874,9969,Corinthians,Ceará,1.0,0.0,post
 630785,2022-11-05 21:00:00,2022,1936,3458,Internacional,Athletico Paranaense,2.0,0.0,post
-630784,2022-11-06 16:00:00,2022,6272,10357,Fortaleza,Atlético Goianiense,1.0,1.0,post
 630789,2022-11-06 16:00:00,2022,3456,819,Coritiba,Flamengo,1.0,0.0,post
+630784,2022-11-06 16:00:00,2022,6272,10357,Fortaleza,Atlético Goianiense,1.0,1.0,post
 630791,2022-11-06 18:30:00,2022,17313,2029,Cuiabá,Palmeiras,1.0,1.0,post
 630787,2022-11-07 20:00:00,2022,7632,6086,Atlético Mineiro,Botafogo,0.0,2.0,post
 630781,2022-11-08 21:30:00,2022,2026,1936,São Paulo,Internacional,0.0,1.0,post
@@ -855,27 +855,27 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 630777,2022-11-09 19:00:00,2022,3456,874,Coritiba,Corinthians,2.0,2.0,post
 630780,2022-11-09 19:00:00,2022,3445,3395,Fluminense,Goiás,3.0,0.0,post
 630775,2022-11-09 20:30:00,2022,6272,6079,Fortaleza,Red Bull Bragantino,6.0,0.0,post
-630773,2022-11-09 21:30:00,2022,2029,6154,Palmeiras,América Mineiro,2.0,1.0,post
 630774,2022-11-09 21:30:00,2022,10357,3458,Atlético Goianiense,Athletico Paranaense,1.0,1.0,post
 630779,2022-11-09 21:30:00,2022,6270,819,Juventude,Flamengo,2.0,2.0,post
+630773,2022-11-09 21:30:00,2022,2029,6154,Palmeiras,América Mineiro,2.0,1.0,post
 630778,2022-11-10 20:00:00,2022,7632,17313,Atlético Mineiro,Cuiabá,3.0,0.0,post
 630782,2022-11-10 20:00:00,2022,6086,2674,Botafogo,Santos,3.0,0.0,post
 630765,2022-11-12 16:00:00,2022,819,9966,Flamengo,Avaí,1.0,2.0,post
+630771,2022-11-13 16:00:00,2022,1936,2029,Internacional,Palmeiras,3.0,0.0,post
+630763,2022-11-13 16:00:00,2022,874,7632,Corinthians,Atlético Mineiro,0.0,1.0,post
 630769,2022-11-13 16:00:00,2022,2674,6272,Santos,Fortaleza,0.0,2.0,post
 630768,2022-11-13 16:00:00,2022,6079,3445,Red Bull Bragantino,Fluminense,0.0,1.0,post
-630771,2022-11-13 16:00:00,2022,1936,2029,Internacional,Palmeiras,3.0,0.0,post
 630772,2022-11-13 16:00:00,2022,3395,2026,Goiás,São Paulo,0.0,4.0,post
-630767,2022-11-13 16:00:00,2022,17313,3456,Cuiabá,Coritiba,2.0,1.0,post
-630763,2022-11-13 16:00:00,2022,874,7632,Corinthians,Atlético Mineiro,0.0,1.0,post
-630770,2022-11-13 16:00:00,2022,9969,6270,Ceará,Juventude,4.0,1.0,post
 630766,2022-11-13 16:00:00,2022,3458,6086,Athletico Paranaense,Botafogo,3.0,0.0,post
+630770,2022-11-13 16:00:00,2022,9969,6270,Ceará,Juventude,4.0,1.0,post
+630767,2022-11-13 16:00:00,2022,17313,3456,Cuiabá,Coritiba,2.0,1.0,post
 630764,2022-11-13 16:00:00,2022,6154,10357,América Mineiro,Atlético Goianiense,1.0,1.0,post
 665818,2023-04-15 16:00:00,2023,6154,3445,América Mineiro,Fluminense,0.0,3.0,post
 665826,2023-04-15 16:00:00,2023,2029,17313,Palmeiras,Cuiabá,2.0,1.0,post
-665827,2023-04-15 18:30:00,2023,6079,9967,Red Bull Bragantino,Bahia,2.0,1.0,post
 665824,2023-04-15 18:30:00,2023,6272,1936,Fortaleza,Internacional,1.0,1.0,post
-665821,2023-04-15 18:30:00,2023,6086,2026,Botafogo,São Paulo,2.0,1.0,post
+665827,2023-04-15 18:30:00,2023,6079,9967,Red Bull Bragantino,Bahia,2.0,1.0,post
 665819,2023-04-15 18:30:00,2023,3458,3395,Athletico Paranaense,Goiás,2.0,0.0,post
+665821,2023-04-15 18:30:00,2023,6086,2026,Botafogo,São Paulo,2.0,1.0,post
 665820,2023-04-15 21:00:00,2023,7632,3454,Atlético Mineiro,Vasco da Gama,1.0,2.0,post
 665822,2023-04-16 16:00:00,2023,874,2022,Corinthians,Cruzeiro,2.0,1.0,post
 665823,2023-04-16 16:00:00,2023,819,3456,Flamengo,Coritiba,3.0,0.0,post
@@ -885,16 +885,16 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 665836,2023-04-22 18:30:00,2023,2026,6154,São Paulo,América Mineiro,3.0,0.0,post
 665830,2023-04-22 21:00:00,2023,2022,6273,Cruzeiro,Grêmio,1.0,0.0,post
 665834,2023-04-23 11:00:00,2023,1936,819,Internacional,Flamengo,2.0,1.0,post
-665835,2023-04-23 16:00:00,2023,2674,7632,Santos,Atlético Mineiro,0.0,0.0,post
 665837,2023-04-23 16:00:00,2023,3454,2029,Vasco da Gama,Palmeiras,2.0,2.0,post
+665835,2023-04-23 16:00:00,2023,2674,7632,Santos,Atlético Mineiro,0.0,0.0,post
 665829,2023-04-23 18:30:00,2023,3456,6272,Coritiba,Fortaleza,0.0,3.0,post
 665833,2023-04-23 19:00:00,2023,3395,874,Goiás,Corinthians,3.0,1.0,post
 665828,2023-04-24 20:00:00,2023,9967,6086,Bahia,Botafogo,1.0,2.0,post
 665839,2023-04-29 16:30:00,2023,3456,2026,Coritiba,São Paulo,1.0,1.0,post
 665847,2023-04-29 16:30:00,2023,6272,3445,Fortaleza,Fluminense,4.0,2.0,post
-665845,2023-04-29 18:30:00,2023,6079,2022,Red Bull Bragantino,Cruzeiro,0.0,3.0,post
-665844,2023-04-29 18:30:00,2023,2029,874,Palmeiras,Corinthians,2.0,1.0,post
 665842,2023-04-29 18:30:00,2023,2674,6154,Santos,América Mineiro,3.0,2.0,post
+665844,2023-04-29 18:30:00,2023,2029,874,Palmeiras,Corinthians,2.0,1.0,post
+665845,2023-04-29 18:30:00,2023,6079,2022,Red Bull Bragantino,Cruzeiro,0.0,3.0,post
 665838,2023-04-29 21:00:00,2023,7632,3458,Atlético Mineiro,Athletico Paranaense,2.0,1.0,post
 665841,2023-04-30 16:00:00,2023,819,6086,Flamengo,Botafogo,2.0,3.0,post
 665840,2023-04-30 18:30:00,2023,17313,6273,Cuiabá,Grêmio,1.0,2.0,post
@@ -903,57 +903,57 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 665853,2023-05-06 16:00:00,2023,2022,2674,Cruzeiro,Santos,2.0,1.0,post
 665854,2023-05-06 21:00:00,2023,3445,3454,Fluminense,Vasco da Gama,1.0,1.0,post
 665851,2023-05-07 11:00:00,2023,6154,17313,América Mineiro,Cuiabá,1.0,2.0,post
-665849,2023-05-07 16:00:00,2023,2026,1936,São Paulo,Internacional,2.0,0.0,post
 665857,2023-05-07 16:00:00,2023,9967,3456,Bahia,Coritiba,3.0,1.0,post
+665849,2023-05-07 16:00:00,2023,2026,1936,São Paulo,Internacional,2.0,0.0,post
 665850,2023-05-07 16:00:00,2023,3458,819,Athletico Paranaense,Flamengo,2.0,1.0,post
-665856,2023-05-07 18:30:00,2023,6086,7632,Botafogo,Atlético Mineiro,2.0,0.0,post
 665855,2023-05-07 18:30:00,2023,3395,2029,Goiás,Palmeiras,0.0,5.0,post
 665848,2023-05-07 18:30:00,2023,6273,6079,Grêmio,Red Bull Bragantino,3.0,3.0,post
+665856,2023-05-07 18:30:00,2023,6086,7632,Botafogo,Atlético Mineiro,2.0,0.0,post
 665852,2023-05-08 20:00:00,2023,874,6272,Corinthians,Fortaleza,1.0,1.0,post
 665864,2023-05-10 19:00:00,2023,1936,3458,Internacional,Athletico Paranaense,0.0,2.0,post
 665866,2023-05-10 19:00:00,2023,6079,6154,Red Bull Bragantino,América Mineiro,2.0,2.0,post
 665863,2023-05-10 19:00:00,2023,2674,9967,Santos,Bahia,3.0,0.0,post
-665867,2023-05-10 20:00:00,2023,819,3395,Flamengo,Goiás,2.0,0.0,post
 665861,2023-05-10 20:00:00,2023,17313,7632,Cuiabá,Atlético Mineiro,0.0,4.0,post
+665867,2023-05-10 20:00:00,2023,819,3395,Flamengo,Goiás,2.0,0.0,post
 665860,2023-05-10 21:30:00,2023,2022,3445,Cruzeiro,Fluminense,0.0,2.0,post
 665865,2023-05-10 21:30:00,2023,2029,6273,Palmeiras,Grêmio,4.0,1.0,post
 665859,2023-05-11 19:00:00,2023,3456,3454,Coritiba,Vasco da Gama,1.0,1.0,post
 665858,2023-05-11 19:30:00,2023,6086,874,Botafogo,Corinthians,3.0,0.0,post
 665862,2023-05-11 20:00:00,2023,6272,2026,Fortaleza,São Paulo,0.0,0.0,post
 665871,2023-05-13 16:00:00,2023,9967,819,Bahia,Flamengo,2.0,3.0,post
-665876,2023-05-13 18:30:00,2023,2029,6079,Palmeiras,Red Bull Bragantino,1.0,1.0,post
 665873,2023-05-13 18:30:00,2023,3445,17313,Fluminense,Cuiabá,2.0,0.0,post
+665876,2023-05-13 18:30:00,2023,2029,6079,Palmeiras,Red Bull Bragantino,1.0,1.0,post
 665870,2023-05-13 21:00:00,2023,7632,1936,Atlético Mineiro,Internacional,2.0,0.0,post
 665872,2023-05-14 16:00:00,2023,874,2026,Corinthians,São Paulo,1.0,1.0,post
 665875,2023-05-14 16:00:00,2023,6273,6272,Grêmio,Fortaleza,0.0,0.0,post
 665877,2023-05-14 16:00:00,2023,3454,2674,Vasco da Gama,Santos,0.0,1.0,post
-665868,2023-05-14 18:30:00,2023,6154,2022,América Mineiro,Cruzeiro,0.0,4.0,post
-665869,2023-05-14 18:30:00,2023,3458,3456,Athletico Paranaense,Coritiba,3.0,2.0,post
 665874,2023-05-14 18:30:00,2023,3395,6086,Goiás,Botafogo,2.0,1.0,post
+665869,2023-05-14 18:30:00,2023,3458,3456,Athletico Paranaense,Coritiba,3.0,2.0,post
+665868,2023-05-14 18:30:00,2023,6154,2022,América Mineiro,Cruzeiro,0.0,4.0,post
 665879,2023-05-20 16:00:00,2023,9967,3395,Bahia,Goiás,1.0,1.0,post
-665887,2023-05-20 18:30:00,2023,2026,3454,São Paulo,Vasco da Gama,4.0,2.0,post
-665885,2023-05-20 18:30:00,2023,6079,3458,Red Bull Bragantino,Athletico Paranaense,2.0,0.0,post
-665881,2023-05-20 18:30:00,2023,3456,7632,Coritiba,Atlético Mineiro,1.0,2.0,post
-665880,2023-05-20 18:30:00,2023,6086,3445,Botafogo,Fluminense,1.0,0.0,post
 665878,2023-05-20 18:30:00,2023,6154,6272,América Mineiro,Fortaleza,2.0,1.0,post
+665880,2023-05-20 18:30:00,2023,6086,3445,Botafogo,Fluminense,1.0,0.0,post
+665881,2023-05-20 18:30:00,2023,3456,7632,Coritiba,Atlético Mineiro,1.0,2.0,post
+665885,2023-05-20 18:30:00,2023,6079,3458,Red Bull Bragantino,Athletico Paranaense,2.0,0.0,post
+665887,2023-05-20 18:30:00,2023,2026,3454,São Paulo,Vasco da Gama,4.0,2.0,post
 665886,2023-05-20 21:00:00,2023,2674,2029,Santos,Palmeiras,0.0,0.0,post
 665883,2023-05-21 16:00:00,2023,819,874,Flamengo,Corinthians,1.0,0.0,post
 665884,2023-05-21 18:30:00,2023,6273,1936,Grêmio,Internacional,3.0,1.0,post
 665882,2023-05-22 20:00:00,2023,2022,17313,Cruzeiro,Cuiabá,0.0,1.0,post
 665888,2023-05-27 16:00:00,2023,3458,6273,Athletico Paranaense,Grêmio,1.0,2.0,post
 665894,2023-05-27 16:00:00,2023,6272,3454,Fortaleza,Vasco da Gama,2.0,0.0,post
-665895,2023-05-27 18:30:00,2023,819,2022,Flamengo,Cruzeiro,1.0,1.0,post
 665896,2023-05-27 18:30:00,2023,17313,3456,Cuiabá,Coritiba,1.0,1.0,post
+665895,2023-05-27 18:30:00,2023,819,2022,Flamengo,Cruzeiro,1.0,1.0,post
 665889,2023-05-27 21:00:00,2023,2026,3395,São Paulo,Goiás,2.0,1.0,post
 665891,2023-05-28 16:00:00,2023,874,3445,Corinthians,Fluminense,2.0,0.0,post
 665892,2023-05-28 16:00:00,2023,1936,9967,Internacional,Bahia,2.0,0.0,post
-665893,2023-05-28 18:30:00,2023,7632,2029,Atlético Mineiro,Palmeiras,1.0,1.0,post
 665890,2023-05-28 18:30:00,2023,6079,2674,Red Bull Bragantino,Santos,2.0,0.0,post
+665893,2023-05-28 18:30:00,2023,7632,2029,Atlético Mineiro,Palmeiras,1.0,1.0,post
 665897,2023-05-28 19:00:00,2023,6086,6154,Botafogo,América Mineiro,2.0,0.0,post
 665902,2023-06-03 16:00:00,2023,6272,9967,Fortaleza,Bahia,0.0,0.0,post
-665900,2023-06-03 18:30:00,2023,2022,7632,Cruzeiro,Atlético Mineiro,0.0,1.0,post
-665899,2023-06-03 18:30:00,2023,3458,6086,Athletico Paranaense,Botafogo,1.0,0.0,post
 665898,2023-06-03 18:30:00,2023,6154,874,América Mineiro,Corinthians,2.0,0.0,post
+665899,2023-06-03 18:30:00,2023,3458,6086,Athletico Paranaense,Botafogo,1.0,0.0,post
+665900,2023-06-03 18:30:00,2023,2022,7632,Cruzeiro,Atlético Mineiro,0.0,1.0,post
 665906,2023-06-03 21:00:00,2023,2674,1936,Santos,Internacional,1.0,1.0,post
 665901,2023-06-04 16:00:00,2023,3445,6079,Fluminense,Red Bull Bragantino,2.0,1.0,post
 665904,2023-06-04 16:00:00,2023,6273,2026,Grêmio,São Paulo,2.0,1.0,post
@@ -961,15 +961,15 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 665905,2023-06-04 18:30:00,2023,2029,3456,Palmeiras,Coritiba,3.0,1.0,post
 665907,2023-06-05 20:00:00,2023,3454,819,Vasco da Gama,Flamengo,1.0,4.0,post
 665913,2023-06-10 16:00:00,2023,3456,2674,Coritiba,Santos,0.0,0.0,post
-665912,2023-06-10 18:30:00,2023,874,17313,Corinthians,Cuiabá,1.0,1.0,post
 665909,2023-06-10 18:30:00,2023,7632,6079,Atlético Mineiro,Red Bull Bragantino,1.0,1.0,post
 665910,2023-06-10 18:30:00,2023,9967,2022,Bahia,Cruzeiro,2.0,2.0,post
+665912,2023-06-10 18:30:00,2023,874,17313,Corinthians,Cuiabá,1.0,1.0,post
 665911,2023-06-10 21:00:00,2023,6086,6272,Botafogo,Fortaleza,2.0,0.0,post
 665908,2023-06-11 11:00:00,2023,6154,3458,América Mineiro,Athletico Paranaense,2.0,2.0,post
 665916,2023-06-11 16:00:00,2023,1936,3454,Internacional,Vasco da Gama,2.0,1.0,post
 665917,2023-06-11 16:00:00,2023,2026,2029,São Paulo,Palmeiras,0.0,2.0,post
-665915,2023-06-11 18:30:00,2023,3395,3445,Goiás,Fluminense,2.0,2.0,post
 665914,2023-06-11 18:30:00,2023,819,6273,Flamengo,Grêmio,3.0,0.0,post
+665915,2023-06-11 18:30:00,2023,3395,3445,Goiás,Fluminense,2.0,2.0,post
 665926,2023-06-21 19:00:00,2023,2026,3458,São Paulo,Athletico Paranaense,2.0,1.0,post
 665920,2023-06-21 19:00:00,2023,2022,6272,Cruzeiro,Fortaleza,0.0,1.0,post
 665925,2023-06-21 20:00:00,2023,2674,874,Santos,Corinthians,0.0,2.0,post
@@ -981,8 +981,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 665927,2023-06-22 20:00:00,2023,3454,3395,Vasco da Gama,Goiás,0.0,1.0,post
 665924,2023-06-22 21:30:00,2023,6079,819,Red Bull Bragantino,Flamengo,4.0,0.0,post
 665929,2023-06-24 16:00:00,2023,3458,874,Athletico Paranaense,Corinthians,1.0,0.0,post
-665931,2023-06-24 18:30:00,2023,3445,9967,Fluminense,Bahia,2.0,1.0,post
 665937,2023-06-24 18:30:00,2023,6272,7632,Fortaleza,Atlético Mineiro,2.0,1.0,post
+665931,2023-06-24 18:30:00,2023,3445,9967,Fluminense,Bahia,2.0,1.0,post
 665930,2023-06-24 21:00:00,2023,2022,2026,Cruzeiro,São Paulo,1.0,0.0,post
 665932,2023-06-25 16:00:00,2023,6273,3456,Grêmio,Coritiba,5.0,1.0,post
 665934,2023-06-25 16:00:00,2023,2029,6086,Palmeiras,Botafogo,0.0,1.0,post
@@ -991,8 +991,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 665936,2023-06-25 18:30:00,2023,2674,819,Santos,Flamengo,2.0,3.0,post
 665933,2023-06-26 21:00:00,2023,3454,17313,Vasco da Gama,Cuiabá,1.0,0.0,post
 665939,2023-07-01 16:00:00,2023,2026,3445,São Paulo,Fluminense,1.0,0.0,post
-665947,2023-07-01 18:30:00,2023,9967,6273,Bahia,Grêmio,1.0,2.0,post
 665944,2023-07-01 18:30:00,2023,819,6272,Flamengo,Fortaleza,2.0,0.0,post
+665947,2023-07-01 18:30:00,2023,9967,6273,Bahia,Grêmio,1.0,2.0,post
 665938,2023-07-01 21:00:00,2023,1936,2022,Internacional,Cruzeiro,0.0,0.0,post
 665942,2023-07-02 11:00:00,2023,874,6079,Corinthians,Red Bull Bragantino,0.0,1.0,post
 665941,2023-07-02 16:00:00,2023,3458,2029,Athletico Paranaense,Palmeiras,2.0,2.0,post
@@ -1002,30 +1002,30 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 665945,2023-07-03 20:00:00,2023,3395,3456,Goiás,Coritiba,1.0,2.0,post
 665950,2023-07-08 16:00:00,2023,17313,9967,Cuiabá,Bahia,1.0,1.0,post
 665953,2023-07-08 16:00:00,2023,3454,2022,Vasco da Gama,Cruzeiro,0.0,1.0,post
-665948,2023-07-08 18:30:00,2023,7632,874,Atlético Mineiro,Corinthians,0.0,1.0,post
 665949,2023-07-08 18:30:00,2023,3456,6154,Coritiba,América Mineiro,3.0,1.0,post
+665948,2023-07-08 18:30:00,2023,7632,874,Atlético Mineiro,Corinthians,0.0,1.0,post
 665954,2023-07-08 21:00:00,2023,2029,819,Palmeiras,Flamengo,1.0,1.0,post
 665956,2023-07-09 11:00:00,2023,2674,3395,Santos,Goiás,4.0,3.0,post
 665951,2023-07-09 16:00:00,2023,3445,1936,Fluminense,Internacional,2.0,0.0,post
 665955,2023-07-09 16:00:00,2023,6079,2026,Red Bull Bragantino,São Paulo,0.0,0.0,post
-665952,2023-07-09 18:30:00,2023,6273,6086,Grêmio,Botafogo,0.0,2.0,post
 665957,2023-07-09 18:30:00,2023,6272,3458,Fortaleza,Athletico Paranaense,1.0,0.0,post
+665952,2023-07-09 18:30:00,2023,6273,6086,Grêmio,Botafogo,0.0,2.0,post
 665960,2023-07-15 21:00:00,2023,6086,6079,Botafogo,Red Bull Bragantino,2.0,0.0,post
 665962,2023-07-16 11:00:00,2023,2022,3456,Cruzeiro,Coritiba,0.0,0.0,post
-665963,2023-07-16 16:00:00,2023,3445,819,Fluminense,Flamengo,0.0,0.0,post
-665964,2023-07-16 16:00:00,2023,6272,17313,Fortaleza,Cuiabá,0.0,1.0,post
 665967,2023-07-16 16:00:00,2023,2026,2674,São Paulo,Santos,4.0,1.0,post
+665964,2023-07-16 16:00:00,2023,6272,17313,Fortaleza,Cuiabá,0.0,1.0,post
+665963,2023-07-16 16:00:00,2023,3445,819,Fluminense,Flamengo,0.0,0.0,post
 665959,2023-07-16 18:30:00,2023,3458,9967,Athletico Paranaense,Bahia,2.0,0.0,post
 665966,2023-07-16 18:30:00,2023,1936,2029,Internacional,Palmeiras,0.0,0.0,post
 665965,2023-07-17 20:00:00,2023,3395,7632,Goiás,Atlético Mineiro,0.0,0.0,post
-665974,2023-07-22 16:00:00,2023,2029,6272,Palmeiras,Fortaleza,3.0,1.0,post
 665972,2023-07-22 16:00:00,2023,819,6154,Flamengo,América Mineiro,1.0,1.0,post
+665974,2023-07-22 16:00:00,2023,2029,6272,Palmeiras,Fortaleza,3.0,1.0,post
 665968,2023-07-22 18:30:00,2023,9967,874,Bahia,Corinthians,0.0,0.0,post
 665971,2023-07-22 18:30:00,2023,17313,2026,Cuiabá,São Paulo,2.0,1.0,post
 665973,2023-07-22 21:00:00,2023,6273,7632,Grêmio,Atlético Mineiro,1.0,0.0,post
+665976,2023-07-23 16:00:00,2023,2674,6086,Santos,Botafogo,2.0,2.0,post
 665970,2023-07-23 16:00:00,2023,2022,3395,Cruzeiro,Goiás,0.0,1.0,post
 665975,2023-07-23 16:00:00,2023,6079,1936,Red Bull Bragantino,Internacional,0.0,0.0,post
-665976,2023-07-23 16:00:00,2023,2674,6086,Santos,Botafogo,2.0,2.0,post
 665977,2023-07-23 18:30:00,2023,3454,3458,Vasco da Gama,Athletico Paranaense,0.0,2.0,post
 665969,2023-07-24 19:00:00,2023,3456,3445,Coritiba,Fluminense,2.0,0.0,post
 665983,2023-07-29 16:00:00,2023,3458,2022,Athletico Paranaense,Cruzeiro,3.0,3.0,post
@@ -1042,11 +1042,11 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 665994,2023-08-05 18:30:00,2023,3395,6272,Goiás,Fortaleza,1.0,0.0,post
 665993,2023-08-05 18:30:00,2023,1936,874,Internacional,Corinthians,2.0,2.0,post
 665995,2023-08-05 21:00:00,2023,3445,2029,Fluminense,Palmeiras,2.0,1.0,post
-665990,2023-08-06 16:00:00,2023,3454,6273,Vasco da Gama,Grêmio,1.0,0.0,post
 665991,2023-08-06 16:00:00,2023,2026,7632,São Paulo,Atlético Mineiro,0.0,2.0,post
-665992,2023-08-06 18:30:00,2023,2022,6086,Cruzeiro,Botafogo,0.0,0.0,post
+665990,2023-08-06 16:00:00,2023,3454,6273,Vasco da Gama,Grêmio,1.0,0.0,post
 665988,2023-08-06 18:30:00,2023,9967,6154,Bahia,América Mineiro,3.0,1.0,post
 665989,2023-08-06 18:30:00,2023,3456,6079,Coritiba,Red Bull Bragantino,0.0,1.0,post
+665992,2023-08-06 18:30:00,2023,2022,6086,Cruzeiro,Botafogo,0.0,0.0,post
 665996,2023-08-06 20:00:00,2023,17313,819,Cuiabá,Flamengo,3.0,0.0,post
 666004,2023-08-12 21:00:00,2023,6086,1936,Botafogo,Internacional,3.0,1.0,post
 666005,2023-08-13 11:00:00,2023,7632,9967,Atlético Mineiro,Bahia,1.0,0.0,post
@@ -1058,15 +1058,15 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 665999,2023-08-14 19:00:00,2023,2029,2022,Palmeiras,Cruzeiro,1.0,0.0,post
 666002,2023-08-14 21:00:00,2023,6079,3454,Red Bull Bragantino,Vasco da Gama,1.0,1.0,post
 666006,2023-08-15 20:00:00,2023,3458,17313,Athletico Paranaense,Cuiabá,2.0,0.0,post
-666014,2023-08-19 16:00:00,2023,1936,6272,Internacional,Fortaleza,0.0,1.0,post
 666016,2023-08-19 16:00:00,2023,2026,6086,São Paulo,Botafogo,0.0,0.0,post
+666014,2023-08-19 16:00:00,2023,1936,6272,Internacional,Fortaleza,0.0,1.0,post
 666008,2023-08-19 18:30:00,2023,17313,2029,Cuiabá,Palmeiras,0.0,2.0,post
 666017,2023-08-19 18:30:00,2023,3445,6154,Fluminense,América Mineiro,3.0,1.0,post
 666009,2023-08-19 21:00:00,2023,2022,874,Cruzeiro,Corinthians,1.0,1.0,post
 666012,2023-08-20 11:00:00,2023,3454,7632,Vasco da Gama,Atlético Mineiro,1.0,0.0,post
-666015,2023-08-20 16:00:00,2023,2674,6273,Santos,Grêmio,2.0,1.0,post
 666011,2023-08-20 16:00:00,2023,9967,6079,Bahia,Red Bull Bragantino,4.0,0.0,post
 666010,2023-08-20 16:00:00,2023,3456,819,Coritiba,Flamengo,2.0,3.0,post
+666015,2023-08-20 16:00:00,2023,2674,6273,Santos,Grêmio,2.0,1.0,post
 666013,2023-08-21 20:00:00,2023,3395,3458,Goiás,Athletico Paranaense,1.0,1.0,post
 666026,2023-08-26 18:30:00,2023,819,1936,Flamengo,Internacional,0.0,0.0,post
 666025,2023-08-26 21:00:00,2023,874,3395,Corinthians,Goiás,1.0,1.0,post
@@ -1078,12 +1078,12 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 666027,2023-08-27 18:30:00,2023,6272,3456,Fortaleza,Coritiba,3.0,1.0,post
 666018,2023-08-27 18:30:00,2023,2029,3454,Palmeiras,Vasco da Gama,1.0,0.0,post
 666022,2023-08-27 19:00:00,2023,6273,2022,Grêmio,Cruzeiro,3.0,0.0,post
-666037,2023-09-02 16:00:00,2023,3458,7632,Athletico Paranaense,Atlético Mineiro,1.0,1.0,post
 666030,2023-09-02 16:00:00,2023,3395,1936,Goiás,Internacional,0.0,0.0,post
+666037,2023-09-02 16:00:00,2023,3458,7632,Athletico Paranaense,Atlético Mineiro,1.0,1.0,post
 666034,2023-09-02 21:00:00,2023,6086,819,Botafogo,Flamengo,1.0,2.0,post
 666029,2023-09-03 11:00:00,2023,6273,17313,Grêmio,Cuiabá,2.0,0.0,post
-666031,2023-09-03 16:00:00,2023,3445,6272,Fluminense,Fortaleza,1.0,0.0,post
 666035,2023-09-03 16:00:00,2023,874,2029,Corinthians,Palmeiras,0.0,0.0,post
+666031,2023-09-03 16:00:00,2023,3445,6272,Fluminense,Fortaleza,1.0,0.0,post
 666028,2023-09-03 18:30:00,2023,6154,2674,América Mineiro,Santos,2.0,0.0,post
 666033,2023-09-03 18:30:00,2023,9967,3454,Bahia,Vasco da Gama,1.0,1.0,post
 666032,2023-09-03 18:30:00,2023,2022,6079,Cruzeiro,Red Bull Bragantino,0.0,0.0,post
@@ -1110,10 +1110,10 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 666050,2023-09-23 21:00:00,2023,7632,17313,Atlético Mineiro,Cuiabá,1.0,0.0,post
 665958,2023-09-25 20:00:00,2023,6154,3454,América Mineiro,Vasco da Gama,0.0,1.0,post
 666036,2023-09-27 19:00:00,2023,2026,3456,São Paulo,Coritiba,2.0,1.0,post
-666062,2023-09-30 16:00:00,2023,819,9967,Flamengo,Bahia,1.0,0.0,post
 666063,2023-09-30 16:00:00,2023,6272,6273,Fortaleza,Grêmio,1.0,1.0,post
-666061,2023-09-30 18:30:00,2023,17313,3445,Cuiabá,Fluminense,3.0,0.0,post
+666062,2023-09-30 16:00:00,2023,819,9967,Flamengo,Bahia,1.0,0.0,post
 666067,2023-09-30 18:30:00,2023,2026,874,São Paulo,Corinthians,2.0,1.0,post
+666061,2023-09-30 18:30:00,2023,17313,3445,Cuiabá,Fluminense,3.0,0.0,post
 666064,2023-09-30 21:00:00,2023,1936,7632,Internacional,Atlético Mineiro,0.0,2.0,post
 666059,2023-10-01 16:00:00,2023,3456,3458,Coritiba,Athletico Paranaense,2.0,0.0,post
 666060,2023-10-01 16:00:00,2023,2022,6154,Cruzeiro,América Mineiro,1.0,1.0,post
@@ -1123,9 +1123,9 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 666074,2023-10-07 16:00:00,2023,3395,9967,Goiás,Bahia,4.0,6.0,post
 666073,2023-10-07 18:30:00,2023,3454,2026,Vasco da Gama,São Paulo,0.0,0.0,post
 666070,2023-10-07 21:00:00,2023,874,819,Corinthians,Flamengo,1.0,1.0,post
-666077,2023-10-08 16:00:00,2023,3445,6086,Fluminense,Botafogo,0.0,2.0,post
-666075,2023-10-08 16:00:00,2023,1936,6273,Internacional,Grêmio,3.0,2.0,post
 666076,2023-10-08 16:00:00,2023,2029,2674,Palmeiras,Santos,1.0,2.0,post
+666075,2023-10-08 16:00:00,2023,1936,6273,Internacional,Grêmio,3.0,2.0,post
+666077,2023-10-08 16:00:00,2023,3445,6086,Fluminense,Botafogo,0.0,2.0,post
 666068,2023-10-08 18:30:00,2023,3458,6079,Athletico Paranaense,Red Bull Bragantino,1.0,1.0,post
 666069,2023-10-08 18:30:00,2023,7632,3456,Atlético Mineiro,Coritiba,1.0,2.0,post
 666072,2023-10-08 18:30:00,2023,6272,6154,Fortaleza,América Mineiro,3.0,2.0,post
@@ -1133,11 +1133,11 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 666084,2023-10-18 19:00:00,2023,6273,3458,Grêmio,Athletico Paranaense,1.0,2.0,post
 666081,2023-10-18 20:00:00,2023,6154,6086,América Mineiro,Botafogo,1.0,2.0,post
 666087,2023-10-18 20:00:00,2023,3456,17313,Coritiba,Cuiabá,0.0,3.0,post
-666080,2023-10-18 21:30:00,2023,9967,1936,Bahia,Internacional,1.0,0.0,post
-666083,2023-10-18 21:30:00,2023,3395,2026,Goiás,São Paulo,2.0,0.0,post
 666079,2023-10-18 21:30:00,2023,3454,6272,Vasco da Gama,Fortaleza,1.0,0.0,post
-666085,2023-10-19 19:00:00,2023,2029,7632,Palmeiras,Atlético Mineiro,0.0,2.0,post
+666083,2023-10-18 21:30:00,2023,3395,2026,Goiás,São Paulo,2.0,0.0,post
+666080,2023-10-18 21:30:00,2023,9967,1936,Bahia,Internacional,1.0,0.0,post
 666086,2023-10-19 19:00:00,2023,2022,819,Cruzeiro,Flamengo,0.0,2.0,post
+666085,2023-10-19 19:00:00,2023,2029,7632,Palmeiras,Atlético Mineiro,0.0,2.0,post
 666078,2023-10-19 20:00:00,2023,2674,6079,Santos,Red Bull Bragantino,1.0,3.0,post
 666082,2023-10-19 21:30:00,2023,3445,874,Fluminense,Corinthians,3.0,3.0,post
 666089,2023-10-21 18:30:00,2023,9967,6272,Bahia,Fortaleza,2.0,0.0,post
@@ -1145,16 +1145,16 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 666093,2023-10-21 18:30:00,2023,2026,6273,São Paulo,Grêmio,3.0,0.0,post
 666090,2023-10-21 21:00:00,2023,6086,3458,Botafogo,Athletico Paranaense,1.0,1.0,post
 666095,2023-10-22 16:00:00,2023,1936,2674,Internacional,Santos,7.0,1.0,post
-666088,2023-10-22 16:00:00,2023,7632,2022,Atlético Mineiro,Cruzeiro,0.0,1.0,post
 666094,2023-10-22 16:00:00,2023,819,3454,Flamengo,Vasco da Gama,1.0,0.0,post
+666088,2023-10-22 16:00:00,2023,7632,2022,Atlético Mineiro,Cruzeiro,0.0,1.0,post
 666091,2023-10-22 18:30:00,2023,874,6154,Corinthians,América Mineiro,1.0,1.0,post
 666097,2023-10-22 18:30:00,2023,3456,2029,Coritiba,Palmeiras,0.0,2.0,post
 666096,2023-10-22 18:30:00,2023,6079,3445,Red Bull Bragantino,Fluminense,1.0,0.0,post
 666098,2023-10-25 19:00:00,2023,3458,6154,Athletico Paranaense,América Mineiro,3.0,2.0,post
 666101,2023-10-25 19:00:00,2023,3445,3395,Fluminense,Goiás,5.0,3.0,post
 666105,2023-10-25 19:00:00,2023,6079,7632,Red Bull Bragantino,Atlético Mineiro,1.0,2.0,post
-666104,2023-10-25 20:00:00,2023,2029,2026,Palmeiras,São Paulo,5.0,0.0,post
 666099,2023-10-25 20:00:00,2023,2022,9967,Cruzeiro,Bahia,3.0,0.0,post
+666104,2023-10-25 20:00:00,2023,2029,2026,Palmeiras,São Paulo,5.0,0.0,post
 666103,2023-10-25 21:30:00,2023,6273,819,Grêmio,Flamengo,3.0,2.0,post
 666100,2023-10-25 21:30:00,2023,17313,874,Cuiabá,Corinthians,0.0,1.0,post
 666107,2023-10-26 19:00:00,2023,3454,1936,Vasco da Gama,Internacional,1.0,2.0,post
@@ -1164,30 +1164,30 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 666110,2023-10-28 22:00:00,2023,7632,3445,Atlético Mineiro,Fluminense,2.0,0.0,post
 666109,2023-10-29 16:00:00,2023,3458,2026,Athletico Paranaense,São Paulo,1.0,1.0,post
 666115,2023-10-29 16:00:00,2023,3395,3454,Goiás,Vasco da Gama,1.0,1.0,post
-666112,2023-10-29 18:30:00,2023,874,2674,Corinthians,Santos,1.0,1.0,post
 666116,2023-10-29 18:30:00,2023,1936,3456,Internacional,Coritiba,3.0,4.0,post
+666112,2023-10-29 18:30:00,2023,874,2674,Corinthians,Santos,1.0,1.0,post
 666111,2023-10-29 20:00:00,2023,6086,17313,Botafogo,Cuiabá,0.0,1.0,post
 666123,2023-10-31 19:00:00,2023,9967,3445,Bahia,Fluminense,1.0,0.0,post
 666121,2023-11-01 19:00:00,2023,874,3458,Corinthians,Athletico Paranaense,1.0,0.0,post
 666120,2023-11-01 19:00:00,2023,1936,6154,Internacional,América Mineiro,1.0,1.0,post
 666126,2023-11-01 20:00:00,2023,3456,6273,Coritiba,Grêmio,1.0,2.0,post
 666124,2023-11-01 20:00:00,2023,819,2674,Flamengo,Santos,1.0,2.0,post
-666127,2023-11-01 21:30:00,2023,6086,2029,Botafogo,Palmeiras,3.0,4.0,post
 666118,2023-11-01 21:30:00,2023,7632,6272,Atlético Mineiro,Fortaleza,3.0,1.0,post
+666127,2023-11-01 21:30:00,2023,6086,2029,Botafogo,Palmeiras,3.0,4.0,post
 666125,2023-11-02 17:00:00,2023,17313,3454,Cuiabá,Vasco da Gama,0.0,2.0,post
 666122,2023-11-02 18:00:00,2023,3395,6079,Goiás,Red Bull Bragantino,0.0,2.0,post
 666119,2023-11-02 20:00:00,2023,2026,2022,São Paulo,Cruzeiro,1.0,0.0,post
-666131,2023-11-04 19:30:00,2023,6154,7632,América Mineiro,Atlético Mineiro,1.0,1.0,post
 666136,2023-11-04 19:30:00,2023,6273,9967,Grêmio,Bahia,1.0,0.0,post
+666131,2023-11-04 19:30:00,2023,6154,7632,América Mineiro,Atlético Mineiro,1.0,1.0,post
 666135,2023-11-04 21:30:00,2023,2029,3458,Palmeiras,Athletico Paranaense,1.0,0.0,post
-666130,2023-11-05 16:00:00,2023,6272,819,Fortaleza,Flamengo,0.0,2.0,post
 666133,2023-11-05 16:00:00,2023,2022,1936,Cruzeiro,Internacional,1.0,2.0,post
+666130,2023-11-05 16:00:00,2023,6272,819,Fortaleza,Flamengo,0.0,2.0,post
 666128,2023-11-05 16:00:00,2023,6079,874,Red Bull Bragantino,Corinthians,1.0,0.0,post
 666132,2023-11-05 18:30:00,2023,3456,3395,Coritiba,Goiás,0.0,1.0,post
 666137,2023-11-06 19:00:00,2023,3454,6086,Vasco da Gama,Botafogo,1.0,0.0,post
 666129,2023-11-06 21:00:00,2023,2674,17313,Santos,Cuiabá,0.0,0.0,post
-666142,2023-11-08 19:00:00,2023,6154,3456,América Mineiro,Coritiba,0.0,3.0,post
 666146,2023-11-08 19:00:00,2023,1936,3445,Internacional,Fluminense,0.0,0.0,post
+666142,2023-11-08 19:00:00,2023,6154,3456,América Mineiro,Coritiba,0.0,3.0,post
 666138,2023-11-08 20:00:00,2023,2026,6079,São Paulo,Red Bull Bragantino,1.0,0.0,post
 666139,2023-11-08 20:00:00,2023,3458,6272,Athletico Paranaense,Fortaleza,1.0,1.0,post
 666144,2023-11-08 21:30:00,2023,819,2029,Flamengo,Palmeiras,3.0,0.0,post
@@ -1198,13 +1198,13 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 666148,2023-11-11 16:00:00,2023,3456,2022,Coritiba,Cruzeiro,1.0,0.0,post
 666151,2023-11-11 18:30:00,2023,819,3445,Flamengo,Fluminense,1.0,1.0,post
 666153,2023-11-11 21:00:00,2023,2029,1936,Palmeiras,Internacional,3.0,0.0,post
-666157,2023-11-12 16:00:00,2023,6273,874,Grêmio,Corinthians,0.0,1.0,post
 666154,2023-11-12 16:00:00,2023,6079,6086,Red Bull Bragantino,Botafogo,2.0,2.0,post
-666155,2023-11-12 18:30:00,2023,2674,2026,Santos,São Paulo,0.0,0.0,post
-666152,2023-11-12 18:30:00,2023,17313,6272,Cuiabá,Fortaleza,2.0,1.0,post
-666156,2023-11-12 18:30:00,2023,3454,6154,Vasco da Gama,América Mineiro,2.0,1.0,post
+666157,2023-11-12 16:00:00,2023,6273,874,Grêmio,Corinthians,0.0,1.0,post
 666150,2023-11-12 18:30:00,2023,7632,3395,Atlético Mineiro,Goiás,2.0,1.0,post
 666149,2023-11-12 18:30:00,2023,9967,3458,Bahia,Athletico Paranaense,1.0,1.0,post
+666152,2023-11-12 18:30:00,2023,17313,6272,Cuiabá,Fortaleza,2.0,1.0,post
+666155,2023-11-12 18:30:00,2023,2674,2026,Santos,São Paulo,0.0,0.0,post
+666156,2023-11-12 18:30:00,2023,3454,6154,Vasco da Gama,América Mineiro,2.0,1.0,post
 666114,2023-11-18 18:30:00,2023,6272,2022,Fortaleza,Cruzeiro,0.0,1.0,post
 666141,2023-11-22 19:00:00,2023,2022,3454,Cruzeiro,Vasco da Gama,2.0,2.0,post
 666134,2023-11-22 21:30:00,2023,3445,2026,Fluminense,São Paulo,1.0,0.0,post
@@ -1213,8 +1213,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 666163,2023-11-24 21:00:00,2023,874,9967,Corinthians,Bahia,1.0,5.0,post
 666165,2023-11-25 19:30:00,2023,3458,3454,Athletico Paranaense,Vasco da Gama,0.0,0.0,post
 666164,2023-11-25 21:00:00,2023,3445,3456,Fluminense,Coritiba,2.0,1.0,post
-666162,2023-11-26 16:00:00,2023,6086,2674,Botafogo,Santos,1.0,1.0,post
 666166,2023-11-26 16:00:00,2023,7632,6273,Atlético Mineiro,Grêmio,3.0,0.0,post
+666162,2023-11-26 16:00:00,2023,6086,2674,Botafogo,Santos,1.0,1.0,post
 666167,2023-11-26 18:30:00,2023,6154,819,América Mineiro,Flamengo,0.0,3.0,post
 666158,2023-11-26 18:30:00,2023,6272,2029,Fortaleza,Palmeiras,2.0,2.0,post
 666160,2023-11-26 18:30:00,2023,1936,6079,Internacional,Red Bull Bragantino,1.0,0.0,post
@@ -1223,8 +1223,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 666169,2023-11-28 21:30:00,2023,3454,874,Vasco da Gama,Corinthians,2.0,4.0,post
 666170,2023-11-29 19:00:00,2023,2674,3445,Santos,Fluminense,0.0,3.0,post
 666175,2023-11-29 19:30:00,2023,819,7632,Flamengo,Atlético Mineiro,0.0,3.0,post
-666176,2023-11-29 20:00:00,2023,17313,1936,Cuiabá,Internacional,0.0,2.0,post
 666168,2023-11-29 20:00:00,2023,9967,2026,Bahia,São Paulo,0.0,1.0,post
+666176,2023-11-29 20:00:00,2023,17313,1936,Cuiabá,Internacional,0.0,2.0,post
 666173,2023-11-29 21:30:00,2023,3456,6086,Coritiba,Botafogo,1.0,1.0,post
 666172,2023-11-29 21:30:00,2023,2029,6154,Palmeiras,América Mineiro,4.0,0.0,post
 666174,2023-11-30 19:00:00,2023,6273,3395,Grêmio,Goiás,2.0,1.0,post
@@ -1232,8 +1232,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 666171,2023-11-30 20:30:00,2023,6079,6272,Red Bull Bragantino,Fortaleza,1.0,2.0,post
 666187,2023-12-02 18:00:00,2023,874,1936,Corinthians,Internacional,1.0,2.0,post
 666179,2023-12-02 21:00:00,2023,7632,2026,Atlético Mineiro,São Paulo,2.0,1.0,post
-666186,2023-12-03 16:00:00,2023,2029,3445,Palmeiras,Fluminense,1.0,0.0,post
 666182,2023-12-03 16:00:00,2023,819,17313,Flamengo,Cuiabá,2.0,1.0,post
+666186,2023-12-03 16:00:00,2023,2029,3445,Palmeiras,Fluminense,1.0,0.0,post
 666183,2023-12-03 18:30:00,2023,6154,9967,América Mineiro,Bahia,3.0,2.0,post
 666178,2023-12-03 18:30:00,2023,3458,2674,Athletico Paranaense,Santos,3.0,0.0,post
 666180,2023-12-03 18:30:00,2023,6086,2022,Botafogo,Cruzeiro,0.0,0.0,post
@@ -1241,19 +1241,19 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 666185,2023-12-03 18:30:00,2023,6273,3454,Grêmio,Vasco da Gama,1.0,0.0,post
 666181,2023-12-03 18:30:00,2023,6079,3456,Red Bull Bragantino,Coritiba,1.0,0.0,post
 666193,2023-12-06 19:00:00,2023,3395,6154,Goiás,América Mineiro,1.0,0.0,post
-666188,2023-12-06 21:30:00,2023,9967,7632,Bahia,Atlético Mineiro,4.0,1.0,post
-666189,2023-12-06 21:30:00,2023,3456,874,Coritiba,Corinthians,0.0,2.0,post
-666190,2023-12-06 21:30:00,2023,2022,2029,Cruzeiro,Palmeiras,1.0,1.0,post
-666191,2023-12-06 21:30:00,2023,17313,3458,Cuiabá,Athletico Paranaense,3.0,0.0,post
-666192,2023-12-06 21:30:00,2023,3445,6273,Fluminense,Grêmio,2.0,3.0,post
-666194,2023-12-06 21:30:00,2023,1936,6086,Internacional,Botafogo,3.0,1.0,post
-666195,2023-12-06 21:30:00,2023,2674,6272,Santos,Fortaleza,1.0,2.0,post
-666196,2023-12-06 21:30:00,2023,2026,819,São Paulo,Flamengo,1.0,0.0,post
 666197,2023-12-06 21:30:00,2023,3454,6079,Vasco da Gama,Red Bull Bragantino,2.0,1.0,post
-699356,2024-04-13 18:30:00,2024,1936,9967,Internacional,Bahia,2.0,1.0,post
+666196,2023-12-06 21:30:00,2023,2026,819,São Paulo,Flamengo,1.0,0.0,post
+666195,2023-12-06 21:30:00,2023,2674,6272,Santos,Fortaleza,1.0,2.0,post
+666194,2023-12-06 21:30:00,2023,1936,6086,Internacional,Botafogo,3.0,1.0,post
+666188,2023-12-06 21:30:00,2023,9967,7632,Bahia,Atlético Mineiro,4.0,1.0,post
+666191,2023-12-06 21:30:00,2023,17313,3458,Cuiabá,Athletico Paranaense,3.0,0.0,post
+666190,2023-12-06 21:30:00,2023,2022,2029,Cruzeiro,Palmeiras,1.0,1.0,post
+666189,2023-12-06 21:30:00,2023,3456,874,Coritiba,Corinthians,0.0,2.0,post
+666192,2023-12-06 21:30:00,2023,3445,6273,Fluminense,Grêmio,2.0,3.0,post
 699353,2024-04-13 18:30:00,2024,9971,6270,Criciúma,Juventude,1.0,1.0,post
-699355,2024-04-13 21:00:00,2024,3445,6079,Fluminense,Red Bull Bragantino,2.0,2.0,post
+699356,2024-04-13 18:30:00,2024,1936,9967,Internacional,Bahia,2.0,1.0,post
 699357,2024-04-13 21:00:00,2024,2026,6272,São Paulo,Fortaleza,1.0,2.0,post
+699355,2024-04-13 21:00:00,2024,3445,6079,Fluminense,Red Bull Bragantino,2.0,2.0,post
 699350,2024-04-14 16:00:00,2024,3458,17313,Athletico Paranaense,Cuiabá,4.0,0.0,post
 699351,2024-04-14 16:00:00,2024,10357,819,Atlético Goianiense,Flamengo,1.0,2.0,post
 699352,2024-04-14 16:00:00,2024,874,7632,Corinthians,Atlético Mineiro,0.0,0.0,post
@@ -1263,19 +1263,19 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 699361,2024-04-16 21:30:00,2024,9967,3445,Bahia,Fluminense,2.0,1.0,post
 699366,2024-04-17 19:00:00,2024,6273,3458,Grêmio,Athletico Paranaense,2.0,0.0,post
 699369,2024-04-17 19:00:00,2024,6079,3454,Red Bull Bragantino,Vasco da Gama,2.0,1.0,post
+699368,2024-04-17 20:00:00,2024,2029,1936,Palmeiras,Internacional,0.0,1.0,post
+699367,2024-04-17 20:00:00,2024,6270,874,Juventude,Corinthians,2.0,0.0,post
 699360,2024-04-17 20:00:00,2024,7632,9971,Atlético Mineiro,Criciúma,1.0,1.0,post
 699365,2024-04-17 20:00:00,2024,6272,2022,Fortaleza,Cruzeiro,1.0,1.0,post
-699367,2024-04-17 20:00:00,2024,6270,874,Juventude,Corinthians,2.0,0.0,post
-699368,2024-04-17 20:00:00,2024,2029,1936,Palmeiras,Internacional,0.0,1.0,post
 699364,2024-04-17 21:30:00,2024,819,2026,Flamengo,São Paulo,2.0,1.0,post
 699362,2024-04-18 21:30:00,2024,6086,10357,Botafogo,Atlético Goianiense,1.0,0.0,post
 699375,2024-04-20 16:00:00,2024,3445,3454,Fluminense,Vasco da Gama,2.0,1.0,post
 699376,2024-04-20 18:30:00,2024,6273,17313,Grêmio,Cuiabá,1.0,0.0,post
 699378,2024-04-20 18:30:00,2024,6079,874,Red Bull Bragantino,Corinthians,1.0,0.0,post
 699372,2024-04-20 21:00:00,2024,7632,2022,Atlético Mineiro,Cruzeiro,3.0,0.0,post
-699370,2024-04-21 16:00:00,2024,3458,1936,Athletico Paranaense,Internacional,1.0,0.0,post
-699377,2024-04-21 16:00:00,2024,2029,819,Palmeiras,Flamengo,0.0,0.0,post
 699379,2024-04-21 16:00:00,2024,3457,9967,Vitória,Bahia,2.0,2.0,post
+699377,2024-04-21 16:00:00,2024,2029,819,Palmeiras,Flamengo,0.0,0.0,post
+699370,2024-04-21 16:00:00,2024,3458,1936,Athletico Paranaense,Internacional,1.0,0.0,post
 699371,2024-04-21 18:30:00,2024,10357,2026,Atlético Goianiense,São Paulo,0.0,3.0,post
 699373,2024-04-21 18:30:00,2024,6086,6270,Botafogo,Juventude,5.0,1.0,post
 699385,2024-04-27 16:00:00,2024,3454,9971,Vasco da Gama,Criciúma,0.0,4.0,post
@@ -1284,8 +1284,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 699389,2024-04-28 11:00:00,2024,819,6086,Flamengo,Botafogo,0.0,2.0,post
 699381,2024-04-28 16:00:00,2024,874,3445,Corinthians,Fluminense,3.0,0.0,post
 699382,2024-04-28 16:00:00,2024,2022,3457,Cruzeiro,Vitória,3.0,1.0,post
-699384,2024-04-28 18:30:00,2024,6272,6079,Fortaleza,Red Bull Bragantino,1.0,1.0,post
 699387,2024-04-28 18:30:00,2024,6270,3458,Juventude,Athletico Paranaense,1.0,1.0,post
+699384,2024-04-28 18:30:00,2024,6272,6079,Fortaleza,Red Bull Bragantino,1.0,1.0,post
 699386,2024-04-28 20:00:00,2024,1936,10357,Internacional,Atlético Goianiense,1.0,1.0,post
 699388,2024-04-29 20:00:00,2024,2026,2029,São Paulo,Palmeiras,0.0,0.0,post
 699395,2024-05-04 16:00:00,2024,3445,7632,Fluminense,Atlético Mineiro,2.0,2.0,post
@@ -1307,16 +1307,16 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 699413,2024-06-01 18:30:00,2024,17313,1936,Cuiabá,Internacional,0.0,1.0,post
 699414,2024-06-01 18:30:00,2024,3445,6270,Fluminense,Juventude,1.0,1.0,post
 699411,2024-06-01 21:00:00,2024,874,6086,Corinthians,Botafogo,0.0,1.0,post
-699410,2024-06-02 16:00:00,2024,7632,9967,Atlético Mineiro,Bahia,1.0,1.0,post
-699412,2024-06-02 16:00:00,2024,9971,2029,Criciúma,Palmeiras,1.0,2.0,post
 699418,2024-06-02 16:00:00,2024,3454,819,Vasco da Gama,Flamengo,1.0,6.0,post
+699412,2024-06-02 16:00:00,2024,9971,2029,Criciúma,Palmeiras,1.0,2.0,post
+699410,2024-06-02 16:00:00,2024,7632,9967,Atlético Mineiro,Bahia,1.0,1.0,post
 699415,2024-06-02 18:30:00,2024,6272,3458,Fortaleza,Athletico Paranaense,1.0,0.0,post
 699417,2024-06-02 18:30:00,2024,2026,2022,São Paulo,Cruzeiro,2.0,0.0,post
 699397,2024-06-05 19:00:00,2024,6270,10357,Juventude,Atlético Goianiense,1.0,0.0,post
 699363,2024-06-05 20:00:00,2024,17313,3457,Cuiabá,Vitória,0.0,0.0,post
 699403,2024-06-09 16:00:00,2024,9971,17313,Criciúma,Cuiabá,2.0,5.0,post
-699427,2024-06-11 19:00:00,2024,6270,3457,Juventude,Vitória,1.0,1.0,post
 699421,2024-06-11 19:00:00,2024,10357,874,Atlético Goianiense,Corinthians,2.0,2.0,post
+699427,2024-06-11 19:00:00,2024,6270,3457,Juventude,Vitória,1.0,1.0,post
 699423,2024-06-11 20:00:00,2024,6086,3445,Botafogo,Fluminense,1.0,0.0,post
 699425,2024-06-11 21:30:00,2024,6079,7632,Red Bull Bragantino,Atlético Mineiro,1.0,2.0,post
 699429,2024-06-13 19:00:00,2024,2022,17313,Cruzeiro,Cuiabá,2.0,1.0,post
@@ -1330,18 +1330,18 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 699436,2024-06-16 16:00:00,2024,3458,819,Athletico Paranaense,Flamengo,1.0,1.0,post
 699438,2024-06-16 16:00:00,2024,874,2026,Corinthians,São Paulo,2.0,2.0,post
 699435,2024-06-16 16:00:00,2024,3457,1936,Vitória,Internacional,2.0,1.0,post
+699433,2024-06-16 18:30:00,2024,3454,2022,Vasco da Gama,Cruzeiro,0.0,0.0,post
+699432,2024-06-16 18:30:00,2024,6273,6086,Grêmio,Botafogo,1.0,2.0,post
 699439,2024-06-16 18:30:00,2024,9971,9967,Criciúma,Bahia,2.0,2.0,post
 699431,2024-06-16 18:30:00,2024,17313,6272,Cuiabá,Fortaleza,5.0,0.0,post
-699432,2024-06-16 18:30:00,2024,6273,6086,Grêmio,Botafogo,1.0,2.0,post
-699433,2024-06-16 18:30:00,2024,3454,2022,Vasco da Gama,Cruzeiro,0.0,0.0,post
 699437,2024-06-17 20:30:00,2024,7632,2029,Atlético Mineiro,Palmeiras,0.0,4.0,post
 699440,2024-06-19 19:00:00,2024,10357,9971,Atlético Goianiense,Criciúma,1.0,2.0,post
 699441,2024-06-19 19:00:00,2024,6086,3458,Botafogo,Athletico Paranaense,1.0,1.0,post
 699449,2024-06-19 20:00:00,2024,6272,6273,Fortaleza,Grêmio,1.0,0.0,post
 699446,2024-06-19 20:00:00,2024,6270,3454,Juventude,Vasco da Gama,2.0,0.0,post
 699448,2024-06-19 20:00:00,2024,2026,17313,São Paulo,Cuiabá,0.0,1.0,post
-699442,2024-06-19 21:30:00,2024,2022,3445,Cruzeiro,Fluminense,2.0,0.0,post
 699444,2024-06-19 21:30:00,2024,1936,874,Internacional,Corinthians,1.0,0.0,post
+699442,2024-06-19 21:30:00,2024,2022,3445,Cruzeiro,Fluminense,2.0,0.0,post
 699445,2024-06-20 18:30:00,2024,3457,7632,Vitória,Atlético Mineiro,4.0,2.0,post
 699443,2024-06-20 20:00:00,2024,819,9967,Flamengo,Bahia,2.0,1.0,post
 699447,2024-06-20 21:30:00,2024,2029,6079,Palmeiras,Red Bull Bragantino,2.0,1.0,post
@@ -1349,20 +1349,20 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 699456,2024-06-22 17:30:00,2024,6273,1936,Grêmio,Internacional,0.0,1.0,post
 699454,2024-06-22 18:30:00,2024,17313,10357,Cuiabá,Atlético Goianiense,0.0,0.0,post
 699459,2024-06-22 21:30:00,2024,3454,2026,Vasco da Gama,São Paulo,4.0,1.0,post
-699450,2024-06-23 16:00:00,2024,3458,874,Athletico Paranaense,Corinthians,1.0,1.0,post
 699452,2024-06-23 16:00:00,2024,9967,2022,Bahia,Cruzeiro,4.0,1.0,post
 699455,2024-06-23 16:00:00,2024,3445,819,Fluminense,Flamengo,0.0,1.0,post
-699458,2024-06-23 18:30:00,2024,6079,3457,Red Bull Bragantino,Vitória,2.0,1.0,post
-699457,2024-06-23 18:30:00,2024,2029,6270,Palmeiras,Juventude,3.0,1.0,post
+699450,2024-06-23 16:00:00,2024,3458,874,Athletico Paranaense,Corinthians,1.0,1.0,post
 699451,2024-06-23 18:30:00,2024,7632,6272,Atlético Mineiro,Fortaleza,1.0,1.0,post
+699457,2024-06-23 18:30:00,2024,2029,6270,Palmeiras,Juventude,3.0,1.0,post
+699458,2024-06-23 18:30:00,2024,6079,3457,Red Bull Bragantino,Vitória,2.0,1.0,post
 699462,2024-06-26 19:00:00,2024,6086,6079,Botafogo,Red Bull Bragantino,2.0,1.0,post
 699464,2024-06-26 19:00:00,2024,2022,3458,Cruzeiro,Athletico Paranaense,2.0,0.0,post
+699468,2024-06-26 20:00:00,2024,6270,819,Juventude,Flamengo,2.0,1.0,post
 699460,2024-06-26 20:00:00,2024,10357,6273,Atlético Goianiense,Grêmio,1.0,1.0,post
 699463,2024-06-26 20:00:00,2024,874,17313,Corinthians,Cuiabá,1.0,1.0,post
-699468,2024-06-26 20:00:00,2024,6270,819,Juventude,Flamengo,2.0,1.0,post
-699461,2024-06-26 21:30:00,2024,9967,3454,Bahia,Vasco da Gama,2.0,1.0,post
-699466,2024-06-26 21:30:00,2024,6272,2029,Fortaleza,Palmeiras,3.0,0.0,post
 699467,2024-06-26 21:30:00,2024,1936,7632,Internacional,Atlético Mineiro,1.0,2.0,post
+699466,2024-06-26 21:30:00,2024,6272,2029,Fortaleza,Palmeiras,3.0,0.0,post
+699461,2024-06-26 21:30:00,2024,9967,3454,Bahia,Vasco da Gama,2.0,1.0,post
 699465,2024-06-27 19:00:00,2024,3445,3457,Fluminense,Vitória,0.0,1.0,post
 699469,2024-06-27 20:00:00,2024,2026,9971,São Paulo,Criciúma,2.0,1.0,post
 699472,2024-06-29 18:30:00,2024,17313,6079,Cuiabá,Red Bull Bragantino,1.0,1.0,post
@@ -1372,21 +1372,21 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 699475,2024-06-30 16:00:00,2024,6273,3445,Grêmio,Fluminense,1.0,0.0,post
 699477,2024-06-30 16:00:00,2024,2026,9967,São Paulo,Bahia,3.0,1.0,post
 699479,2024-06-30 18:30:00,2024,3457,3458,Vitória,Athletico Paranaense,0.0,1.0,post
-699473,2024-06-30 18:30:00,2024,819,2022,Flamengo,Cruzeiro,2.0,1.0,post
 699471,2024-06-30 18:30:00,2024,9971,1936,Criciúma,Internacional,1.0,1.0,post
+699473,2024-06-30 18:30:00,2024,819,2022,Flamengo,Cruzeiro,2.0,1.0,post
 699476,2024-07-01 20:00:00,2024,2029,874,Palmeiras,Corinthians,2.0,0.0,post
 699485,2024-07-03 19:00:00,2024,17313,6086,Cuiabá,Botafogo,1.0,2.0,post
 699489,2024-07-03 20:00:00,2024,9971,2022,Criciúma,Cruzeiro,1.0,0.0,post
 699488,2024-07-03 20:00:00,2024,3454,6272,Vasco da Gama,Fortaleza,2.0,0.0,post
-699480,2024-07-03 21:30:00,2024,3458,2026,Athletico Paranaense,São Paulo,1.0,2.0,post
 699481,2024-07-03 21:30:00,2024,7632,819,Atlético Mineiro,Flamengo,2.0,4.0,post
+699480,2024-07-03 21:30:00,2024,3458,2026,Athletico Paranaense,São Paulo,1.0,2.0,post
 699484,2024-07-03 21:30:00,2024,6079,10357,Red Bull Bragantino,Atlético Goianiense,3.0,1.0,post
-699487,2024-07-04 19:00:00,2024,6273,2029,Grêmio,Palmeiras,2.0,2.0,post
 699482,2024-07-04 19:00:00,2024,9967,6270,Bahia,Juventude,2.0,0.0,post
-699483,2024-07-04 20:00:00,2024,874,3457,Corinthians,Vitória,3.0,2.0,post
+699487,2024-07-04 19:00:00,2024,6273,2029,Grêmio,Palmeiras,2.0,2.0,post
 699486,2024-07-04 20:00:00,2024,3445,1936,Fluminense,Internacional,1.0,1.0,post
-699495,2024-07-06 20:00:00,2024,819,17313,Flamengo,Cuiabá,1.0,1.0,post
+699483,2024-07-04 20:00:00,2024,874,3457,Corinthians,Vitória,3.0,2.0,post
 699490,2024-07-06 20:00:00,2024,2026,6079,São Paulo,Red Bull Bragantino,2.0,0.0,post
+699495,2024-07-06 20:00:00,2024,819,17313,Flamengo,Cuiabá,1.0,1.0,post
 699494,2024-07-07 16:00:00,2024,2022,874,Cruzeiro,Corinthians,3.0,0.0,post
 699496,2024-07-07 16:00:00,2024,6272,3445,Fortaleza,Fluminense,1.0,0.0,post
 699498,2024-07-07 16:00:00,2024,6270,6273,Juventude,Grêmio,3.0,0.0,post
@@ -1396,11 +1396,11 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 699491,2024-07-07 18:30:00,2024,3457,9971,Vitória,Criciúma,2.0,1.0,post
 699493,2024-07-07 20:30:00,2024,6086,7632,Botafogo,Atlético Mineiro,3.0,0.0,post
 699504,2024-07-10 18:30:00,2024,6273,2022,Grêmio,Cruzeiro,0.0,2.0,post
-699502,2024-07-10 19:00:00,2024,3458,9967,Athletico Paranaense,Bahia,1.0,3.0,post
 699507,2024-07-10 19:00:00,2024,3454,874,Vasco da Gama,Corinthians,2.0,0.0,post
+699502,2024-07-10 19:00:00,2024,3458,9967,Athletico Paranaense,Bahia,1.0,3.0,post
 699508,2024-07-11 19:30:00,2024,2029,10357,Palmeiras,Atlético Goianiense,3.0,1.0,post
-699505,2024-07-11 20:00:00,2024,819,6272,Flamengo,Fortaleza,1.0,2.0,post
 699500,2024-07-11 20:00:00,2024,9971,3445,Criciúma,Fluminense,1.0,1.0,post
+699505,2024-07-11 20:00:00,2024,819,6272,Flamengo,Fortaleza,1.0,2.0,post
 699501,2024-07-11 21:30:00,2024,7632,2026,Atlético Mineiro,São Paulo,2.0,1.0,post
 699506,2024-07-11 21:30:00,2024,3457,6086,Vitória,Botafogo,0.0,1.0,post
 699516,2024-07-13 16:00:00,2024,9967,17313,Bahia,Cuiabá,1.0,2.0,post
@@ -1415,57 +1415,57 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 699526,2024-07-20 18:30:00,2024,6086,1936,Botafogo,Internacional,1.0,0.0,post
 699520,2024-07-20 21:00:00,2024,2029,2022,Palmeiras,Cruzeiro,2.0,0.0,post
 699522,2024-07-21 11:00:00,2024,6273,3457,Grêmio,Vitória,2.0,0.0,post
-699527,2024-07-21 16:00:00,2024,9967,874,Bahia,Corinthians,0.0,1.0,post
 699528,2024-07-21 16:00:00,2024,7632,3454,Atlético Mineiro,Vasco da Gama,2.0,0.0,post
-699521,2024-07-21 18:30:00,2024,6270,2026,Juventude,São Paulo,0.0,0.0,post
+699527,2024-07-21 16:00:00,2024,9967,874,Bahia,Corinthians,0.0,1.0,post
 699529,2024-07-21 18:30:00,2024,6079,3458,Red Bull Bragantino,Athletico Paranaense,1.0,0.0,post
 699523,2024-07-21 18:30:00,2024,6272,10357,Fortaleza,Atlético Goianiense,3.0,1.0,post
+699521,2024-07-21 18:30:00,2024,6270,2026,Juventude,São Paulo,0.0,0.0,post
 699525,2024-07-21 20:00:00,2024,17313,3445,Cuiabá,Fluminense,0.0,1.0,post
 699374,2024-07-24 19:00:00,2024,9971,6272,Criciúma,Fortaleza,1.0,1.0,post
 699534,2024-07-24 19:00:00,2024,2022,6270,Cruzeiro,Juventude,2.0,0.0,post
 699531,2024-07-24 19:30:00,2024,2026,6086,São Paulo,Botafogo,2.0,2.0,post
 699539,2024-07-24 20:00:00,2024,3457,819,Vitória,Flamengo,1.0,2.0,post
-699537,2024-07-24 21:30:00,2024,10357,9967,Atlético Goianiense,Bahia,1.0,1.0,post
 699533,2024-07-24 21:30:00,2024,3445,2029,Fluminense,Palmeiras,1.0,0.0,post
+699537,2024-07-24 21:30:00,2024,10357,9967,Atlético Goianiense,Bahia,1.0,1.0,post
 699536,2024-07-25 20:00:00,2024,874,6273,Corinthians,Grêmio,2.0,2.0,post
-699547,2024-07-27 19:00:00,2024,6270,9971,Juventude,Criciúma,1.0,2.0,post
 699548,2024-07-27 19:00:00,2024,2029,3457,Palmeiras,Vitória,0.0,2.0,post
+699547,2024-07-27 19:00:00,2024,6270,9971,Juventude,Criciúma,1.0,2.0,post
 699541,2024-07-27 20:00:00,2024,9967,1936,Bahia,Internacional,1.0,1.0,post
 699542,2024-07-27 21:30:00,2024,6086,2022,Botafogo,Cruzeiro,0.0,3.0,post
 699545,2024-07-27 21:30:00,2024,6272,2026,Fortaleza,São Paulo,1.0,0.0,post
 699549,2024-07-28 11:00:00,2024,6079,3445,Red Bull Bragantino,Fluminense,0.0,1.0,post
 699544,2024-07-28 16:00:00,2024,819,10357,Flamengo,Atlético Goianiense,2.0,0.0,post
-699546,2024-07-28 19:00:00,2024,6273,3454,Grêmio,Vasco da Gama,1.0,0.0,post
-699543,2024-07-28 19:00:00,2024,17313,3458,Cuiabá,Athletico Paranaense,1.0,2.0,post
 699540,2024-07-28 19:00:00,2024,7632,874,Atlético Mineiro,Corinthians,2.0,1.0,post
+699543,2024-07-28 19:00:00,2024,17313,3458,Cuiabá,Athletico Paranaense,1.0,2.0,post
+699546,2024-07-28 19:00:00,2024,6273,3454,Grêmio,Vasco da Gama,1.0,0.0,post
 699555,2024-08-03 16:00:00,2024,3457,17313,Vitória,Cuiabá,1.0,0.0,post
 699558,2024-08-03 19:00:00,2024,3454,6079,Vasco da Gama,Red Bull Bragantino,2.0,2.0,post
 699551,2024-08-03 20:00:00,2024,10357,6086,Atlético Goianiense,Botafogo,1.0,4.0,post
 699553,2024-08-03 20:00:00,2024,9971,7632,Criciúma,Atlético Mineiro,2.0,1.0,post
 699557,2024-08-03 21:30:00,2024,2026,819,São Paulo,Flamengo,1.0,0.0,post
+699550,2024-08-04 16:00:00,2024,3458,6273,Athletico Paranaense,Grêmio,0.0,2.0,post
 699552,2024-08-04 16:00:00,2024,874,6270,Corinthians,Juventude,1.0,1.0,post
 699554,2024-08-04 16:00:00,2024,3445,9967,Fluminense,Bahia,1.0,0.0,post
-699550,2024-08-04 16:00:00,2024,3458,6273,Athletico Paranaense,Grêmio,0.0,2.0,post
 699556,2024-08-04 17:00:00,2024,1936,2029,Internacional,Palmeiras,1.0,1.0,post
 699559,2024-08-05 21:00:00,2024,2022,6272,Cruzeiro,Fortaleza,1.0,2.0,post
 699565,2024-08-10 16:00:00,2024,6272,9971,Fortaleza,Criciúma,1.0,0.0,post
 699568,2024-08-10 19:00:00,2024,17313,6273,Cuiabá,Grêmio,1.0,3.0,post
+699561,2024-08-10 21:30:00,2024,3454,3445,Vasco da Gama,Fluminense,2.0,0.0,post
 699562,2024-08-10 21:30:00,2024,874,6079,Corinthians,Red Bull Bragantino,1.0,1.0,post
 699569,2024-08-10 21:30:00,2024,2022,7632,Cruzeiro,Atlético Mineiro,0.0,0.0,post
-699561,2024-08-10 21:30:00,2024,3454,3445,Vasco da Gama,Fluminense,2.0,0.0,post
 699567,2024-08-11 11:00:00,2024,6270,6086,Juventude,Botafogo,3.0,2.0,post
-699560,2024-08-11 16:00:00,2024,2026,10357,São Paulo,Atlético Goianiense,1.0,0.0,post
-699564,2024-08-11 16:00:00,2024,819,2029,Flamengo,Palmeiras,1.0,1.0,post
 699563,2024-08-11 16:00:00,2024,9967,3457,Bahia,Vitória,2.0,0.0,post
+699564,2024-08-11 16:00:00,2024,819,2029,Flamengo,Palmeiras,1.0,1.0,post
+699560,2024-08-11 16:00:00,2024,2026,10357,São Paulo,Atlético Goianiense,1.0,0.0,post
 699566,2024-08-11 19:00:00,2024,1936,3458,Internacional,Athletico Paranaense,2.0,2.0,post
 699406,2024-08-14 19:30:00,2024,1936,6270,Internacional,Juventude,2.0,1.0,post
-699572,2024-08-17 16:00:00,2024,7632,17313,Atlético Mineiro,Cuiabá,1.0,1.0,post
 699576,2024-08-17 16:00:00,2024,6273,9967,Grêmio,Bahia,0.0,2.0,post
+699572,2024-08-17 16:00:00,2024,7632,17313,Atlético Mineiro,Cuiabá,1.0,1.0,post
 699578,2024-08-17 18:30:00,2024,6079,6272,Red Bull Bragantino,Fortaleza,1.0,2.0,post
 699574,2024-08-17 21:00:00,2024,3445,874,Fluminense,Corinthians,0.0,0.0,post
-699577,2024-08-18 16:00:00,2024,2029,2026,Palmeiras,São Paulo,2.0,1.0,post
-699579,2024-08-18 16:00:00,2024,9971,3454,Criciúma,Vasco da Gama,2.0,2.0,post
 699571,2024-08-18 16:00:00,2024,10357,1936,Atlético Goianiense,Internacional,1.0,0.0,post
+699579,2024-08-18 16:00:00,2024,9971,3454,Criciúma,Vasco da Gama,2.0,2.0,post
+699577,2024-08-18 16:00:00,2024,2029,2026,Palmeiras,São Paulo,2.0,1.0,post
 699570,2024-08-18 18:30:00,2024,3458,6270,Athletico Paranaense,Juventude,1.0,2.0,post
 699573,2024-08-18 18:30:00,2024,6086,819,Botafogo,Flamengo,4.0,1.0,post
 699575,2024-08-19 20:00:00,2024,3457,2022,Vitória,Cruzeiro,2.0,2.0,post
@@ -1473,8 +1473,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 699587,2024-08-24 18:30:00,2024,2029,17313,Palmeiras,Cuiabá,5.0,0.0,post
 699581,2024-08-24 21:00:00,2024,7632,3445,Atlético Mineiro,Fluminense,0.0,2.0,post
 699585,2024-08-25 16:00:00,2024,6272,874,Fortaleza,Corinthians,1.0,0.0,post
-699583,2024-08-25 16:00:00,2024,9971,6273,Criciúma,Grêmio,0.0,1.0,post
 699582,2024-08-25 16:00:00,2024,9967,6086,Bahia,Botafogo,0.0,0.0,post
+699583,2024-08-25 16:00:00,2024,9971,6273,Criciúma,Grêmio,0.0,1.0,post
 699588,2024-08-25 18:30:00,2024,2026,3457,São Paulo,Vitória,2.0,1.0,post
 699586,2024-08-25 19:00:00,2024,1936,2022,Internacional,Cruzeiro,1.0,0.0,post
 699584,2024-08-25 20:00:00,2024,819,6079,Flamengo,Red Bull Bragantino,2.0,1.0,post
@@ -1483,8 +1483,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 699393,2024-08-28 19:30:00,2024,2022,1936,Cruzeiro,Internacional,0.0,0.0,post
 699594,2024-08-31 18:30:00,2024,17313,9971,Cuiabá,Criciúma,2.0,1.0,post
 699591,2024-08-31 21:00:00,2024,6086,6272,Botafogo,Fortaleza,2.0,0.0,post
-699593,2024-09-01 11:00:00,2024,2022,10357,Cruzeiro,Atlético Goianiense,3.0,1.0,post
 699596,2024-09-01 11:00:00,2024,6273,7632,Grêmio,Atlético Mineiro,2.0,3.0,post
+699593,2024-09-01 11:00:00,2024,2022,10357,Cruzeiro,Atlético Goianiense,3.0,1.0,post
 699592,2024-09-01 16:00:00,2024,874,819,Corinthians,Flamengo,2.0,1.0,post
 699590,2024-09-01 18:30:00,2024,3458,2029,Athletico Paranaense,Palmeiras,0.0,2.0,post
 699595,2024-09-01 18:30:00,2024,3445,2026,Fluminense,São Paulo,2.0,0.0,post
@@ -1503,8 +1503,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 699608,2024-09-15 18:30:00,2024,2022,2026,Cruzeiro,São Paulo,0.0,1.0,post
 699607,2024-09-15 18:30:00,2024,819,3454,Flamengo,Vasco da Gama,1.0,1.0,post
 699606,2024-09-16 20:00:00,2024,1936,17313,Internacional,Cuiabá,3.0,0.0,post
-699619,2024-09-21 16:00:00,2024,3457,6270,Vitória,Juventude,1.0,0.0,post
 699611,2024-09-21 16:00:00,2024,874,10357,Corinthians,Atlético Goianiense,3.0,0.0,post
+699619,2024-09-21 16:00:00,2024,3457,6270,Vitória,Juventude,1.0,0.0,post
 699614,2024-09-21 18:30:00,2024,3445,6086,Fluminense,Botafogo,0.0,1.0,post
 699615,2024-09-21 21:00:00,2024,6272,9967,Fortaleza,Bahia,4.0,1.0,post
 699610,2024-09-22 16:00:00,2024,7632,6079,Atlético Mineiro,Red Bull Bragantino,3.0,0.0,post
@@ -1513,31 +1513,31 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 699616,2024-09-22 18:30:00,2024,6273,819,Grêmio,Flamengo,3.0,2.0,post
 699617,2024-09-22 18:30:00,2024,2026,1936,São Paulo,Internacional,1.0,3.0,post
 699612,2024-09-22 20:00:00,2024,9971,3458,Criciúma,Athletico Paranaense,0.0,0.0,post
-699509,2024-09-25 19:00:00,2024,6079,1936,Red Bull Bragantino,Internacional,2.0,2.0,post
 699396,2024-09-25 19:00:00,2024,6273,9971,Grêmio,Criciúma,1.0,2.0,post
+699509,2024-09-25 19:00:00,2024,6079,1936,Red Bull Bragantino,Internacional,2.0,2.0,post
 699628,2024-09-28 18:30:00,2024,2029,7632,Palmeiras,Atlético Mineiro,2.0,1.0,post
 699622,2024-09-28 21:00:00,2024,6086,6273,Botafogo,Grêmio,0.0,0.0,post
 699627,2024-09-29 11:00:00,2024,6270,6079,Juventude,Red Bull Bragantino,1.0,1.0,post
 699620,2024-09-29 16:00:00,2024,10357,3445,Atlético Goianiense,Fluminense,1.0,0.0,post
 699625,2024-09-29 16:00:00,2024,6272,17313,Fortaleza,Cuiabá,1.0,0.0,post
 699629,2024-09-29 16:00:00,2024,2026,874,São Paulo,Corinthians,3.0,1.0,post
+699621,2024-09-29 18:30:00,2024,9967,9971,Bahia,Criciúma,1.0,0.0,post
 699623,2024-09-29 18:30:00,2024,2022,3454,Cruzeiro,Vasco da Gama,1.0,1.0,post
 699626,2024-09-29 18:30:00,2024,1936,3457,Internacional,Vitória,3.0,1.0,post
-699621,2024-09-29 18:30:00,2024,9967,9971,Bahia,Criciúma,1.0,0.0,post
 699624,2024-09-29 20:00:00,2024,819,3458,Flamengo,Athletico Paranaense,1.0,0.0,post
 699639,2024-10-03 19:00:00,2024,9971,10357,Criciúma,Atlético Goianiense,2.0,0.0,post
 699636,2024-10-03 21:30:00,2024,3445,2022,Fluminense,Cruzeiro,1.0,0.0,post
 699637,2024-10-04 21:30:00,2024,6273,6272,Grêmio,Fortaleza,3.0,1.0,post
-699634,2024-10-05 16:30:00,2024,6079,2029,Red Bull Bragantino,Palmeiras,0.0,0.0,post
 699630,2024-10-05 16:30:00,2024,3458,6086,Athletico Paranaense,Botafogo,0.0,1.0,post
 699631,2024-10-05 16:30:00,2024,7632,3457,Atlético Mineiro,Vitória,2.0,2.0,post
-699635,2024-10-05 19:00:00,2024,17313,2026,Cuiabá,São Paulo,2.0,0.0,post
+699634,2024-10-05 16:30:00,2024,6079,2029,Red Bull Bragantino,Palmeiras,0.0,0.0,post
 699632,2024-10-05 19:00:00,2024,9967,819,Bahia,Flamengo,0.0,2.0,post
 699633,2024-10-05 19:00:00,2024,874,1936,Corinthians,Internacional,2.0,2.0,post
+699635,2024-10-05 19:00:00,2024,17313,2026,Cuiabá,São Paulo,2.0,0.0,post
 699638,2024-10-05 21:00:00,2024,3454,6270,Vasco da Gama,Juventude,1.0,1.0,post
 699401,2024-10-09 19:30:00,2024,7632,6273,Atlético Mineiro,Grêmio,2.0,1.0,post
-699645,2024-10-16 21:45:00,2024,6272,7632,Fortaleza,Atlético Mineiro,1.0,1.0,post
 699648,2024-10-16 21:45:00,2024,2026,3454,São Paulo,Vasco da Gama,3.0,0.0,post
+699645,2024-10-16 21:45:00,2024,6272,7632,Fortaleza,Atlético Mineiro,1.0,1.0,post
 699642,2024-10-17 20:00:00,2024,874,3458,Corinthians,Athletico Paranaense,5.0,2.0,post
 699644,2024-10-17 20:00:00,2024,819,3445,Flamengo,Fluminense,0.0,2.0,post
 699640,2024-10-18 19:00:00,2024,10357,17313,Atlético Goianiense,Cuiabá,0.0,0.0,post
@@ -1548,10 +1548,10 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 699647,2024-10-20 20:00:00,2024,6270,2029,Juventude,Palmeiras,3.0,5.0,post
 699512,2024-10-22 19:30:00,2024,3445,3458,Fluminense,Athletico Paranaense,1.0,0.0,post
 699530,2024-10-24 19:00:00,2024,3454,17313,Vasco da Gama,Cuiabá,1.0,0.0,post
-699659,2024-10-26 16:30:00,2024,3457,3445,Vitória,Fluminense,2.0,1.0,post
-699656,2024-10-26 16:30:00,2024,2029,6272,Palmeiras,Fortaleza,2.0,2.0,post
-699655,2024-10-26 16:30:00,2024,6273,10357,Grêmio,Atlético Goianiense,3.0,1.0,post
 699654,2024-10-26 16:30:00,2024,819,6270,Flamengo,Juventude,4.0,2.0,post
+699655,2024-10-26 16:30:00,2024,6273,10357,Grêmio,Atlético Goianiense,3.0,1.0,post
+699656,2024-10-26 16:30:00,2024,2029,6272,Palmeiras,Fortaleza,2.0,2.0,post
+699659,2024-10-26 16:30:00,2024,3457,3445,Vitória,Fluminense,2.0,1.0,post
 699650,2024-10-26 18:30:00,2024,3458,2022,Athletico Paranaense,Cruzeiro,3.0,0.0,post
 699651,2024-10-26 19:00:00,2024,7632,1936,Atlético Mineiro,Internacional,1.0,3.0,post
 699657,2024-10-26 19:00:00,2024,6079,6086,Red Bull Bragantino,Botafogo,0.0,1.0,post
@@ -1590,13 +1590,13 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 699681,2024-11-20 21:30:00,2024,7632,6086,Atlético Mineiro,Botafogo,0.0,0.0,post
 699689,2024-11-21 20:00:00,2024,3454,1936,Vasco da Gama,Internacional,0.0,1.0,post
 699686,2024-11-22 21:30:00,2024,3445,6272,Fluminense,Fortaleza,2.0,2.0,post
-699690,2024-11-23 19:30:00,2024,10357,2029,Atlético Goianiense,Palmeiras,0.0,1.0,post
-699692,2024-11-23 19:30:00,2024,6086,3457,Botafogo,Vitória,1.0,1.0,post
 699698,2024-11-23 19:30:00,2024,6270,17313,Juventude,Cuiabá,1.0,1.0,post
+699692,2024-11-23 19:30:00,2024,6086,3457,Botafogo,Vitória,1.0,1.0,post
+699690,2024-11-23 19:30:00,2024,10357,2029,Atlético Goianiense,Palmeiras,0.0,1.0,post
 699699,2024-11-23 21:30:00,2024,2026,7632,São Paulo,Atlético Mineiro,2.0,2.0,post
+699691,2024-11-24 16:00:00,2024,9967,3458,Bahia,Athletico Paranaense,1.0,1.0,post
 699693,2024-11-24 16:00:00,2024,874,3454,Corinthians,Vasco da Gama,3.0,1.0,post
 699697,2024-11-24 16:00:00,2024,1936,6079,Internacional,Red Bull Bragantino,4.0,1.0,post
-699691,2024-11-24 16:00:00,2024,9967,3458,Bahia,Athletico Paranaense,1.0,1.0,post
 699695,2024-11-26 19:00:00,2024,3445,9971,Fluminense,Criciúma,0.0,0.0,post
 699696,2024-11-26 20:00:00,2024,6272,819,Fortaleza,Flamengo,0.0,0.0,post
 699701,2024-11-26 21:30:00,2024,7632,6270,Atlético Mineiro,Juventude,2.0,3.0,post
@@ -1605,36 +1605,36 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 699703,2024-11-30 19:30:00,2024,17313,9967,Cuiabá,Bahia,1.0,2.0,post
 699702,2024-11-30 19:30:00,2024,9971,874,Criciúma,Corinthians,2.0,4.0,post
 699708,2024-11-30 21:30:00,2024,3454,10357,Vasco da Gama,Atlético Goianiense,2.0,2.0,post
-699704,2024-12-01 16:00:00,2024,6273,2026,Grêmio,São Paulo,2.0,1.0,post
 699709,2024-12-01 16:00:00,2024,819,1936,Flamengo,Internacional,3.0,2.0,post
+699704,2024-12-01 16:00:00,2024,6273,2026,Grêmio,São Paulo,2.0,1.0,post
 699700,2024-12-01 18:30:00,2024,3458,3445,Athletico Paranaense,Fluminense,1.0,1.0,post
 699707,2024-12-01 18:30:00,2024,6079,2022,Red Bull Bragantino,Cruzeiro,1.0,1.0,post
 699705,2024-12-01 18:30:00,2024,3457,6272,Vitória,Fortaleza,2.0,0.0,post
 699712,2024-12-03 20:00:00,2024,874,9967,Corinthians,Bahia,3.0,0.0,post
 699718,2024-12-04 19:00:00,2024,3454,7632,Vasco da Gama,Atlético Mineiro,2.0,0.0,post
-699713,2024-12-04 20:00:00,2024,9971,819,Criciúma,Flamengo,0.0,3.0,post
-699717,2024-12-04 20:00:00,2024,2026,6270,São Paulo,Juventude,1.0,2.0,post
 699719,2024-12-04 20:00:00,2024,3457,6273,Vitória,Grêmio,1.0,1.0,post
-699716,2024-12-04 21:30:00,2024,1936,6086,Internacional,Botafogo,0.0,1.0,post
+699717,2024-12-04 20:00:00,2024,2026,6270,São Paulo,Juventude,1.0,2.0,post
+699713,2024-12-04 20:00:00,2024,9971,819,Criciúma,Flamengo,0.0,3.0,post
 699711,2024-12-04 21:30:00,2024,10357,6272,Atlético Goianiense,Fortaleza,3.0,1.0,post
 699714,2024-12-04 21:30:00,2024,2022,2029,Cruzeiro,Palmeiras,1.0,2.0,post
+699716,2024-12-04 21:30:00,2024,1936,6086,Internacional,Botafogo,0.0,1.0,post
 699710,2024-12-05 20:00:00,2024,3458,6079,Athletico Paranaense,Red Bull Bragantino,1.0,2.0,post
 699715,2024-12-05 20:00:00,2024,3445,17313,Fluminense,Cuiabá,1.0,0.0,post
-699726,2024-12-08 16:00:00,2024,6273,874,Grêmio,Corinthians,0.0,3.0,post
 699725,2024-12-08 16:00:00,2024,6079,9971,Red Bull Bragantino,Criciúma,5.0,1.0,post
 699728,2024-12-08 16:00:00,2024,2029,3445,Palmeiras,Fluminense,0.0,1.0,post
 699727,2024-12-08 16:00:00,2024,6270,2022,Juventude,Cruzeiro,0.0,1.0,post
+699726,2024-12-08 16:00:00,2024,6273,874,Grêmio,Corinthians,0.0,3.0,post
 699729,2024-12-08 16:00:00,2024,819,3457,Flamengo,Vitória,2.0,2.0,post
 699723,2024-12-08 16:00:00,2024,17313,3454,Cuiabá,Vasco da Gama,1.0,2.0,post
 699722,2024-12-08 16:00:00,2024,6086,2026,Botafogo,São Paulo,2.0,1.0,post
 699721,2024-12-08 16:00:00,2024,9967,10357,Bahia,Atlético Goianiense,2.0,0.0,post
 699720,2024-12-08 16:00:00,2024,7632,3458,Atlético Mineiro,Athletico Paranaense,1.0,0.0,post
 699724,2024-12-08 16:00:00,2024,6272,1936,Fortaleza,Internacional,3.0,0.0,post
+732598,2025-03-29 18:30:00,2025,2026,7635,São Paulo,Sport,0.0,0.0,post
 732591,2025-03-29 18:30:00,2025,2022,9169,Cruzeiro,Mirassol,2.0,1.0,post
 732593,2025-03-29 18:30:00,2025,6272,3445,Fortaleza,Fluminense,2.0,0.0,post
 732599,2025-03-29 18:30:00,2025,6273,7632,Grêmio,Atlético Mineiro,2.0,1.0,post
 732595,2025-03-29 18:30:00,2025,6270,3457,Juventude,Vitória,2.0,0.0,post
-732598,2025-03-29 18:30:00,2025,2026,7635,São Paulo,Sport,0.0,0.0,post
 732592,2025-03-29 21:00:00,2025,819,1936,Flamengo,Internacional,1.0,1.0,post
 732596,2025-03-30 16:00:00,2025,2029,6086,Palmeiras,Botafogo,0.0,0.0,post
 732594,2025-03-30 18:30:00,2025,3454,2674,Vasco da Gama,Santos,2.0,1.0,post
@@ -1643,12 +1643,12 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 732601,2025-04-05 18:30:00,2025,9969,6273,Ceará,Grêmio,2.0,0.0,post
 732600,2025-04-05 18:30:00,2025,874,3454,Corinthians,Vasco da Gama,3.0,0.0,post
 732609,2025-04-05 21:00:00,2025,6086,6270,Botafogo,Juventude,2.0,0.0,post
-732607,2025-04-06 16:00:00,2025,3445,6079,Fluminense,Red Bull Bragantino,2.0,1.0,post
 732608,2025-04-06 16:00:00,2025,7632,2026,Atlético Mineiro,São Paulo,0.0,0.0,post
-732606,2025-04-06 18:30:00,2025,1936,2022,Internacional,Cruzeiro,3.0,0.0,post
-732605,2025-04-06 18:30:00,2025,9169,6272,Mirassol,Fortaleza,1.0,1.0,post
-732603,2025-04-06 18:30:00,2025,7635,2029,Sport,Palmeiras,1.0,2.0,post
+732607,2025-04-06 16:00:00,2025,3445,6079,Fluminense,Red Bull Bragantino,2.0,1.0,post
 732602,2025-04-06 18:30:00,2025,3457,819,Vitória,Flamengo,1.0,2.0,post
+732603,2025-04-06 18:30:00,2025,7635,2029,Sport,Palmeiras,1.0,2.0,post
+732605,2025-04-06 18:30:00,2025,9169,6272,Mirassol,Fortaleza,1.0,1.0,post
+732606,2025-04-06 18:30:00,2025,1936,2022,Internacional,Cruzeiro,3.0,0.0,post
 732604,2025-04-06 20:30:00,2025,2674,9967,Santos,Bahia,2.0,2.0,post
 732619,2025-04-12 16:00:00,2025,6270,9969,Juventude,Ceará,2.0,1.0,post
 732612,2025-04-12 16:00:00,2025,6079,6086,Red Bull Bragantino,Botafogo,1.0,0.0,post
@@ -1662,13 +1662,13 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 732610,2025-04-13 20:30:00,2025,7632,3457,Atlético Mineiro,Vitória,2.0,2.0,post
 732622,2025-04-15 21:30:00,2025,9969,3454,Ceará,Vasco da Gama,2.0,1.0,post
 732623,2025-04-16 18:30:00,2025,6086,2026,Botafogo,São Paulo,2.0,2.0,post
-732626,2025-04-16 19:00:00,2025,7635,6079,Sport,Red Bull Bragantino,0.0,1.0,post
 732628,2025-04-16 19:00:00,2025,9169,6273,Mirassol,Grêmio,4.0,1.0,post
+732626,2025-04-16 19:00:00,2025,7635,6079,Sport,Red Bull Bragantino,0.0,1.0,post
 732621,2025-04-16 19:30:00,2025,874,3445,Corinthians,Fluminense,0.0,2.0,post
 732629,2025-04-16 19:30:00,2025,1936,2029,Internacional,Palmeiras,0.0,1.0,post
-732624,2025-04-16 21:30:00,2025,819,6270,Flamengo,Juventude,6.0,0.0,post
 732627,2025-04-16 21:30:00,2025,2674,7632,Santos,Atlético Mineiro,2.0,0.0,post
 732625,2025-04-16 21:30:00,2025,3457,6272,Vitória,Fortaleza,2.0,1.0,post
+732624,2025-04-16 21:30:00,2025,819,6270,Flamengo,Juventude,6.0,0.0,post
 732620,2025-04-17 21:30:00,2025,2022,9967,Cruzeiro,Bahia,3.0,0.0,post
 732639,2025-04-19 16:00:00,2025,874,7635,Corinthians,Sport,2.0,1.0,post
 732632,2025-04-19 18:30:00,2025,3454,819,Vasco da Gama,Flamengo,0.0,0.0,post
@@ -1676,24 +1676,24 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 732635,2025-04-20 11:00:00,2025,6270,9169,Juventude,Mirassol,2.0,2.0,post
 732630,2025-04-20 16:00:00,2025,7632,6086,Atlético Mineiro,Botafogo,1.0,0.0,post
 732633,2025-04-20 16:00:00,2025,2026,2674,São Paulo,Santos,2.0,1.0,post
-732638,2025-04-20 18:30:00,2025,3445,3457,Fluminense,Vitória,1.0,1.0,post
 732637,2025-04-20 18:30:00,2025,6272,2029,Fortaleza,Palmeiras,1.0,2.0,post
+732638,2025-04-20 18:30:00,2025,3445,3457,Fluminense,Vitória,1.0,1.0,post
 732634,2025-04-20 20:30:00,2025,6079,2022,Red Bull Bragantino,Cruzeiro,1.0,0.0,post
 732631,2025-04-21 20:00:00,2025,9967,9969,Bahia,Ceará,1.0,0.0,post
 732641,2025-04-26 16:00:00,2025,1936,6270,Internacional,Juventude,3.0,1.0,post
-732642,2025-04-26 18:30:00,2025,9169,7632,Mirassol,Atlético Mineiro,2.0,2.0,post
 732648,2025-04-26 18:30:00,2025,9969,2026,Ceará,São Paulo,1.0,1.0,post
+732642,2025-04-26 18:30:00,2025,9169,7632,Mirassol,Atlético Mineiro,2.0,2.0,post
 732645,2025-04-26 20:00:00,2025,7635,6272,Sport,Fortaleza,0.0,0.0,post
 732640,2025-04-26 21:00:00,2025,6086,3445,Botafogo,Fluminense,2.0,0.0,post
 732646,2025-04-27 16:00:00,2025,819,874,Flamengo,Corinthians,4.0,0.0,post
-732647,2025-04-27 18:30:00,2025,2022,3454,Cruzeiro,Vasco da Gama,1.0,0.0,post
 732643,2025-04-27 18:30:00,2025,2029,9967,Palmeiras,Bahia,0.0,1.0,post
 732644,2025-04-27 18:30:00,2025,3457,6273,Vitória,Grêmio,1.0,1.0,post
+732647,2025-04-27 18:30:00,2025,2022,3454,Cruzeiro,Vasco da Gama,1.0,0.0,post
 732649,2025-04-27 20:30:00,2025,2674,6079,Santos,Red Bull Bragantino,1.0,2.0,post
 732653,2025-05-02 21:30:00,2025,2026,6272,São Paulo,Fortaleza,0.0,0.0,post
-732657,2025-05-03 18:30:00,2025,3445,7635,Fluminense,Sport,2.0,1.0,post
 732659,2025-05-03 18:30:00,2025,9969,3457,Ceará,Vitória,1.0,0.0,post
 732651,2025-05-03 18:30:00,2025,874,1936,Corinthians,Internacional,4.0,2.0,post
+732657,2025-05-03 18:30:00,2025,3445,7635,Fluminense,Sport,2.0,1.0,post
 732658,2025-05-03 21:00:00,2025,9967,6086,Bahia,Botafogo,1.0,0.0,post
 732656,2025-05-04 16:00:00,2025,6273,2674,Grêmio,Santos,1.0,0.0,post
 732652,2025-05-04 16:00:00,2025,3454,2029,Vasco da Gama,Palmeiras,0.0,1.0,post
@@ -1718,8 +1718,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 732678,2025-05-18 16:00:00,2025,6270,3445,Juventude,Fluminense,1.0,1.0,post
 732674,2025-05-18 18:30:00,2025,819,6086,Flamengo,Botafogo,0.0,0.0,post
 732677,2025-05-18 18:30:00,2025,6079,2029,Red Bull Bragantino,Palmeiras,1.0,2.0,post
-732679,2025-05-18 20:30:00,2025,1936,9169,Internacional,Mirassol,1.0,1.0,post
 732670,2025-05-18 20:30:00,2025,2022,7632,Cruzeiro,Atlético Mineiro,0.0,0.0,post
+732679,2025-05-18 20:30:00,2025,1936,9169,Internacional,Mirassol,1.0,1.0,post
 732689,2025-05-24 18:30:00,2025,3445,3454,Fluminense,Vasco da Gama,2.0,1.0,post
 732683,2025-05-24 18:30:00,2025,2026,9169,São Paulo,Mirassol,0.0,2.0,post
 732680,2025-05-24 21:00:00,2025,7632,874,Atlético Mineiro,Corinthians,0.0,0.0,post
@@ -1732,8 +1732,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 732690,2025-05-31 18:30:00,2025,9967,2026,Bahia,São Paulo,2.0,1.0,post
 732694,2025-05-31 21:00:00,2025,3454,6079,Vasco da Gama,Red Bull Bragantino,0.0,2.0,post
 732699,2025-06-01 11:00:00,2025,9169,7635,Mirassol,Sport,1.0,0.0,post
-732693,2025-06-01 16:00:00,2025,6270,6273,Juventude,Grêmio,0.0,2.0,post
 732695,2025-06-01 16:00:00,2025,2674,6086,Santos,Botafogo,0.0,1.0,post
+732693,2025-06-01 16:00:00,2025,6270,6273,Juventude,Grêmio,0.0,2.0,post
 732698,2025-06-01 18:30:00,2025,9969,7632,Ceará,Atlético Mineiro,0.0,1.0,post
 732697,2025-06-01 18:30:00,2025,874,3457,Corinthians,Vitória,0.0,0.0,post
 732691,2025-06-01 18:30:00,2025,819,6272,Flamengo,Fortaleza,5.0,0.0,post
@@ -1746,8 +1746,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 732709,2025-06-12 20:00:00,2025,6273,874,Grêmio,Corinthians,1.0,1.0,post
 732700,2025-06-12 21:30:00,2025,7632,1936,Atlético Mineiro,Internacional,2.0,0.0,post
 732708,2025-06-12 21:30:00,2025,2026,3454,São Paulo,Vasco da Gama,1.0,3.0,post
-732716,2025-07-12 16:30:00,2025,1936,3457,Internacional,Vitória,1.0,0.0,post
 732710,2025-07-12 16:30:00,2025,819,2026,Flamengo,São Paulo,2.0,0.0,post
+732716,2025-07-12 16:30:00,2025,1936,3457,Internacional,Vitória,1.0,0.0,post
 732712,2025-07-12 18:30:00,2025,3454,6086,Vasco da Gama,Botafogo,0.0,2.0,post
 732718,2025-07-12 21:00:00,2025,9967,7632,Bahia,Atlético Mineiro,2.0,1.0,post
 732719,2025-07-13 19:00:00,2025,874,6079,Corinthians,Red Bull Bragantino,1.0,2.0,post
@@ -1773,17 +1773,17 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 732741,2025-07-23 19:00:00,2025,9969,9169,Ceará,Mirassol,0.0,2.0,post
 732748,2025-07-23 19:00:00,2025,3445,2029,Fluminense,Palmeiras,1.0,2.0,post
 732749,2025-07-23 19:30:00,2025,874,2022,Corinthians,Cruzeiro,0.0,0.0,post
-732742,2025-07-23 21:30:00,2025,3457,7635,Vitória,Sport,2.0,2.0,post
-732744,2025-07-23 21:30:00,2025,2674,1936,Santos,Internacional,1.0,2.0,post
 732745,2025-07-23 21:30:00,2025,6079,819,Red Bull Bragantino,Flamengo,1.0,2.0,post
+732744,2025-07-23 21:30:00,2025,2674,1936,Santos,Internacional,1.0,2.0,post
+732742,2025-07-23 21:30:00,2025,3457,7635,Vitória,Sport,2.0,2.0,post
 732746,2025-07-24 19:00:00,2025,6270,2026,Juventude,São Paulo,0.0,1.0,post
 732758,2025-07-26 18:30:00,2025,6086,874,Botafogo,Corinthians,1.0,1.0,post
 732751,2025-07-26 18:30:00,2025,6272,6079,Fortaleza,Red Bull Bragantino,3.0,1.0,post
 732753,2025-07-26 18:30:00,2025,9169,3457,Mirassol,Vitória,1.0,1.0,post
 732755,2025-07-26 18:30:00,2025,7635,2674,Sport,Santos,2.0,2.0,post
 732759,2025-07-26 21:00:00,2025,2029,6273,Palmeiras,Grêmio,1.0,0.0,post
-732754,2025-07-27 16:00:00,2025,2026,3445,São Paulo,Fluminense,3.0,1.0,post
 732757,2025-07-27 16:00:00,2025,2022,9969,Cruzeiro,Ceará,1.0,2.0,post
+732754,2025-07-27 16:00:00,2025,2026,3445,São Paulo,Fluminense,3.0,1.0,post
 732750,2025-07-27 18:30:00,2025,9967,6270,Bahia,Juventude,3.0,0.0,post
 732752,2025-07-27 18:30:00,2025,1936,3454,Internacional,Vasco da Gama,1.0,1.0,post
 732756,2025-07-27 20:30:00,2025,819,7632,Flamengo,Atlético Mineiro,1.0,0.0,post
@@ -1793,8 +1793,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 732769,2025-08-02 21:00:00,2025,3445,6273,Fluminense,Grêmio,1.0,0.0,post
 732761,2025-08-03 16:00:00,2025,6086,2022,Botafogo,Cruzeiro,0.0,2.0,post
 732763,2025-08-03 16:00:00,2025,874,6272,Corinthians,Fortaleza,1.0,1.0,post
-732762,2025-08-03 18:30:00,2025,9969,819,Ceará,Flamengo,1.0,1.0,post
 732760,2025-08-03 18:30:00,2025,7632,6079,Atlético Mineiro,Red Bull Bragantino,2.0,1.0,post
+732762,2025-08-03 18:30:00,2025,9969,819,Ceará,Flamengo,1.0,1.0,post
 732764,2025-08-03 19:30:00,2025,3457,2029,Vitória,Palmeiras,2.0,2.0,post
 732765,2025-08-03 20:30:00,2025,1936,2026,Internacional,São Paulo,1.0,2.0,post
 732767,2025-08-04 20:00:00,2025,2674,6270,Santos,Juventude,3.0,1.0,post
@@ -1808,10 +1808,10 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 732771,2025-08-10 18:30:00,2025,2022,2674,Cruzeiro,Santos,1.0,2.0,post
 732774,2025-08-10 20:30:00,2025,6273,7635,Grêmio,Sport,0.0,1.0,post
 732775,2025-08-11 20:00:00,2025,6270,874,Juventude,Corinthians,2.0,1.0,post
-732781,2025-08-16 16:00:00,2025,9969,6079,Ceará,Red Bull Bragantino,1.0,0.0,post
 732789,2025-08-16 16:00:00,2025,3445,6272,Fluminense,Fortaleza,2.0,1.0,post
-732784,2025-08-16 18:30:00,2025,3457,6270,Vitória,Juventude,2.0,2.0,post
+732781,2025-08-16 16:00:00,2025,9969,6079,Ceará,Red Bull Bragantino,1.0,0.0,post
 732788,2025-08-16 18:30:00,2025,7635,2026,Sport,São Paulo,2.0,2.0,post
+732784,2025-08-16 18:30:00,2025,3457,6270,Vitória,Juventude,2.0,2.0,post
 732780,2025-08-16 21:00:00,2025,874,9967,Corinthians,Bahia,1.0,2.0,post
 732783,2025-08-17 16:00:00,2025,7632,6273,Atlético Mineiro,Grêmio,1.0,3.0,post
 732787,2025-08-17 16:00:00,2025,2674,3454,Santos,Vasco da Gama,0.0,6.0,post
@@ -1858,8 +1858,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 732820,2025-09-21 17:30:00,2025,819,3454,Flamengo,Vasco da Gama,1.0,1.0,post
 732824,2025-09-21 17:30:00,2025,1936,6273,Internacional,Grêmio,2.0,3.0,post
 732826,2025-09-21 17:30:00,2025,7635,874,Sport,Corinthians,1.0,0.0,post
-732827,2025-09-21 20:30:00,2025,2674,2026,Santos,São Paulo,1.0,0.0,post
 732821,2025-09-21 20:30:00,2025,2022,6079,Cruzeiro,Red Bull Bragantino,2.0,1.0,post
+732827,2025-09-21 20:30:00,2025,2674,2026,Santos,São Paulo,1.0,0.0,post
 732747,2025-09-24 19:30:00,2025,6273,6086,Grêmio,Botafogo,1.0,1.0,post
 732743,2025-09-24 19:30:00,2025,3454,9967,Vasco da Gama,Bahia,3.0,1.0,post
 732838,2025-09-27 16:00:00,2025,6272,7635,Fortaleza,Sport,1.0,0.0,post
@@ -1867,8 +1867,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 732834,2025-09-27 18:30:00,2025,3454,2022,Vasco da Gama,Cruzeiro,2.0,0.0,post
 732830,2025-09-27 21:00:00,2025,7632,9169,Atlético Mineiro,Mirassol,1.0,0.0,post
 732837,2025-09-28 11:00:00,2025,6273,3457,Grêmio,Vitória,3.0,1.0,post
-732833,2025-09-28 16:00:00,2025,3445,6086,Fluminense,Botafogo,2.0,0.0,post
 732831,2025-09-28 16:00:00,2025,9967,2029,Bahia,Palmeiras,1.0,0.0,post
+732833,2025-09-28 16:00:00,2025,3445,6086,Fluminense,Botafogo,2.0,0.0,post
 732835,2025-09-28 18:30:00,2025,6079,2674,Red Bull Bragantino,Santos,2.0,2.0,post
 732832,2025-09-28 20:30:00,2025,874,819,Corinthians,Flamengo,1.0,2.0,post
 732839,2025-09-29 20:00:00,2025,2026,9969,São Paulo,Ceará,0.0,1.0,post
@@ -1877,17 +1877,17 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 732846,2025-10-01 19:00:00,2025,2029,3454,Palmeiras,Vasco da Gama,3.0,0.0,post
 732848,2025-10-01 19:00:00,2025,7635,3445,Sport,Fluminense,2.0,2.0,post
 732849,2025-10-01 19:30:00,2025,1936,874,Internacional,Corinthians,1.0,1.0,post
-732847,2025-10-01 21:30:00,2025,2674,6273,Santos,Grêmio,1.0,1.0,post
 732842,2025-10-01 21:30:00,2025,6086,9967,Botafogo,Bahia,2.0,1.0,post
+732847,2025-10-01 21:30:00,2025,2674,6273,Santos,Grêmio,1.0,1.0,post
 732844,2025-10-02 19:00:00,2025,3457,9969,Vitória,Ceará,1.0,0.0,post
 732840,2025-10-02 19:30:00,2025,6272,2026,Fortaleza,São Paulo,0.0,2.0,post
 732841,2025-10-02 20:30:00,2025,819,2022,Flamengo,Cruzeiro,0.0,0.0,post
-732854,2025-10-04 18:30:00,2025,3445,7632,Fluminense,Atlético Mineiro,3.0,0.0,post
 732859,2025-10-04 18:30:00,2025,1936,6086,Internacional,Botafogo,2.0,0.0,post
 732857,2025-10-04 18:30:00,2025,6079,6273,Red Bull Bragantino,Grêmio,1.0,0.0,post
+732854,2025-10-04 18:30:00,2025,3445,7632,Fluminense,Atlético Mineiro,3.0,0.0,post
 732851,2025-10-04 21:00:00,2025,874,9169,Corinthians,Mirassol,3.0,0.0,post
-732855,2025-10-05 16:00:00,2025,3454,3457,Vasco da Gama,Vitória,4.0,3.0,post
 732856,2025-10-05 16:00:00,2025,2026,2029,São Paulo,Palmeiras,2.0,3.0,post
+732855,2025-10-05 16:00:00,2025,3454,3457,Vasco da Gama,Vitória,4.0,3.0,post
 732853,2025-10-05 18:30:00,2025,9967,819,Bahia,Flamengo,1.0,0.0,post
 732858,2025-10-05 18:30:00,2025,6270,6272,Juventude,Fortaleza,1.0,2.0,post
 732852,2025-10-05 20:30:00,2025,9969,2674,Ceará,Santos,3.0,0.0,post
@@ -1903,8 +1903,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 732863,2025-10-15 21:30:00,2025,6272,3454,Fortaleza,Vasco da Gama,0.0,2.0,post
 732865,2025-10-15 21:30:00,2025,2674,874,Santos,Corinthians,3.0,1.0,post
 732868,2025-10-16 19:00:00,2025,6273,2026,Grêmio,São Paulo,2.0,0.0,post
-732862,2025-10-16 21:30:00,2025,3445,6270,Fluminense,Juventude,1.0,0.0,post
 732864,2025-10-16 21:30:00,2025,3457,9967,Vitória,Bahia,2.0,1.0,post
+732862,2025-10-16 21:30:00,2025,3445,6270,Fluminense,Juventude,1.0,0.0,post
 732876,2025-10-18 18:30:00,2025,874,7632,Corinthians,Atlético Mineiro,1.0,0.0,post
 732875,2025-10-18 21:00:00,2025,2022,6272,Cruzeiro,Fortaleza,1.0,0.0,post
 732879,2025-10-19 16:00:00,2025,819,2029,Flamengo,Palmeiras,3.0,2.0,post
@@ -1916,33 +1916,33 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 732874,2025-10-20 19:30:00,2025,3454,3445,Vasco da Gama,Fluminense,2.0,0.0,post
 732870,2025-10-20 21:30:00,2025,2674,3457,Santos,Vitória,0.0,1.0,post
 732728,2025-10-22 19:00:00,2025,9967,1936,Bahia,Internacional,1.0,0.0,post
-732888,2025-10-25 16:00:00,2025,7632,9969,Atlético Mineiro,Ceará,1.0,0.0,post
 732889,2025-10-25 16:00:00,2025,3457,874,Vitória,Corinthians,0.0,1.0,post
+732888,2025-10-25 16:00:00,2025,7632,9969,Atlético Mineiro,Ceará,1.0,0.0,post
 732886,2025-10-25 17:30:00,2025,3445,1936,Fluminense,Internacional,1.0,0.0,post
 732881,2025-10-25 18:30:00,2025,7635,9169,Sport,Mirassol,1.0,2.0,post
 732885,2025-10-25 19:30:00,2025,6272,819,Fortaleza,Flamengo,1.0,0.0,post
 732880,2025-10-25 21:30:00,2025,2026,9967,São Paulo,Bahia,2.0,0.0,post
-732884,2025-10-26 16:00:00,2025,6273,6270,Grêmio,Juventude,3.0,1.0,post
 732887,2025-10-26 16:00:00,2025,6086,2674,Botafogo,Santos,2.0,2.0,post
+732884,2025-10-26 16:00:00,2025,6273,6270,Grêmio,Juventude,3.0,1.0,post
 732882,2025-10-26 18:30:00,2025,6079,3454,Red Bull Bragantino,Vasco da Gama,0.0,3.0,post
 732883,2025-10-26 20:30:00,2025,2029,2022,Palmeiras,Cruzeiro,0.0,0.0,post
 732702,2025-10-29 19:00:00,2025,3445,9969,Fluminense,Ceará,1.0,0.0,post
-732898,2025-11-01 16:00:00,2025,2022,3457,Cruzeiro,Vitória,3.0,1.0,post
 732893,2025-11-01 16:00:00,2025,2674,6272,Santos,Fortaleza,1.0,1.0,post
+732898,2025-11-01 16:00:00,2025,2022,3457,Cruzeiro,Vitória,3.0,1.0,post
 732894,2025-11-01 18:00:00,2025,9169,6086,Mirassol,Botafogo,0.0,0.0,post
 732897,2025-11-01 21:00:00,2025,819,7635,Flamengo,Sport,3.0,0.0,post
+732890,2025-11-02 16:00:00,2025,9967,6079,Bahia,Red Bull Bragantino,2.0,1.0,post
 732891,2025-11-02 16:00:00,2025,9969,3445,Ceará,Fluminense,2.0,0.0,post
 732899,2025-11-02 16:00:00,2025,874,6273,Corinthians,Grêmio,2.0,0.0,post
-732890,2025-11-02 16:00:00,2025,9967,6079,Bahia,Red Bull Bragantino,2.0,1.0,post
 732896,2025-11-02 18:30:00,2025,1936,7632,Internacional,Atlético Mineiro,0.0,0.0,post
 732895,2025-11-02 18:30:00,2025,6270,2029,Juventude,Palmeiras,0.0,2.0,post
 732892,2025-11-02 20:30:00,2025,3454,2026,Vasco da Gama,São Paulo,0.0,2.0,post
-732903,2025-11-05 19:00:00,2025,6079,874,Red Bull Bragantino,Corinthians,2.0,1.0,post
-732902,2025-11-05 19:00:00,2025,7635,6270,Sport,Juventude,0.0,2.0,post
 732904,2025-11-05 19:00:00,2025,3457,1936,Vitória,Internacional,1.0,0.0,post
+732902,2025-11-05 19:00:00,2025,7635,6270,Sport,Juventude,0.0,2.0,post
+732903,2025-11-05 19:00:00,2025,6079,874,Red Bull Bragantino,Corinthians,2.0,1.0,post
 732908,2025-11-05 19:30:00,2025,6086,3454,Botafogo,Vasco da Gama,3.0,0.0,post
-732905,2025-11-05 20:00:00,2025,6273,2022,Grêmio,Cruzeiro,0.0,1.0,post
 732900,2025-11-05 20:00:00,2025,7632,9967,Atlético Mineiro,Bahia,3.0,0.0,post
+732905,2025-11-05 20:00:00,2025,6273,2022,Grêmio,Cruzeiro,0.0,1.0,post
 732901,2025-11-05 21:30:00,2025,2026,819,São Paulo,Flamengo,2.0,2.0,post
 732906,2025-11-06 19:30:00,2025,3445,9169,Fluminense,Mirassol,1.0,0.0,post
 732907,2025-11-06 20:00:00,2025,9969,6272,Ceará,Fortaleza,1.0,1.0,post
@@ -1951,9 +1951,9 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 732910,2025-11-08 18:00:00,2025,3454,6270,Vasco da Gama,Juventude,1.0,3.0,post
 732917,2025-11-08 18:30:00,2025,1936,9967,Internacional,Bahia,2.0,2.0,post
 732911,2025-11-08 21:00:00,2025,2026,6079,São Paulo,Red Bull Bragantino,0.0,1.0,post
-732912,2025-11-09 16:00:00,2025,3457,6086,Vitória,Botafogo,0.0,0.0,post
 732913,2025-11-09 16:00:00,2025,874,9969,Corinthians,Ceará,0.0,1.0,post
 732914,2025-11-09 16:00:00,2025,2022,3445,Cruzeiro,Fluminense,0.0,0.0,post
+732912,2025-11-09 16:00:00,2025,3457,6086,Vitória,Botafogo,0.0,0.0,post
 732915,2025-11-09 18:30:00,2025,819,2674,Flamengo,Santos,3.0,2.0,post
 732916,2025-11-09 20:30:00,2025,6272,6273,Fortaleza,Grêmio,2.0,2.0,post
 732918,2025-11-09 20:30:00,2025,9169,2029,Mirassol,Palmeiras,2.0,1.0,post
@@ -1971,8 +1971,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 732925,2025-11-20 19:30:00,2025,874,2026,Corinthians,São Paulo,3.0,1.0,post
 732926,2025-11-20 21:30:00,2025,9969,1936,Ceará,Internacional,1.0,2.0,post
 732937,2025-11-22 19:30:00,2025,6086,6273,Botafogo,Grêmio,3.0,2.0,post
-732935,2025-11-22 21:30:00,2025,819,6079,Flamengo,Red Bull Bragantino,3.0,0.0,post
 732931,2025-11-22 21:30:00,2025,2029,3445,Palmeiras,Fluminense,0.0,0.0,post
+732935,2025-11-22 21:30:00,2025,819,6079,Flamengo,Red Bull Bragantino,3.0,0.0,post
 732938,2025-11-23 16:00:00,2025,9967,3454,Bahia,Vasco da Gama,1.0,0.0,post
 732939,2025-11-23 16:00:00,2025,2026,6270,São Paulo,Juventude,2.0,1.0,post
 732930,2025-11-23 18:30:00,2025,7635,3457,Sport,Vitória,1.0,3.0,post
@@ -1992,31 +1992,31 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 732934,2025-11-30 18:30:00,2025,6272,7632,Fortaleza,Atlético Mineiro,1.0,0.0,post
 732955,2025-12-02 19:00:00,2025,3454,9169,Vasco da Gama,Mirassol,0.0,2.0,post
 732954,2025-12-02 21:30:00,2025,6273,3445,Grêmio,Fluminense,1.0,2.0,post
-732950,2025-12-03 19:00:00,2025,6272,874,Fortaleza,Corinthians,2.0,1.0,post
 732921,2025-12-03 19:00:00,2025,6079,3457,Red Bull Bragantino,Vitória,4.0,0.0,post
+732950,2025-12-03 19:00:00,2025,6272,874,Fortaleza,Corinthians,2.0,1.0,post
 732959,2025-12-03 19:30:00,2025,6270,2674,Juventude,Santos,0.0,3.0,post
-732956,2025-12-03 20:00:00,2025,2026,1936,São Paulo,Internacional,3.0,0.0,post
 732953,2025-12-03 20:00:00,2025,9967,7635,Bahia,Sport,2.0,0.0,post
+732956,2025-12-03 20:00:00,2025,2026,1936,São Paulo,Internacional,3.0,0.0,post
 732920,2025-12-03 21:30:00,2025,7632,2029,Atlético Mineiro,Palmeiras,0.0,3.0,post
 732951,2025-12-03 21:30:00,2025,819,9969,Flamengo,Ceará,1.0,0.0,post
 732952,2025-12-04 19:30:00,2025,2022,6086,Cruzeiro,Botafogo,2.0,2.0,post
 732966,2025-12-06 18:30:00,2025,9169,819,Mirassol,Flamengo,3.0,3.0,post
-732968,2025-12-07 16:00:00,2025,3445,9967,Fluminense,Bahia,2.0,0.0,post
-732960,2025-12-07 16:00:00,2025,7632,3454,Atlético Mineiro,Vasco da Gama,5.0,0.0,post
-732961,2025-12-07 16:00:00,2025,6086,6272,Botafogo,Fortaleza,4.0,2.0,post
+732964,2025-12-07 16:00:00,2025,3457,2026,Vitória,São Paulo,1.0,0.0,post
+732969,2025-12-07 16:00:00,2025,7635,6273,Sport,Grêmio,0.0,4.0,post
+732965,2025-12-07 16:00:00,2025,2674,2022,Santos,Cruzeiro,3.0,0.0,post
+732967,2025-12-07 16:00:00,2025,1936,6079,Internacional,Red Bull Bragantino,3.0,1.0,post
 732962,2025-12-07 16:00:00,2025,9969,2029,Ceará,Palmeiras,1.0,3.0,post
 732963,2025-12-07 16:00:00,2025,874,6270,Corinthians,Juventude,1.0,1.0,post
-732967,2025-12-07 16:00:00,2025,1936,6079,Internacional,Red Bull Bragantino,3.0,1.0,post
-732965,2025-12-07 16:00:00,2025,2674,2022,Santos,Cruzeiro,3.0,0.0,post
-732969,2025-12-07 16:00:00,2025,7635,6273,Sport,Grêmio,0.0,4.0,post
-732964,2025-12-07 16:00:00,2025,3457,2026,Vitória,São Paulo,1.0,0.0,post
+732961,2025-12-07 16:00:00,2025,6086,6272,Botafogo,Fortaleza,4.0,2.0,post
+732960,2025-12-07 16:00:00,2025,7632,3454,Atlético Mineiro,Vasco da Gama,5.0,0.0,post
+732968,2025-12-07 16:00:00,2025,3445,9967,Fluminense,Bahia,2.0,0.0,post
 401840814,2026-01-28 19:00:00,2026,1936,3458,Internacional,Athletico Paranaense,0.0,1.0,post
-401840812,2026-01-28 19:00:00,2026,3457,4936,Vitória,Remo,2.0,0.0,post
 401840808,2026-01-28 19:00:00,2026,7632,2029,Atlético Mineiro,Palmeiras,2.0,2.0,post
 401840977,2026-01-28 19:00:00,2026,3456,6079,Coritiba,Red Bull Bragantino,0.0,1.0,post
+401840812,2026-01-28 19:00:00,2026,3457,4936,Vitória,Remo,2.0,0.0,post
 401840813,2026-01-28 19:30:00,2026,3445,6273,Fluminense,Grêmio,2.0,1.0,post
-401840811,2026-01-28 20:00:00,2026,874,9967,Corinthians,Bahia,1.0,2.0,post
 401840810,2026-01-28 20:00:00,2026,9318,2674,Chapecoense,Santos,4.0,2.0,post
+401840811,2026-01-28 20:00:00,2026,874,9967,Corinthians,Bahia,1.0,2.0,post
 401840976,2026-01-28 21:30:00,2026,2026,819,São Paulo,Flamengo,2.0,1.0,post
 401840975,2026-01-29 20:00:00,2026,9169,3454,Mirassol,Vasco da Gama,2.0,1.0,post
 401840809,2026-01-29 21:30:00,2026,6086,2022,Botafogo,Cruzeiro,4.0,0.0,post
@@ -2040,8 +2040,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401840988,2026-02-12 20:00:00,2026,874,6079,Corinthians,Red Bull Bragantino,2.0,0.0,post
 401840997,2026-02-12 21:30:00,2026,1936,2029,Internacional,Palmeiras,1.0,3.0,post
 401840981,2026-02-19 19:30:00,2026,3458,874,Athletico Paranaense,Corinthians,0.0,1.0,post
-401841007,2026-02-25 19:00:00,2026,4936,1936,Remo,Internacional,1.0,1.0,post
 401841003,2026-02-25 19:00:00,2026,6079,3458,Red Bull Bragantino,Athletico Paranaense,1.0,1.0,post
+401841007,2026-02-25 19:00:00,2026,4936,1936,Remo,Internacional,1.0,1.0,post
 401841000,2026-02-25 19:30:00,2026,3456,2026,Coritiba,São Paulo,0.0,1.0,post
 401841001,2026-02-25 20:00:00,2026,2022,874,Cruzeiro,Corinthians,1.0,1.0,post
 401841005,2026-02-25 21:30:00,2026,6273,7632,Grêmio,Atlético Mineiro,2.0,1.0,post
@@ -2066,8 +2066,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401841023,2026-03-15 20:30:00,2026,2022,3454,Cruzeiro,Vasco da Gama,3.0,3.0,post
 401841019,2026-03-15 20:30:00,2026,6079,2026,Red Bull Bragantino,São Paulo,1.0,2.0,post
 401841025,2026-03-16 20:00:00,2026,9318,6273,Chapecoense,Grêmio,1.0,1.0,post
-401841032,2026-03-18 19:00:00,2026,2029,6086,Palmeiras,Botafogo,2.0,1.0,post
 401841037,2026-03-18 19:00:00,2026,9967,6079,Bahia,Red Bull Bragantino,2.0,0.0,post
+401841032,2026-03-18 19:00:00,2026,2029,6086,Palmeiras,Botafogo,2.0,1.0,post
 401841028,2026-03-18 19:30:00,2026,3458,2022,Athletico Paranaense,Cruzeiro,2.0,1.0,post
 401841029,2026-03-18 20:00:00,2026,7632,2026,Atlético Mineiro,São Paulo,1.0,0.0,post
 401841033,2026-03-18 20:00:00,2026,9169,3456,Mirassol,Coritiba,0.0,1.0,post
@@ -2089,8 +2089,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401841016,2026-03-29 19:30:00,2026,3458,6086,Athletico Paranaense,Botafogo,4.0,1.0,post
 401841057,2026-04-01 19:30:00,2026,6086,9169,Botafogo,Mirassol,3.0,2.0,post
 401841053,2026-04-01 19:30:00,2026,1936,2026,Internacional,São Paulo,1.0,1.0,post
-401841055,2026-04-01 20:00:00,2026,2022,3457,Cruzeiro,Vitória,3.0,0.0,post
 401841056,2026-04-01 20:00:00,2026,9967,3458,Bahia,Athletico Paranaense,3.0,0.0,post
+401841055,2026-04-01 20:00:00,2026,2022,3457,Cruzeiro,Vitória,3.0,0.0,post
 401841048,2026-04-01 20:30:00,2026,3456,3454,Coritiba,Vasco da Gama,1.0,1.0,post
 401841054,2026-04-01 21:30:00,2026,3445,874,Fluminense,Corinthians,3.0,1.0,post
 401841049,2026-04-02 19:00:00,2026,9318,7632,Chapecoense,Atlético Mineiro,0.0,4.0,post
@@ -2117,8 +2117,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401841072,2026-04-12 18:00:00,2026,3445,819,Fluminense,Flamengo,1.0,2.0,post
 401841069,2026-04-12 18:30:00,2026,874,2029,Corinthians,Palmeiras,0.0,0.0,post
 401841068,2026-04-12 18:30:00,2026,2022,6079,Cruzeiro,Red Bull Bragantino,2.0,1.0,post
-401841081,2026-04-18 18:30:00,2026,3454,2026,Vasco da Gama,São Paulo,2.0,1.0,post
 401841078,2026-04-18 18:30:00,2026,9318,6086,Chapecoense,Botafogo,1.0,4.0,post
+401841081,2026-04-18 18:30:00,2026,3454,2026,Vasco da Gama,São Paulo,2.0,1.0,post
 401841080,2026-04-18 20:00:00,2026,3457,874,Vitória,Corinthians,0.0,0.0,post
 401841087,2026-04-18 20:30:00,2026,2022,6273,Cruzeiro,Grêmio,2.0,0.0,post
 401841085,2026-04-19 11:00:00,2026,1936,9169,Internacional,Mirassol,1.0,2.0,post
@@ -2135,8 +2135,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401841091,2026-04-26 16:00:00,2026,6273,3456,Grêmio,Coritiba,1.0,0.0,post
 401841088,2026-04-26 18:30:00,2026,3458,3457,Athletico Paranaense,Vitória,3.0,1.0,post
 401841097,2026-04-26 18:30:00,2026,6079,2029,Red Bull Bragantino,Palmeiras,0.0,1.0,post
-401841090,2026-04-26 20:30:00,2026,3445,9318,Fluminense,Chapecoense,2.0,1.0,post
 401841096,2026-04-26 20:30:00,2026,7632,819,Atlético Mineiro,Flamengo,0.0,4.0,post
+401841090,2026-04-26 20:30:00,2026,3445,9318,Fluminense,Chapecoense,2.0,1.0,post
 401841107,2026-05-02 16:00:00,2026,6086,4936,Botafogo,Remo,1.0,2.0,post
 401841102,2026-05-02 18:30:00,2026,2029,2674,Palmeiras,Santos,1.0,1.0,post
 401841100,2026-05-02 18:30:00,2026,3457,3456,Vitória,Coritiba,4.0,1.0,post
@@ -2144,17 +2144,17 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401841098,2026-05-02 21:00:00,2026,2022,7632,Cruzeiro,Atlético Mineiro,1.0,3.0,post
 401841105,2026-05-03 16:00:00,2026,819,3454,Flamengo,Vasco da Gama,2.0,2.0,post
 401841101,2026-05-03 16:00:00,2026,2026,9967,São Paulo,Bahia,2.0,2.0,post
-401841104,2026-05-03 18:30:00,2026,1936,3445,Internacional,Fluminense,2.0,0.0,post
 401841099,2026-05-03 18:30:00,2026,9318,6079,Chapecoense,Red Bull Bragantino,1.0,2.0,post
+401841104,2026-05-03 18:30:00,2026,1936,3445,Internacional,Fluminense,2.0,0.0,post
 401841103,2026-05-03 20:30:00,2026,9169,874,Mirassol,Corinthians,2.0,1.0,post
 401841114,2026-05-09 16:00:00,2026,3456,1936,Coritiba,Internacional,2.0,2.0,post
 401841113,2026-05-09 18:00:00,2026,3445,3457,Fluminense,Vitória,2.0,2.0,post
 401841116,2026-05-09 21:00:00,2026,9967,2022,Bahia,Cruzeiro,1.0,2.0,post
 401841108,2026-05-10 16:00:00,2026,7632,6086,Atlético Mineiro,Botafogo,1.0,1.0,post
 401841110,2026-05-10 16:00:00,2026,4936,2029,Remo,Palmeiras,1.0,1.0,post
-401841111,2026-05-10 18:30:00,2026,9169,9318,Mirassol,Chapecoense,1.0,1.0,post
 401841109,2026-05-10 18:30:00,2026,2674,6079,Santos,Red Bull Bragantino,2.0,0.0,post
 401841115,2026-05-10 18:30:00,2026,874,2026,Corinthians,São Paulo,3.0,2.0,post
+401841111,2026-05-10 18:30:00,2026,9169,9318,Mirassol,Chapecoense,1.0,1.0,post
 401841117,2026-05-10 19:30:00,2026,6273,819,Grêmio,Flamengo,0.0,1.0,post
 401841112,2026-05-10 20:30:00,2026,3454,3458,Vasco da Gama,Athletico Paranaense,1.0,0.0,post
 401841120,2026-05-16 18:30:00,2026,7632,9169,Atlético Mineiro,Mirassol,3.0,1.0,post
@@ -2183,34 +2183,34 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401841139,2026-05-30 17:30:00,2026,6273,874,Grêmio,Corinthians,1.0,3.0,post
 401841143,2026-05-30 20:00:00,2026,2674,3457,Santos,Vitória,3.0,1.0,post
 401841141,2026-05-31 11:00:00,2026,6079,1936,Red Bull Bragantino,Internacional,3.0,1.0,post
-401841140,2026-05-31 16:00:00,2026,2029,9318,Palmeiras,Chapecoense,1.0,0.0,post
 401841142,2026-05-31 16:00:00,2026,3454,7632,Vasco da Gama,Atlético Mineiro,0.0,1.0,post
+401841140,2026-05-31 16:00:00,2026,2029,9318,Palmeiras,Chapecoense,1.0,0.0,post
 401841145,2026-05-31 20:30:00,2026,2022,3445,Cruzeiro,Fluminense,1.0,1.0,post
 401841147,2026-05-31 20:30:00,2026,4936,2026,Remo,São Paulo,1.0,0.0,post
 401841149,2026-07-16 19:30:00,2026,6086,2674,Botafogo,Santos,2.0,1.0,post
 401841157,2026-07-16 19:30:00,2026,3457,3454,Vitória,Vasco da Gama,1.0,0.0,post
 401879459,2026-07-17 19:30:00,2026,9967,9318,Bahia,Chapecoense,2.0,0.0,post
-401841155,2026-07-17 20:00:00,2026,9169,6273,Mirassol,Grêmio,2.0,1.0,post
 401841153,2026-07-17 20:00:00,2026,3445,6079,Fluminense,Red Bull Bragantino,1.0,1.0,post
+401841155,2026-07-17 20:00:00,2026,9169,6273,Mirassol,Grêmio,2.0,1.0,post
 401841148,2026-07-21 19:30:00,2026,7632,9967,Atlético Mineiro,Bahia,1.0,1.0,post
 401841152,2026-07-22 19:30:00,2026,3456,2029,Coritiba,Palmeiras,1.0,3.0,post
+401841156,2026-07-22 21:30:00,2026,2026,3458,São Paulo,Athletico Paranaense,1.0,2.0,post
 401841150,2026-07-22 21:30:00,2026,9318,819,Chapecoense,Flamengo,0.0,4.0,post
 401841154,2026-07-22 21:30:00,2026,1936,2022,Internacional,Cruzeiro,1.0,2.0,post
-401841156,2026-07-22 21:30:00,2026,2026,3458,São Paulo,Athletico Paranaense,1.0,2.0,post
 401879458,2026-07-23 19:30:00,2026,6086,3457,Botafogo,Vitória,0.0,0.0,post
 401841151,2026-07-23 19:30:00,2026,874,4936,Corinthians,Remo,3.0,0.0,post
 401841161,2026-07-25 18:30:00,2026,2674,9318,Santos,Chapecoense,2.0,2.0,post
 401841158,2026-07-25 18:30:00,2026,3458,1936,Athletico Paranaense,Internacional,2.0,0.0,post
 401841160,2026-07-25 20:30:00,2026,3454,9169,Vasco da Gama,Mirassol,1.0,1.0,post
-401841159,2026-07-26 16:00:00,2026,9967,874,Bahia,Corinthians,1.0,1.0,post
 401841167,2026-07-26 16:00:00,2026,2022,6086,Cruzeiro,Botafogo,0.0,1.0,post
-401841166,2026-07-26 18:30:00,2026,819,2026,Flamengo,São Paulo,1.0,1.0,post
+401841159,2026-07-26 16:00:00,2026,9967,874,Bahia,Corinthians,1.0,1.0,post
 401841165,2026-07-26 18:30:00,2026,6273,3445,Grêmio,Fluminense,1.0,1.0,post
 401841163,2026-07-26 18:30:00,2026,6079,3456,Red Bull Bragantino,Coritiba,0.0,0.0,post
+401841166,2026-07-26 18:30:00,2026,819,2026,Flamengo,São Paulo,1.0,1.0,post
 401841164,2026-07-26 19:30:00,2026,2029,7632,Palmeiras,Atlético Mineiro,1.0,2.0,post
 401841162,2026-07-26 19:30:00,2026,4936,3457,Remo,Vitória,2.0,0.0,post
-401841170,2026-07-29 19:30:00,2026,9169,4936,Mirassol,Remo,2.0,1.0,post
 401841171,2026-07-29 19:30:00,2026,1936,819,Internacional,Flamengo,1.0,1.0,post
+401841170,2026-07-29 19:30:00,2026,9169,4936,Mirassol,Remo,2.0,1.0,post
 401841177,2026-07-29 21:30:00,2026,3445,9967,Fluminense,Bahia,0.0,0.0,post
 401841172,2026-07-29 21:30:00,2026,3457,2029,Vitória,Palmeiras,0.0,4.0,post
 401841174,2026-07-30 19:30:00,2026,874,3458,Corinthians,Athletico Paranaense,0.0,0.0,post
@@ -2249,8 +2249,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401841209,2026-08-29 20:00:00,2026,2026,6079,São Paulo,Red Bull Bragantino,2.0,1.0,post
 401841212,2026-08-29 21:20:00,2026,3454,2022,Vasco da Gama,Cruzeiro,3.0,1.0,post
 401841208,2026-08-30 11:00:00,2026,3458,3445,Athletico Paranaense,Fluminense,3.0,3.0,post
-401841214,2026-08-30 16:00:00,2026,874,2674,Corinthians,Santos,0.0,1.0,post
 401841213,2026-08-30 16:00:00,2026,819,6086,Flamengo,Botafogo,3.0,0.0,post
+401841214,2026-08-30 16:00:00,2026,874,2674,Corinthians,Santos,0.0,1.0,post
 401841217,2026-08-30 18:30:00,2026,6273,9318,Grêmio,Chapecoense,3.0,1.0,post
 401841211,2026-08-30 18:30:00,2026,9169,2029,Mirassol,Palmeiras,1.0,1.0,post
 401841215,2026-08-30 19:30:00,2026,9967,1936,Bahia,Internacional,3.0,2.0,post
@@ -2260,9 +2260,9 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401841226,2026-09-05 18:30:00,2026,2026,7632,São Paulo,Atlético Mineiro,2.0,0.0,post
 401841227,2026-09-05 21:00:00,2026,3445,3454,Fluminense,Vasco da Gama,1.0,0.0,post
 401841219,2026-09-06 11:00:00,2026,3456,9169,Coritiba,Mirassol,1.0,2.0,post
+401841225,2026-09-06 16:00:00,2026,4936,819,Remo,Flamengo,0.0,1.0,post
 401841218,2026-09-06 16:00:00,2026,2022,3458,Cruzeiro,Athletico Paranaense,3.0,1.0,post
 401841223,2026-09-06 16:00:00,2026,1936,2674,Internacional,Santos,2.0,3.0,post
-401841225,2026-09-06 16:00:00,2026,4936,819,Remo,Flamengo,0.0,1.0,post
 401841221,2026-09-06 18:30:00,2026,6086,2029,Botafogo,Palmeiras,0.0,0.0,post
 401841220,2026-09-06 19:30:00,2026,874,9318,Corinthians,Chapecoense,1.0,2.0,post
 401841222,2026-09-07 20:00:00,2026,3457,6273,Vitória,Grêmio,1.0,0.0,post
@@ -2289,9 +2289,9 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401841238,2026-09-20 19:30:00,2026,3458,9967,Athletico Paranaense,Bahia,2.0,1.0,post
 401841169,2026-10-02 20:00:00,2026,2026,2674,São Paulo,Santos,1.0,2.0,post
 401841168,2026-10-03 18:30:00,2026,7632,6079,Atlético Mineiro,Red Bull Bragantino,1.0,0.0,post
-401841252,2026-10-07 19:30:00,2026,4936,6273,Remo,Grêmio,1.0,1.0,post
-401841253,2026-10-07 19:30:00,2026,6079,9169,Red Bull Bragantino,Mirassol,1.0,1.0,post
 401841255,2026-10-07 19:30:00,2026,1936,874,Internacional,Corinthians,2.0,1.0,post
+401841253,2026-10-07 19:30:00,2026,6079,9169,Red Bull Bragantino,Mirassol,1.0,1.0,post
+401841252,2026-10-07 19:30:00,2026,4936,6273,Remo,Grêmio,1.0,1.0,post
 401841250,2026-10-07 20:00:00,2026,3457,9318,Vitória,Chapecoense,4.0,0.0,post
 401841257,2026-10-07 20:30:00,2026,6086,3454,Botafogo,Vasco da Gama,1.0,2.0,post
 401841249,2026-10-07 21:30:00,2026,2022,2026,Cruzeiro,São Paulo,2.0,0.0,post
@@ -2302,9 +2302,9 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401841262,2026-10-10 18:00:00,2026,3454,4936,Vasco da Gama,Remo,0.0,0.0,post
 401841259,2026-10-10 21:00:00,2026,2026,3457,São Paulo,Vitória,2.0,1.0,post
 401841258,2026-10-11 16:00:00,2026,7632,2674,Atlético Mineiro,Santos,2.0,1.0,post
-401841263,2026-10-11 17:30:00,2026,819,3445,Flamengo,Fluminense,1.0,0.0,post
 401841267,2026-10-11 17:30:00,2026,6273,1936,Grêmio,Internacional,1.0,1.0,post
 401841261,2026-10-11 17:30:00,2026,2029,874,Palmeiras,Corinthians,4.0,1.0,post
+401841263,2026-10-11 17:30:00,2026,819,3445,Flamengo,Fluminense,1.0,0.0,post
 401841266,2026-10-11 19:30:00,2026,9967,9169,Bahia,Mirassol,1.0,0.0,post
 401841264,2026-10-12 16:00:00,2026,3456,6086,Coritiba,Botafogo,1.0,1.0,post
 401841265,2026-10-12 19:30:00,2026,9318,3458,Chapecoense,Athletico Paranaense,1.0,4.0,post
@@ -2314,8 +2314,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401841270,2026-10-17 18:30:00,2026,7632,3456,Atlético Mineiro,Coritiba,1.0,0.0,post
 401841271,2026-10-17 19:30:00,2026,3458,2029,Athletico Paranaense,Palmeiras,0.0,2.0,post
 401841273,2026-10-17 21:00:00,2026,2026,3454,São Paulo,Vasco da Gama,1.0,0.0,post
-401841277,2026-10-18 16:00:00,2026,3445,2674,Fluminense,Santos,1.0,2.0,post
 401841276,2026-10-18 16:00:00,2026,6273,2022,Grêmio,Cruzeiro,2.0,4.0,post
+401841277,2026-10-18 16:00:00,2026,3445,2674,Fluminense,Santos,1.0,2.0,post
 401841269,2026-10-18 18:30:00,2026,9967,819,Bahia,Flamengo,0.0,3.0,post
 401841274,2026-10-18 19:30:00,2026,4936,6079,Remo,Red Bull Bragantino,1.0,1.0,post
 401841272,2026-10-19 20:00:00,2026,874,3457,Corinthians,Vitória,1.0,1.0,post
@@ -2344,8 +2344,8 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401841301,2026-11-03 21:30:00,2026,1936,3456,Internacional,Coritiba,1.0,0.0,post
 401841306,2026-11-04 19:30:00,2026,3458,3454,Athletico Paranaense,Vasco da Gama,1.0,3.0,post
 401841307,2026-11-04 19:30:00,2026,819,6273,Flamengo,Grêmio,3.0,1.0,post
-401841298,2026-11-04 21:30:00,2026,2026,874,São Paulo,Corinthians,0.0,0.0,post
 401841305,2026-11-04 21:30:00,2026,6086,7632,Botafogo,Atlético Mineiro,1.0,0.0,post
+401841298,2026-11-04 21:30:00,2026,2026,874,São Paulo,Corinthians,0.0,0.0,post
 401841300,2026-11-05 19:30:00,2026,2029,4936,Palmeiras,Remo,6.0,1.0,post
 401841303,2026-11-05 21:30:00,2026,2022,9967,Cruzeiro,Bahia,3.0,2.0,post
 401841302,2026-11-06 20:00:00,2026,3457,3445,Vitória,Fluminense,0.0,3.0,post
@@ -2353,12 +2353,12 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401841175,2026-11-14 20:30:00,2026,9318,3454,Chapecoense,Vasco da Gama,0.0,2.0,post
 401841315,2026-11-18 19:30:00,2026,3456,2674,Coritiba,Santos,0.0,1.0,post
 401841310,2026-11-18 20:00:00,2026,4936,9318,Remo,Chapecoense,2.0,0.0,post
-401841313,2026-11-18 20:30:00,2026,819,3458,Flamengo,Athletico Paranaense,2.0,1.0,post
 401841314,2026-11-18 20:30:00,2026,2022,2029,Cruzeiro,Palmeiras,2.0,1.0,post
+401841313,2026-11-18 20:30:00,2026,819,3458,Flamengo,Athletico Paranaense,2.0,1.0,post
 401841316,2026-11-18 21:30:00,2026,874,6086,Corinthians,Botafogo,4.0,0.0,post
 401841312,2026-11-18 21:30:00,2026,6273,9967,Grêmio,Bahia,0.0,0.0,post
-401841308,2026-11-19 19:30:00,2026,3454,1936,Vasco da Gama,Internacional,2.0,1.0,post
 401841317,2026-11-19 19:30:00,2026,3457,6079,Vitória,Red Bull Bragantino,2.0,1.0,post
+401841308,2026-11-19 19:30:00,2026,3454,1936,Vasco da Gama,Internacional,2.0,1.0,post
 401841309,2026-11-19 21:30:00,2026,2026,3445,São Paulo,Fluminense,0.0,1.0,post
 401841322,2026-11-21 16:30:00,2026,2029,819,Palmeiras,Flamengo,1.0,1.0,post
 401841327,2026-11-21 17:30:00,2026,9967,3456,Bahia,Coritiba,0.0,1.0,post
@@ -2376,17 +2376,17 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401841336,2026-11-28 21:00:00,2026,6086,9967,Botafogo,Bahia,1.0,2.0,post
 401841333,2026-11-29 16:00:00,2026,3456,819,Coritiba,Flamengo,2.0,2.0,post
 401841332,2026-11-29 16:00:00,2026,3457,2674,Vitória,Santos,2.0,3.0,post
-401841334,2026-11-29 18:30:00,2026,874,6273,Corinthians,Grêmio,3.0,1.0,post
 401841331,2026-11-29 18:30:00,2026,1936,6079,Internacional,Red Bull Bragantino,1.0,0.0,post
+401841334,2026-11-29 18:30:00,2026,874,6273,Corinthians,Grêmio,3.0,1.0,post
 401841330,2026-11-29 18:30:00,2026,9169,3458,Mirassol,Athletico Paranaense,3.0,0.0,post
 401841328,2026-11-29 19:30:00,2026,7632,3454,Atlético Mineiro,Vasco da Gama,0.0,2.0,post
-401841344,2026-12-02 21:30:00,2026,6079,3445,Red Bull Bragantino,Fluminense,2.0,1.0,post
-401841343,2026-12-02 21:30:00,2026,2029,3456,Palmeiras,Coritiba,1.0,1.0,post
-401841345,2026-12-02 21:30:00,2026,4936,874,Remo,Corinthians,0.0,3.0,post
-401841347,2026-12-02 21:30:00,2026,6273,9169,Grêmio,Mirassol,1.0,0.0,post
-401841346,2026-12-02 21:30:00,2026,2674,6086,Santos,Botafogo,4.0,0.0,post
-401841340,2026-12-02 21:30:00,2026,2022,1936,Cruzeiro,Internacional,3.0,2.0,post
-401841339,2026-12-02 21:30:00,2026,9967,7632,Bahia,Atlético Mineiro,2.0,1.0,post
 401841338,2026-12-02 21:30:00,2026,3458,2026,Athletico Paranaense,São Paulo,1.0,1.0,post
+401841339,2026-12-02 21:30:00,2026,9967,7632,Bahia,Atlético Mineiro,2.0,1.0,post
+401841340,2026-12-02 21:30:00,2026,2022,1936,Cruzeiro,Internacional,3.0,2.0,post
 401841341,2026-12-02 21:30:00,2026,819,9318,Flamengo,Chapecoense,0.0,0.0,post
+401841347,2026-12-02 21:30:00,2026,6273,9169,Grêmio,Mirassol,1.0,0.0,post
+401841343,2026-12-02 21:30:00,2026,2029,3456,Palmeiras,Coritiba,1.0,1.0,post
+401841344,2026-12-02 21:30:00,2026,6079,3445,Red Bull Bragantino,Fluminense,2.0,1.0,post
+401841345,2026-12-02 21:30:00,2026,4936,874,Remo,Corinthians,0.0,3.0,post
+401841346,2026-12-02 21:30:00,2026,2674,6086,Santos,Botafogo,4.0,0.0,post
 401841342,2026-12-02 21:30:00,2026,3454,3457,Vasco da Gama,Vitória,3.0,0.0,post

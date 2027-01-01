@@ -1,2 +1,381 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-598405,2021-09-12 16:00:00,2021,6272,7632,Fortaleza,Atlético Mineiro,,,pre,False
+401946976,2027-01-27 17:00:00,2027,3457,2022,Vitória,Cruzeiro,,,pre,False
+401946975,2027-01-27 17:00:00,2027,9973,819,Vila Nova,Flamengo,,,pre,False
+401946983,2027-01-27 17:00:00,2027,3454,874,Vasco da Gama,Corinthians,,,pre,False
+401946981,2027-01-27 17:00:00,2027,2026,9967,São Paulo,Bahia,,,pre,False
+401946982,2027-01-27 17:00:00,2027,2029,6272,Palmeiras,Fortaleza,,,pre,False
+401946984,2027-01-27 17:00:00,2027,3445,9169,Fluminense,Mirassol,,,pre,False
+401946978,2027-01-27 17:00:00,2027,6273,6079,Grêmio,Red Bull Bragantino,,,pre,False
+401946979,2027-01-27 17:00:00,2027,7632,6270,Atlético Mineiro,Juventude,,,pre,False
+401946977,2027-01-27 17:00:00,2027,3458,2674,Athletico Paranaense,Santos,,,pre,False
+401946980,2027-01-27 17:00:00,2027,18127,3456,Novorizontino,Coritiba,,,pre,False
+401946968,2027-02-03 17:00:00,2027,6270,2026,Juventude,São Paulo,,,pre,False
+401946971,2027-02-03 17:00:00,2027,2674,7632,Santos,Atlético Mineiro,,,pre,False
+401946973,2027-02-03 17:00:00,2027,6079,3457,Red Bull Bragantino,Vitória,,,pre,False
+401946970,2027-02-03 17:00:00,2027,9169,6273,Mirassol,Grêmio,,,pre,False
+401946965,2027-02-03 17:00:00,2027,6272,9973,Fortaleza,Vila Nova,,,pre,False
+401946966,2027-02-03 17:00:00,2027,9967,18127,Bahia,Novorizontino,,,pre,False
+401946969,2027-02-03 17:00:00,2027,2022,2029,Cruzeiro,Palmeiras,,,pre,False
+401946967,2027-02-03 17:00:00,2027,3456,3454,Coritiba,Vasco da Gama,,,pre,False
+401946972,2027-02-03 17:00:00,2027,874,3445,Corinthians,Fluminense,,,pre,False
+401946974,2027-02-03 17:00:00,2027,819,3458,Flamengo,Athletico Paranaense,,,pre,False
+401946956,2027-02-10 17:00:00,2027,3457,9973,Vitória,Vila Nova,,,pre,False
+401946957,2027-02-10 17:00:00,2027,3458,6270,Athletico Paranaense,Juventude,,,pre,False
+401946959,2027-02-10 17:00:00,2027,7632,874,Atlético Mineiro,Corinthians,,,pre,False
+401946964,2027-02-10 17:00:00,2027,3445,9967,Fluminense,Bahia,,,pre,False
+401946955,2027-02-10 17:00:00,2027,6272,3456,Fortaleza,Coritiba,,,pre,False
+401946958,2027-02-10 17:00:00,2027,6273,819,Grêmio,Flamengo,,,pre,False
+401946960,2027-02-10 17:00:00,2027,18127,2674,Novorizontino,Santos,,,pre,False
+401946962,2027-02-10 17:00:00,2027,2029,3454,Palmeiras,Vasco da Gama,,,pre,False
+401946963,2027-02-10 17:00:00,2027,6079,9169,Red Bull Bragantino,Mirassol,,,pre,False
+401946961,2027-02-10 17:00:00,2027,2026,2022,São Paulo,Cruzeiro,,,pre,False
+401946951,2027-02-17 17:00:00,2027,2674,3457,Santos,Vitória,,,pre,False
+401946950,2027-02-17 17:00:00,2027,9169,2026,Mirassol,São Paulo,,,pre,False
+401946945,2027-02-17 17:00:00,2027,9973,3458,Vila Nova,Athletico Paranaense,,,pre,False
+401946953,2027-02-17 17:00:00,2027,3454,18127,Vasco da Gama,Novorizontino,,,pre,False
+401946948,2027-02-17 17:00:00,2027,6270,2029,Juventude,Palmeiras,,,pre,False
+401946949,2027-02-17 17:00:00,2027,2022,3445,Cruzeiro,Fluminense,,,pre,False
+401946947,2027-02-17 17:00:00,2027,3456,6273,Coritiba,Grêmio,,,pre,False
+401946952,2027-02-17 17:00:00,2027,874,6079,Corinthians,Red Bull Bragantino,,,pre,False
+401946946,2027-02-17 17:00:00,2027,9967,7632,Bahia,Atlético Mineiro,,,pre,False
+401946954,2027-02-17 17:00:00,2027,819,6272,Flamengo,Fortaleza,,,pre,False
+401946938,2027-03-10 17:00:00,2027,6270,9973,Juventude,Vila Nova,,,pre,False
+401946937,2027-03-10 17:00:00,2027,3458,3456,Athletico Paranaense,Coritiba,,,pre,False
+401946939,2027-03-10 17:00:00,2027,7632,2022,Atlético Mineiro,Cruzeiro,,,pre,False
+401946936,2027-03-10 17:00:00,2027,9967,3457,Bahia,Vitória,,,pre,False
+401946944,2027-03-10 17:00:00,2027,3445,6273,Fluminense,Grêmio,,,pre,False
+401946935,2027-03-10 17:00:00,2027,6272,2674,Fortaleza,Santos,,,pre,False
+401946940,2027-03-10 17:00:00,2027,18127,6079,Novorizontino,Red Bull Bragantino,,,pre,False
+401946942,2027-03-10 17:00:00,2027,2029,9169,Palmeiras,Mirassol,,,pre,False
+401946941,2027-03-10 17:00:00,2027,2026,874,São Paulo,Corinthians,,,pre,False
+401946943,2027-03-10 17:00:00,2027,3454,819,Vasco da Gama,Flamengo,,,pre,False
+401946925,2027-03-13 17:00:00,2027,9973,3454,Vila Nova,Vasco da Gama,,,pre,False
+401946930,2027-03-13 17:00:00,2027,9169,6272,Mirassol,Fortaleza,,,pre,False
+401946931,2027-03-13 17:00:00,2027,2674,2029,Santos,Palmeiras,,,pre,False
+401946926,2027-03-13 17:00:00,2027,3457,2026,Vitória,São Paulo,,,pre,False
+401946933,2027-03-13 17:00:00,2027,6079,3456,Red Bull Bragantino,Coritiba,,,pre,False
+401946927,2027-03-13 17:00:00,2027,3458,3445,Athletico Paranaense,Fluminense,,,pre,False
+401946928,2027-03-13 17:00:00,2027,6273,7632,Grêmio,Atlético Mineiro,,,pre,False
+401946934,2027-03-13 17:00:00,2027,819,6270,Flamengo,Juventude,,,pre,False
+401946929,2027-03-13 17:00:00,2027,2022,9967,Cruzeiro,Bahia,,,pre,False
+401946932,2027-03-13 17:00:00,2027,874,18127,Corinthians,Novorizontino,,,pre,False
+401946920,2027-03-20 15:00:00,2027,18127,3457,Novorizontino,Vitória,,,pre,False
+401946921,2027-03-20 15:00:00,2027,2026,6273,São Paulo,Grêmio,,,pre,False
+401946922,2027-03-20 15:00:00,2027,2029,819,Palmeiras,Flamengo,,,pre,False
+401946923,2027-03-20 15:00:00,2027,3454,3458,Vasco da Gama,Athletico Paranaense,,,pre,False
+401946918,2027-03-20 15:00:00,2027,6270,2022,Juventude,Cruzeiro,,,pre,False
+401946919,2027-03-20 15:00:00,2027,7632,6079,Atlético Mineiro,Red Bull Bragantino,,,pre,False
+401946924,2027-03-20 15:00:00,2027,3445,9973,Fluminense,Vila Nova,,,pre,False
+401946917,2027-03-20 15:00:00,2027,3456,9169,Coritiba,Mirassol,,,pre,False
+401946916,2027-03-20 15:00:00,2027,9967,2674,Bahia,Santos,,,pre,False
+401946915,2027-03-20 15:00:00,2027,6272,874,Fortaleza,Corinthians,,,pre,False
+401946913,2027-03-31 15:00:00,2027,6079,2026,Red Bull Bragantino,São Paulo,,,pre,False
+401946906,2027-03-31 15:00:00,2027,3457,6270,Vitória,Juventude,,,pre,False
+401946905,2027-03-31 15:00:00,2027,9973,2029,Vila Nova,Palmeiras,,,pre,False
+401946911,2027-03-31 15:00:00,2027,2674,819,Santos,Flamengo,,,pre,False
+401946910,2027-03-31 15:00:00,2027,9169,9967,Mirassol,Bahia,,,pre,False
+401946908,2027-03-31 15:00:00,2027,6273,6272,Grêmio,Fortaleza,,,pre,False
+401946914,2027-03-31 15:00:00,2027,3445,7632,Fluminense,Atlético Mineiro,,,pre,False
+401946909,2027-03-31 15:00:00,2027,2022,3454,Cruzeiro,Vasco da Gama,,,pre,False
+401946912,2027-03-31 15:00:00,2027,874,3456,Corinthians,Coritiba,,,pre,False
+401946907,2027-03-31 15:00:00,2027,3458,18127,Athletico Paranaense,Novorizontino,,,pre,False
+401946900,2027-04-03 15:00:00,2027,18127,9169,Novorizontino,Mirassol,,,pre,False
+401946901,2027-04-03 15:00:00,2027,2674,2026,Santos,São Paulo,,,pre,False
+401946902,2027-04-03 15:00:00,2027,2029,3458,Palmeiras,Athletico Paranaense,,,pre,False
+401946903,2027-04-03 15:00:00,2027,3454,6273,Vasco da Gama,Grêmio,,,pre,False
+401946898,2027-04-03 15:00:00,2027,6270,3445,Juventude,Fluminense,,,pre,False
+401946899,2027-04-03 15:00:00,2027,7632,3457,Atlético Mineiro,Vitória,,,pre,False
+401946904,2027-04-03 15:00:00,2027,819,2022,Flamengo,Cruzeiro,,,pre,False
+401946897,2027-04-03 15:00:00,2027,3456,9973,Coritiba,Vila Nova,,,pre,False
+401946896,2027-04-03 15:00:00,2027,9967,874,Bahia,Corinthians,,,pre,False
+401946895,2027-04-03 15:00:00,2027,6272,6079,Fortaleza,Red Bull Bragantino,,,pre,False
+401946885,2027-04-10 15:00:00,2027,9973,9967,Vila Nova,Bahia,,,pre,False
+401946891,2027-04-10 15:00:00,2027,2026,18127,São Paulo,Novorizontino,,,pre,False
+401946893,2027-04-10 15:00:00,2027,6079,6270,Red Bull Bragantino,Juventude,,,pre,False
+401946892,2027-04-10 15:00:00,2027,2029,874,Palmeiras,Corinthians,,,pre,False
+401946886,2027-04-10 15:00:00,2027,3457,3454,Vitória,Vasco da Gama,,,pre,False
+401946888,2027-04-10 15:00:00,2027,6273,2674,Grêmio,Santos,,,pre,False
+401946894,2027-04-10 15:00:00,2027,3445,819,Fluminense,Flamengo,,,pre,False
+401946889,2027-04-10 15:00:00,2027,7632,3456,Atlético Mineiro,Coritiba,,,pre,False
+401946887,2027-04-10 15:00:00,2027,3458,6272,Athletico Paranaense,Fortaleza,,,pre,False
+401946890,2027-04-10 15:00:00,2027,9169,2022,Mirassol,Cruzeiro,,,pre,False
+401946883,2027-04-17 15:00:00,2027,3454,7632,Vasco da Gama,Atlético Mineiro,,,pre,False
+401946881,2027-04-17 15:00:00,2027,2674,9169,Santos,Mirassol,,,pre,False
+401946880,2027-04-17 15:00:00,2027,18127,2029,Novorizontino,Palmeiras,,,pre,False
+401946878,2027-04-17 15:00:00,2027,6270,6273,Juventude,Grêmio,,,pre,False
+401946875,2027-04-17 15:00:00,2027,6272,3445,Fortaleza,Fluminense,,,pre,False
+401946884,2027-04-17 15:00:00,2027,819,3457,Flamengo,Vitória,,,pre,False
+401946877,2027-04-17 15:00:00,2027,3456,2026,Coritiba,São Paulo,,,pre,False
+401946882,2027-04-17 15:00:00,2027,874,9973,Corinthians,Vila Nova,,,pre,False
+401946876,2027-04-17 15:00:00,2027,9967,6079,Bahia,Red Bull Bragantino,,,pre,False
+401946879,2027-04-17 15:00:00,2027,2022,3458,Cruzeiro,Athletico Paranaense,,,pre,False
+401946870,2027-04-24 15:00:00,2027,9169,819,Mirassol,Flamengo,,,pre,False
+401946866,2027-04-24 15:00:00,2027,3457,2029,Vitória,Palmeiras,,,pre,False
+401946873,2027-04-24 15:00:00,2027,6079,2022,Red Bull Bragantino,Cruzeiro,,,pre,False
+401946868,2027-04-24 15:00:00,2027,6273,3458,Grêmio,Athletico Paranaense,,,pre,False
+401946871,2027-04-24 15:00:00,2027,2026,3454,São Paulo,Vasco da Gama,,,pre,False
+401946874,2027-04-24 15:00:00,2027,3445,2674,Fluminense,Santos,,,pre,False
+401946867,2027-04-24 15:00:00,2027,3456,9967,Coritiba,Bahia,,,pre,False
+401946872,2027-04-24 15:00:00,2027,874,6270,Corinthians,Juventude,,,pre,False
+401946869,2027-04-24 15:00:00,2027,7632,9973,Atlético Mineiro,Vila Nova,,,pre,False
+401946865,2027-04-24 15:00:00,2027,6272,18127,Fortaleza,Novorizontino,,,pre,False
+401946855,2027-05-01 15:00:00,2027,9973,2026,Vila Nova,São Paulo,,,pre,False
+401946862,2027-05-01 15:00:00,2027,2029,7632,Palmeiras,Atlético Mineiro,,,pre,False
+401946863,2027-05-01 15:00:00,2027,3454,6079,Vasco da Gama,Red Bull Bragantino,,,pre,False
+401946861,2027-05-01 15:00:00,2027,2674,3456,Santos,Coritiba,,,pre,False
+401946860,2027-05-01 15:00:00,2027,18127,3445,Novorizontino,Fluminense,,,pre,False
+401946857,2027-05-01 15:00:00,2027,3458,3457,Athletico Paranaense,Vitória,,,pre,False
+401946864,2027-05-01 15:00:00,2027,819,874,Flamengo,Corinthians,,,pre,False
+401946856,2027-05-01 15:00:00,2027,9967,6272,Bahia,Fortaleza,,,pre,False
+401946858,2027-05-01 15:00:00,2027,6270,9169,Juventude,Mirassol,,,pre,False
+401946859,2027-05-01 15:00:00,2027,2022,6273,Cruzeiro,Grêmio,,,pre,False
+401946849,2027-05-08 15:00:00,2027,7632,9169,Atlético Mineiro,Mirassol,,,pre,False
+401946846,2027-05-08 15:00:00,2027,9967,819,Bahia,Flamengo,,,pre,False
+401946852,2027-05-08 15:00:00,2027,874,2674,Corinthians,Santos,,,pre,False
+401946847,2027-05-08 15:00:00,2027,3456,2022,Coritiba,Cruzeiro,,,pre,False
+401946845,2027-05-08 15:00:00,2027,6272,6270,Fortaleza,Juventude,,,pre,False
+401946848,2027-05-08 15:00:00,2027,6273,3457,Grêmio,Vitória,,,pre,False
+401946850,2027-05-08 15:00:00,2027,18127,9973,Novorizontino,Vila Nova,,,pre,False
+401946853,2027-05-08 15:00:00,2027,6079,2029,Red Bull Bragantino,Palmeiras,,,pre,False
+401946851,2027-05-08 15:00:00,2027,2026,3458,São Paulo,Athletico Paranaense,,,pre,False
+401946854,2027-05-08 15:00:00,2027,3445,3454,Fluminense,Vasco da Gama,,,pre,False
+401946836,2027-05-15 15:00:00,2027,3457,3445,Vitória,Fluminense,,,pre,False
+401946841,2027-05-15 15:00:00,2027,2674,6079,Santos,Red Bull Bragantino,,,pre,False
+401946835,2027-05-15 15:00:00,2027,9973,6273,Vila Nova,Grêmio,,,pre,False
+401946843,2027-05-15 15:00:00,2027,3454,9967,Vasco da Gama,Bahia,,,pre,False
+401946842,2027-05-15 15:00:00,2027,2029,2026,Palmeiras,São Paulo,,,pre,False
+401946838,2027-05-15 15:00:00,2027,6270,3456,Juventude,Coritiba,,,pre,False
+401946844,2027-05-15 15:00:00,2027,819,18127,Flamengo,Novorizontino,,,pre,False
+401946839,2027-05-15 15:00:00,2027,2022,6272,Cruzeiro,Fortaleza,,,pre,False
+401946837,2027-05-15 15:00:00,2027,3458,7632,Athletico Paranaense,Atlético Mineiro,,,pre,False
+401946840,2027-05-15 15:00:00,2027,9169,874,Mirassol,Corinthians,,,pre,False
+401946831,2027-05-22 15:00:00,2027,2674,6270,Santos,Juventude,,,pre,False
+401946833,2027-05-22 15:00:00,2027,6079,9973,Red Bull Bragantino,Vila Nova,,,pre,False
+401946830,2027-05-22 15:00:00,2027,9169,3454,Mirassol,Vasco da Gama,,,pre,False
+401946828,2027-05-22 15:00:00,2027,6273,18127,Grêmio,Novorizontino,,,pre,False
+401946825,2027-05-22 15:00:00,2027,6272,3457,Fortaleza,Vitória,,,pre,False
+401946834,2027-05-22 15:00:00,2027,3445,2029,Fluminense,Palmeiras,,,pre,False
+401946832,2027-05-22 15:00:00,2027,874,2022,Corinthians,Cruzeiro,,,pre,False
+401946826,2027-05-22 15:00:00,2027,9967,3458,Bahia,Athletico Paranaense,,,pre,False
+401946829,2027-05-22 15:00:00,2027,7632,2026,Atlético Mineiro,São Paulo,,,pre,False
+401946827,2027-05-22 15:00:00,2027,3456,819,Coritiba,Flamengo,,,pre,False
+401946816,2027-05-29 15:00:00,2027,3457,3456,Vitória,Coritiba,,,pre,False
+401946815,2027-05-29 15:00:00,2027,9973,9169,Vila Nova,Mirassol,,,pre,False
+401946823,2027-05-29 15:00:00,2027,3454,6272,Vasco da Gama,Fortaleza,,,pre,False
+401946821,2027-05-29 15:00:00,2027,2026,3445,São Paulo,Fluminense,,,pre,False
+401946822,2027-05-29 15:00:00,2027,2029,6273,Palmeiras,Grêmio,,,pre,False
+401946818,2027-05-29 15:00:00,2027,6270,9967,Juventude,Bahia,,,pre,False
+401946824,2027-05-29 15:00:00,2027,819,6079,Flamengo,Red Bull Bragantino,,,pre,False
+401946819,2027-05-29 15:00:00,2027,2022,2674,Cruzeiro,Santos,,,pre,False
+401946817,2027-05-29 15:00:00,2027,3458,874,Athletico Paranaense,Corinthians,,,pre,False
+401946820,2027-05-29 15:00:00,2027,18127,7632,Novorizontino,Atlético Mineiro,,,pre,False
+401946811,2027-06-05 15:00:00,2027,2674,9973,Santos,Vila Nova,,,pre,False
+401946813,2027-06-05 15:00:00,2027,6079,3445,Red Bull Bragantino,Fluminense,,,pre,False
+401946810,2027-06-05 15:00:00,2027,9169,3458,Mirassol,Athletico Paranaense,,,pre,False
+401946808,2027-06-05 15:00:00,2027,6270,3454,Juventude,Vasco da Gama,,,pre,False
+401946805,2027-06-05 15:00:00,2027,6272,7632,Fortaleza,Atlético Mineiro,,,pre,False
+401946809,2027-06-05 15:00:00,2027,2022,18127,Cruzeiro,Novorizontino,,,pre,False
+401946807,2027-06-05 15:00:00,2027,3456,2029,Coritiba,Palmeiras,,,pre,False
+401946812,2027-06-05 15:00:00,2027,874,3457,Corinthians,Vitória,,,pre,False
+401946806,2027-06-05 15:00:00,2027,9967,6273,Bahia,Grêmio,,,pre,False
+401946814,2027-06-05 15:00:00,2027,819,2026,Flamengo,São Paulo,,,pre,False
+401946796,2027-06-16 15:00:00,2027,3457,9169,Vitória,Mirassol,,,pre,False
+401946795,2027-06-16 15:00:00,2027,9973,2022,Vila Nova,Cruzeiro,,,pre,False
+401946803,2027-06-16 15:00:00,2027,3454,2674,Vasco da Gama,Santos,,,pre,False
+401946801,2027-06-16 15:00:00,2027,2026,6272,São Paulo,Fortaleza,,,pre,False
+401946802,2027-06-16 15:00:00,2027,2029,9967,Palmeiras,Bahia,,,pre,False
+401946798,2027-06-16 15:00:00,2027,6273,874,Grêmio,Corinthians,,,pre,False
+401946804,2027-06-16 15:00:00,2027,3445,3456,Fluminense,Coritiba,,,pre,False
+401946799,2027-06-16 15:00:00,2027,7632,819,Atlético Mineiro,Flamengo,,,pre,False
+401946797,2027-06-16 15:00:00,2027,3458,6079,Athletico Paranaense,Red Bull Bragantino,,,pre,False
+401946800,2027-06-16 15:00:00,2027,18127,6270,Novorizontino,Juventude,,,pre,False
+401946791,2027-07-28 15:00:00,2027,2674,3458,Santos,Athletico Paranaense,,,pre,False
+401946786,2027-07-28 15:00:00,2027,9967,2026,Bahia,São Paulo,,,pre,False
+401946792,2027-07-28 15:00:00,2027,874,3454,Corinthians,Vasco da Gama,,,pre,False
+401946787,2027-07-28 15:00:00,2027,3456,18127,Coritiba,Novorizontino,,,pre,False
+401946789,2027-07-28 15:00:00,2027,2022,3457,Cruzeiro,Vitória,,,pre,False
+401946794,2027-07-28 15:00:00,2027,819,9973,Flamengo,Vila Nova,,,pre,False
+401946785,2027-07-28 15:00:00,2027,6272,2029,Fortaleza,Palmeiras,,,pre,False
+401946788,2027-07-28 15:00:00,2027,6270,7632,Juventude,Atlético Mineiro,,,pre,False
+401946790,2027-07-28 15:00:00,2027,9169,3445,Mirassol,Fluminense,,,pre,False
+401946793,2027-07-28 15:00:00,2027,6079,6273,Red Bull Bragantino,Grêmio,,,pre,False
+401946775,2027-07-31 15:00:00,2027,9973,6272,Vila Nova,Fortaleza,,,pre,False
+401946783,2027-07-31 15:00:00,2027,3454,3456,Vasco da Gama,Coritiba,,,pre,False
+401946781,2027-07-31 15:00:00,2027,2026,6270,São Paulo,Juventude,,,pre,False
+401946776,2027-07-31 15:00:00,2027,3457,6079,Vitória,Red Bull Bragantino,,,pre,False
+401946782,2027-07-31 15:00:00,2027,2029,2022,Palmeiras,Cruzeiro,,,pre,False
+401946780,2027-07-31 15:00:00,2027,18127,9967,Novorizontino,Bahia,,,pre,False
+401946778,2027-07-31 15:00:00,2027,6273,9169,Grêmio,Mirassol,,,pre,False
+401946784,2027-07-31 15:00:00,2027,3445,874,Fluminense,Corinthians,,,pre,False
+401946779,2027-07-31 15:00:00,2027,7632,2674,Atlético Mineiro,Santos,,,pre,False
+401946777,2027-07-31 15:00:00,2027,3458,819,Athletico Paranaense,Flamengo,,,pre,False
+401946765,2027-08-04 15:00:00,2027,9973,3457,Vila Nova,Vitória,,,pre,False
+401946773,2027-08-04 15:00:00,2027,3454,2029,Vasco da Gama,Palmeiras,,,pre,False
+401946771,2027-08-04 15:00:00,2027,2674,18127,Santos,Novorizontino,,,pre,False
+401946770,2027-08-04 15:00:00,2027,9169,6079,Mirassol,Red Bull Bragantino,,,pre,False
+401946768,2027-08-04 15:00:00,2027,6270,3458,Juventude,Athletico Paranaense,,,pre,False
+401946774,2027-08-04 15:00:00,2027,819,6273,Flamengo,Grêmio,,,pre,False
+401946769,2027-08-04 15:00:00,2027,2022,2026,Cruzeiro,São Paulo,,,pre,False
+401946767,2027-08-04 15:00:00,2027,3456,6272,Coritiba,Fortaleza,,,pre,False
+401946772,2027-08-04 15:00:00,2027,874,7632,Corinthians,Atlético Mineiro,,,pre,False
+401946766,2027-08-04 15:00:00,2027,9967,3445,Bahia,Fluminense,,,pre,False
+401946756,2027-08-07 15:00:00,2027,3457,2674,Vitória,Santos,,,pre,False
+401946761,2027-08-07 15:00:00,2027,2026,9169,São Paulo,Mirassol,,,pre,False
+401946763,2027-08-07 15:00:00,2027,6079,874,Red Bull Bragantino,Corinthians,,,pre,False
+401946762,2027-08-07 15:00:00,2027,2029,6270,Palmeiras,Juventude,,,pre,False
+401946760,2027-08-07 15:00:00,2027,18127,3454,Novorizontino,Vasco da Gama,,,pre,False
+401946755,2027-08-07 15:00:00,2027,6272,819,Fortaleza,Flamengo,,,pre,False
+401946764,2027-08-07 15:00:00,2027,3445,2022,Fluminense,Cruzeiro,,,pre,False
+401946759,2027-08-07 15:00:00,2027,7632,9967,Atlético Mineiro,Bahia,,,pre,False
+401946757,2027-08-07 15:00:00,2027,3458,9973,Athletico Paranaense,Vila Nova,,,pre,False
+401946758,2027-08-07 15:00:00,2027,6273,3456,Grêmio,Coritiba,,,pre,False
+401946748,2027-08-14 15:00:00,2027,6273,3445,Grêmio,Fluminense,,,pre,False
+401946752,2027-08-14 15:00:00,2027,874,2026,Corinthians,São Paulo,,,pre,False
+401946747,2027-08-14 15:00:00,2027,3456,3458,Coritiba,Athletico Paranaense,,,pre,False
+401946749,2027-08-14 15:00:00,2027,2022,7632,Cruzeiro,Atlético Mineiro,,,pre,False
+401946754,2027-08-14 15:00:00,2027,819,3454,Flamengo,Vasco da Gama,,,pre,False
+401946750,2027-08-14 15:00:00,2027,9169,2029,Mirassol,Palmeiras,,,pre,False
+401946753,2027-08-14 15:00:00,2027,6079,18127,Red Bull Bragantino,Novorizontino,,,pre,False
+401946751,2027-08-14 15:00:00,2027,2674,6272,Santos,Fortaleza,,,pre,False
+401946745,2027-08-14 15:00:00,2027,9973,6270,Vila Nova,Juventude,,,pre,False
+401946746,2027-08-14 15:00:00,2027,3457,9967,Vitória,Bahia,,,pre,False
+401946742,2027-08-25 15:00:00,2027,2029,2674,Palmeiras,Santos,,,pre,False
+401946740,2027-08-25 15:00:00,2027,18127,874,Novorizontino,Corinthians,,,pre,False
+401946743,2027-08-25 15:00:00,2027,3454,9973,Vasco da Gama,Vila Nova,,,pre,False
+401946741,2027-08-25 15:00:00,2027,2026,3457,São Paulo,Vitória,,,pre,False
+401946738,2027-08-25 15:00:00,2027,6270,819,Juventude,Flamengo,,,pre,False
+401946735,2027-08-25 15:00:00,2027,6272,9169,Fortaleza,Mirassol,,,pre,False
+401946744,2027-08-25 15:00:00,2027,3445,3458,Fluminense,Athletico Paranaense,,,pre,False
+401946737,2027-08-25 15:00:00,2027,3456,6079,Coritiba,Red Bull Bragantino,,,pre,False
+401946736,2027-08-25 15:00:00,2027,9967,2022,Bahia,Cruzeiro,,,pre,False
+401946739,2027-08-25 15:00:00,2027,7632,6273,Atlético Mineiro,Grêmio,,,pre,False
+401946726,2027-09-01 15:00:00,2027,3457,18127,Vitória,Novorizontino,,,pre,False
+401946725,2027-09-01 15:00:00,2027,9973,3445,Vila Nova,Fluminense,,,pre,False
+401946731,2027-09-01 15:00:00,2027,2674,9967,Santos,Bahia,,,pre,False
+401946733,2027-09-01 15:00:00,2027,6079,7632,Red Bull Bragantino,Atlético Mineiro,,,pre,False
+401946730,2027-09-01 15:00:00,2027,9169,3456,Mirassol,Coritiba,,,pre,False
+401946734,2027-09-01 15:00:00,2027,819,2029,Flamengo,Palmeiras,,,pre,False
+401946729,2027-09-01 15:00:00,2027,2022,6270,Cruzeiro,Juventude,,,pre,False
+401946732,2027-09-01 15:00:00,2027,874,6272,Corinthians,Fortaleza,,,pre,False
+401946727,2027-09-01 15:00:00,2027,3458,3454,Athletico Paranaense,Vasco da Gama,,,pre,False
+401946728,2027-09-01 15:00:00,2027,6273,2026,Grêmio,São Paulo,,,pre,False
+401946720,2027-09-04 15:00:00,2027,18127,3458,Novorizontino,Athletico Paranaense,,,pre,False
+401946723,2027-09-04 15:00:00,2027,3454,2022,Vasco da Gama,Cruzeiro,,,pre,False
+401946721,2027-09-04 15:00:00,2027,2026,6079,São Paulo,Red Bull Bragantino,,,pre,False
+401946722,2027-09-04 15:00:00,2027,2029,9973,Palmeiras,Vila Nova,,,pre,False
+401946718,2027-09-04 15:00:00,2027,6270,3457,Juventude,Vitória,,,pre,False
+401946715,2027-09-04 15:00:00,2027,6272,6273,Fortaleza,Grêmio,,,pre,False
+401946724,2027-09-04 15:00:00,2027,819,2674,Flamengo,Santos,,,pre,False
+401946717,2027-09-04 15:00:00,2027,3456,874,Coritiba,Corinthians,,,pre,False
+401946716,2027-09-04 15:00:00,2027,9967,9169,Bahia,Mirassol,,,pre,False
+401946719,2027-09-04 15:00:00,2027,7632,3445,Atlético Mineiro,Fluminense,,,pre,False
+401946706,2027-09-11 15:00:00,2027,3457,7632,Vitória,Atlético Mineiro,,,pre,False
+401946705,2027-09-11 15:00:00,2027,9973,3456,Vila Nova,Coritiba,,,pre,False
+401946711,2027-09-11 15:00:00,2027,2026,2674,São Paulo,Santos,,,pre,False
+401946713,2027-09-11 15:00:00,2027,6079,6272,Red Bull Bragantino,Fortaleza,,,pre,False
+401946710,2027-09-11 15:00:00,2027,9169,18127,Mirassol,Novorizontino,,,pre,False
+401946708,2027-09-11 15:00:00,2027,6273,3454,Grêmio,Vasco da Gama,,,pre,False
+401946714,2027-09-11 15:00:00,2027,3445,6270,Fluminense,Juventude,,,pre,False
+401946709,2027-09-11 15:00:00,2027,2022,819,Cruzeiro,Flamengo,,,pre,False
+401946712,2027-09-11 15:00:00,2027,874,9967,Corinthians,Bahia,,,pre,False
+401946707,2027-09-11 15:00:00,2027,3458,2029,Athletico Paranaense,Palmeiras,,,pre,False
+401946701,2027-09-18 15:00:00,2027,2674,6273,Santos,Grêmio,,,pre,False
+401946700,2027-09-18 15:00:00,2027,18127,2026,Novorizontino,São Paulo,,,pre,False
+401946698,2027-09-18 15:00:00,2027,6270,6079,Juventude,Red Bull Bragantino,,,pre,False
+401946695,2027-09-18 15:00:00,2027,6272,3458,Fortaleza,Athletico Paranaense,,,pre,False
+401946703,2027-09-18 15:00:00,2027,3454,3457,Vasco da Gama,Vitória,,,pre,False
+401946699,2027-09-18 15:00:00,2027,2022,9169,Cruzeiro,Mirassol,,,pre,False
+401946697,2027-09-18 15:00:00,2027,3456,7632,Coritiba,Atlético Mineiro,,,pre,False
+401946702,2027-09-18 15:00:00,2027,874,2029,Corinthians,Palmeiras,,,pre,False
+401946696,2027-09-18 15:00:00,2027,9967,9973,Bahia,Vila Nova,,,pre,False
+401946704,2027-09-18 15:00:00,2027,819,3445,Flamengo,Fluminense,,,pre,False
+401946686,2027-10-06 15:00:00,2027,3457,819,Vitória,Flamengo,,,pre,False
+401946685,2027-10-06 15:00:00,2027,9973,874,Vila Nova,Corinthians,,,pre,False
+401946691,2027-10-06 15:00:00,2027,2026,3456,São Paulo,Coritiba,,,pre,False
+401946693,2027-10-06 15:00:00,2027,6079,9967,Red Bull Bragantino,Bahia,,,pre,False
+401946692,2027-10-06 15:00:00,2027,2029,18127,Palmeiras,Novorizontino,,,pre,False
+401946690,2027-10-06 15:00:00,2027,9169,2674,Mirassol,Santos,,,pre,False
+401946688,2027-10-06 15:00:00,2027,6273,6270,Grêmio,Juventude,,,pre,False
+401946694,2027-10-06 15:00:00,2027,3445,6272,Fluminense,Fortaleza,,,pre,False
+401946689,2027-10-06 15:00:00,2027,7632,3454,Atlético Mineiro,Vasco da Gama,,,pre,False
+401946687,2027-10-06 15:00:00,2027,3458,2022,Athletico Paranaense,Cruzeiro,,,pre,False
+401946675,2027-10-09 15:00:00,2027,9973,7632,Vila Nova,Atlético Mineiro,,,pre,False
+401946683,2027-10-09 15:00:00,2027,3454,2026,Vasco da Gama,São Paulo,,,pre,False
+401946681,2027-10-09 15:00:00,2027,2674,3445,Santos,Fluminense,,,pre,False
+401946682,2027-10-09 15:00:00,2027,2029,3457,Palmeiras,Vitória,,,pre,False
+401946680,2027-10-09 15:00:00,2027,18127,6272,Novorizontino,Fortaleza,,,pre,False
+401946678,2027-10-09 15:00:00,2027,6270,874,Juventude,Corinthians,,,pre,False
+401946684,2027-10-09 15:00:00,2027,819,9169,Flamengo,Mirassol,,,pre,False
+401946679,2027-10-09 15:00:00,2027,2022,6079,Cruzeiro,Red Bull Bragantino,,,pre,False
+401946676,2027-10-09 15:00:00,2027,9967,3456,Bahia,Coritiba,,,pre,False
+401946677,2027-10-09 15:00:00,2027,3458,6273,Athletico Paranaense,Grêmio,,,pre,False
+401946666,2027-10-16 15:00:00,2027,3457,3458,Vitória,Athletico Paranaense,,,pre,False
+401946671,2027-10-16 15:00:00,2027,2026,9973,São Paulo,Vila Nova,,,pre,False
+401946673,2027-10-16 15:00:00,2027,6079,3454,Red Bull Bragantino,Vasco da Gama,,,pre,False
+401946670,2027-10-16 15:00:00,2027,9169,6270,Mirassol,Juventude,,,pre,False
+401946668,2027-10-16 15:00:00,2027,6273,2022,Grêmio,Cruzeiro,,,pre,False
+401946665,2027-10-16 15:00:00,2027,6272,9967,Fortaleza,Bahia,,,pre,False
+401946674,2027-10-16 15:00:00,2027,3445,18127,Fluminense,Novorizontino,,,pre,False
+401946667,2027-10-16 15:00:00,2027,3456,2674,Coritiba,Santos,,,pre,False
+401946672,2027-10-16 15:00:00,2027,874,819,Corinthians,Flamengo,,,pre,False
+401946669,2027-10-16 15:00:00,2027,7632,2029,Atlético Mineiro,Palmeiras,,,pre,False
+401946655,2027-10-23 15:00:00,2027,9973,18127,Vila Nova,Novorizontino,,,pre,False
+401946663,2027-10-23 15:00:00,2027,3454,3445,Vasco da Gama,Fluminense,,,pre,False
+401946661,2027-10-23 15:00:00,2027,2674,874,Santos,Corinthians,,,pre,False
+401946662,2027-10-23 15:00:00,2027,2029,6079,Palmeiras,Red Bull Bragantino,,,pre,False
+401946656,2027-10-23 15:00:00,2027,3457,6273,Vitória,Grêmio,,,pre,False
+401946658,2027-10-23 15:00:00,2027,6270,6272,Juventude,Fortaleza,,,pre,False
+401946664,2027-10-23 15:00:00,2027,819,9967,Flamengo,Bahia,,,pre,False
+401946659,2027-10-23 15:00:00,2027,2022,3456,Cruzeiro,Coritiba,,,pre,False
+401946657,2027-10-23 15:00:00,2027,3458,2026,Athletico Paranaense,São Paulo,,,pre,False
+401946660,2027-10-23 15:00:00,2027,9169,7632,Mirassol,Atlético Mineiro,,,pre,False
+401946651,2027-10-27 15:00:00,2027,2026,2029,São Paulo,Palmeiras,,,pre,False
+401946653,2027-10-27 15:00:00,2027,6079,2674,Red Bull Bragantino,Santos,,,pre,False
+401946650,2027-10-27 15:00:00,2027,18127,819,Novorizontino,Flamengo,,,pre,False
+401946648,2027-10-27 15:00:00,2027,6273,9973,Grêmio,Vila Nova,,,pre,False
+401946645,2027-10-27 15:00:00,2027,6272,2022,Fortaleza,Cruzeiro,,,pre,False
+401946654,2027-10-27 15:00:00,2027,3445,3457,Fluminense,Vitória,,,pre,False
+401946647,2027-10-27 15:00:00,2027,3456,6270,Coritiba,Juventude,,,pre,False
+401946652,2027-10-27 15:00:00,2027,874,9169,Corinthians,Mirassol,,,pre,False
+401946646,2027-10-27 15:00:00,2027,9967,3454,Bahia,Vasco da Gama,,,pre,False
+401946649,2027-10-27 15:00:00,2027,7632,3458,Atlético Mineiro,Athletico Paranaense,,,pre,False
+401946635,2027-11-03 15:00:00,2027,9973,6079,Vila Nova,Red Bull Bragantino,,,pre,False
+401946643,2027-11-03 15:00:00,2027,3454,9169,Vasco da Gama,Mirassol,,,pre,False
+401946641,2027-11-03 15:00:00,2027,2026,7632,São Paulo,Atlético Mineiro,,,pre,False
+401946642,2027-11-03 15:00:00,2027,2029,3445,Palmeiras,Fluminense,,,pre,False
+401946636,2027-11-03 15:00:00,2027,3457,6272,Vitória,Fortaleza,,,pre,False
+401946638,2027-11-03 15:00:00,2027,6270,2674,Juventude,Santos,,,pre,False
+401946644,2027-11-03 15:00:00,2027,819,3456,Flamengo,Coritiba,,,pre,False
+401946639,2027-11-03 15:00:00,2027,2022,874,Cruzeiro,Corinthians,,,pre,False
+401946637,2027-11-03 15:00:00,2027,3458,9967,Athletico Paranaense,Bahia,,,pre,False
+401946640,2027-11-03 15:00:00,2027,18127,6273,Novorizontino,Grêmio,,,pre,False
+401946633,2027-11-20 17:00:00,2027,6079,819,Red Bull Bragantino,Flamengo,,,pre,False
+401946630,2027-11-20 17:00:00,2027,9169,9973,Mirassol,Vila Nova,,,pre,False
+401946628,2027-11-20 17:00:00,2027,6273,2029,Grêmio,Palmeiras,,,pre,False
+401946625,2027-11-20 17:00:00,2027,6272,3454,Fortaleza,Vasco da Gama,,,pre,False
+401946631,2027-11-20 17:00:00,2027,2674,2022,Santos,Cruzeiro,,,pre,False
+401946627,2027-11-20 17:00:00,2027,3456,3457,Coritiba,Vitória,,,pre,False
+401946632,2027-11-20 17:00:00,2027,874,3458,Corinthians,Athletico Paranaense,,,pre,False
+401946626,2027-11-20 17:00:00,2027,9967,6270,Bahia,Juventude,,,pre,False
+401946629,2027-11-20 17:00:00,2027,7632,18127,Atlético Mineiro,Novorizontino,,,pre,False
+401946634,2027-11-20 17:00:00,2027,3445,2026,Fluminense,São Paulo,,,pre,False
+401946616,2027-11-27 17:00:00,2027,3457,874,Vitória,Corinthians,,,pre,False
+401946615,2027-11-27 17:00:00,2027,9973,2674,Vila Nova,Santos,,,pre,False
+401946623,2027-11-27 17:00:00,2027,3454,6270,Vasco da Gama,Juventude,,,pre,False
+401946621,2027-11-27 17:00:00,2027,2026,819,São Paulo,Flamengo,,,pre,False
+401946622,2027-11-27 17:00:00,2027,2029,3456,Palmeiras,Coritiba,,,pre,False
+401946620,2027-11-27 17:00:00,2027,18127,2022,Novorizontino,Cruzeiro,,,pre,False
+401946624,2027-11-27 17:00:00,2027,3445,6079,Fluminense,Red Bull Bragantino,,,pre,False
+401946619,2027-11-27 17:00:00,2027,7632,6272,Atlético Mineiro,Fortaleza,,,pre,False
+401946617,2027-11-27 17:00:00,2027,3458,9169,Athletico Paranaense,Mirassol,,,pre,False
+401946618,2027-11-27 17:00:00,2027,6273,9967,Grêmio,Bahia,,,pre,False
+401946605,2027-12-01 17:00:00,2027,6272,2026,Fortaleza,São Paulo,,,pre,False
+401946610,2027-12-01 17:00:00,2027,9169,3457,Mirassol,Vitória,,,pre,False
+401946608,2027-12-01 17:00:00,2027,6270,18127,Juventude,Novorizontino,,,pre,False
+401946614,2027-12-01 17:00:00,2027,819,7632,Flamengo,Atlético Mineiro,,,pre,False
+401946613,2027-12-01 17:00:00,2027,6079,3458,Red Bull Bragantino,Athletico Paranaense,,,pre,False
+401946607,2027-12-01 17:00:00,2027,3456,3445,Coritiba,Fluminense,,,pre,False
+401946612,2027-12-01 17:00:00,2027,874,6273,Corinthians,Grêmio,,,pre,False
+401946606,2027-12-01 17:00:00,2027,9967,2029,Bahia,Palmeiras,,,pre,False
+401946609,2027-12-01 17:00:00,2027,2022,9973,Cruzeiro,Vila Nova,,,pre,False
+401946611,2027-12-01 17:00:00,2027,2674,3454,Santos,Vasco da Gama,,,pre,False

@@ -1,1 +1,241 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
+401957461,2027-01-31 17:00:00,2027,4138,4134,Audax Italiano,Huachipato,,,pre,False
+401957621,2027-01-31 17:00:00,2027,2678,2688,Cobreloa,Colo Colo,,,pre,False
+401957619,2027-01-31 17:00:00,2027,4133,4137,Cobresal,Deportes La Serena,,,pre,False
+401957462,2027-01-31 17:00:00,2027,8186,19195,Coquimbo Unido,Deportes Limache,,,pre,False
+401957620,2027-01-31 17:00:00,2027,8110,885,Deportes Concepción,Universidad Católica,,,pre,False
+401957463,2027-01-31 17:00:00,2027,4129,10143,Everton,San Luis,,,pre,False
+401957618,2027-01-31 17:00:00,2027,6072,7427,O'Higgins,Ñublense,,,pre,False
+401957355,2027-01-31 17:00:00,2027,4422,4139,Palestino,Universidad de Chile,,,pre,False
+401957617,2027-02-07 17:00:00,2027,7427,4139,Ñublense,Universidad de Chile,,,pre,False
+401957614,2027-02-07 17:00:00,2027,10143,4422,San Luis,Palestino,,,pre,False
+401957460,2027-02-07 17:00:00,2027,4137,8186,Deportes La Serena,Coquimbo Unido,,,pre,False
+401957613,2027-02-07 17:00:00,2027,885,6072,Universidad Católica,O'Higgins,,,pre,False
+401957616,2027-02-07 17:00:00,2027,19195,2678,Deportes Limache,Cobreloa,,,pre,False
+401957458,2027-02-07 17:00:00,2027,4133,8110,Cobresal,Deportes Concepción,,,pre,False
+401957459,2027-02-07 17:00:00,2027,4134,4129,Huachipato,Everton,,,pre,False
+401957615,2027-02-07 17:00:00,2027,2688,4138,Colo Colo,Audax Italiano,,,pre,False
+401957456,2027-02-14 17:00:00,2027,4138,4133,Audax Italiano,Cobresal,,,pre,False
+401957609,2027-02-14 17:00:00,2027,2678,7427,Cobreloa,Ñublense,,,pre,False
+401957454,2027-02-14 17:00:00,2027,8186,4134,Coquimbo Unido,Huachipato,,,pre,False
+401957457,2027-02-14 17:00:00,2027,8110,2688,Deportes Concepción,Colo Colo,,,pre,False
+401957612,2027-02-14 17:00:00,2027,19195,885,Deportes Limache,Universidad Católica,,,pre,False
+401957610,2027-02-14 17:00:00,2027,4129,6072,Everton,O'Higgins,,,pre,False
+401957611,2027-02-14 17:00:00,2027,4422,4137,Palestino,Deportes La Serena,,,pre,False
+401957455,2027-02-14 17:00:00,2027,4139,10143,Universidad de Chile,San Luis,,,pre,False
+401957608,2027-02-21 17:00:00,2027,6072,8186,O'Higgins,Coquimbo Unido,,,pre,False
+401957607,2027-02-21 17:00:00,2027,885,4129,Universidad Católica,Everton,,,pre,False
+401957606,2027-02-21 17:00:00,2027,10143,19195,San Luis,Deportes Limache,,,pre,False
+401957451,2027-02-21 17:00:00,2027,7427,4422,Ñublense,Palestino,,,pre,False
+401957453,2027-02-21 17:00:00,2027,4133,4139,Cobresal,Universidad de Chile,,,pre,False
+401957452,2027-02-21 17:00:00,2027,8110,2678,Deportes Concepción,Cobreloa,,,pre,False
+401957604,2027-02-21 17:00:00,2027,2688,4134,Colo Colo,Huachipato,,,pre,False
+401957605,2027-02-21 17:00:00,2027,4137,4138,Deportes La Serena,Audax Italiano,,,pre,False
+401957603,2027-02-28 17:00:00,2027,6072,2688,O'Higgins,Colo Colo,,,pre,False
+401957450,2027-02-28 17:00:00,2027,4422,885,Palestino,Universidad Católica,,,pre,False
+401957447,2027-02-28 17:00:00,2027,4137,4129,Deportes La Serena,Everton,,,pre,False
+401957449,2027-02-28 17:00:00,2027,4139,2678,Universidad de Chile,Cobreloa,,,pre,False
+401957600,2027-02-28 17:00:00,2027,19195,8110,Deportes Limache,Deportes Concepción,,,pre,False
+401957448,2027-02-28 17:00:00,2027,8186,4133,Coquimbo Unido,Cobresal,,,pre,False
+401957602,2027-02-28 17:00:00,2027,4138,10143,Audax Italiano,San Luis,,,pre,False
+401957601,2027-02-28 17:00:00,2027,4134,7427,Huachipato,Ñublense,,,pre,False
+401957445,2027-03-07 17:00:00,2027,885,4138,Universidad Católica,Audax Italiano,,,pre,False
+401957598,2027-03-07 17:00:00,2027,10143,4137,San Luis,Deportes La Serena,,,pre,False
+401957444,2027-03-07 17:00:00,2027,7427,8110,Ñublense,Deportes Concepción,,,pre,False
+401957595,2027-03-07 17:00:00,2027,4134,6072,Huachipato,O'Higgins,,,pre,False
+401957446,2027-03-07 17:00:00,2027,4133,19195,Cobresal,Deportes Limache,,,pre,False
+401957597,2027-03-07 17:00:00,2027,2688,8186,Colo Colo,Coquimbo Unido,,,pre,False
+401957596,2027-03-07 17:00:00,2027,2678,4422,Cobreloa,Palestino,,,pre,False
+401957599,2027-03-07 17:00:00,2027,4129,4139,Everton,Universidad de Chile,,,pre,False
+401957442,2027-03-14 15:00:00,2027,4138,8186,Audax Italiano,Coquimbo Unido,,,pre,False
+401957441,2027-03-14 15:00:00,2027,2678,10143,Cobreloa,San Luis,,,pre,False
+401957594,2027-03-14 15:00:00,2027,2688,4133,Colo Colo,Cobresal,,,pre,False
+401957439,2027-03-14 15:00:00,2027,8110,4134,Deportes Concepción,Huachipato,,,pre,False
+401957593,2027-03-14 15:00:00,2027,19195,4129,Deportes Limache,Everton,,,pre,False
+401957443,2027-03-14 15:00:00,2027,4137,4139,Deportes La Serena,Universidad de Chile,,,pre,False
+401957592,2027-03-14 15:00:00,2027,6072,4422,O'Higgins,Palestino,,,pre,False
+401957440,2027-03-14 15:00:00,2027,885,7427,Universidad Católica,Ñublense,,,pre,False
+401957591,2027-03-21 15:00:00,2027,4139,2688,Universidad de Chile,Colo Colo,,,pre,False
+401957590,2027-03-21 15:00:00,2027,10143,885,San Luis,Universidad Católica,,,pre,False
+401957588,2027-03-21 15:00:00,2027,4422,19195,Palestino,Deportes Limache,,,pre,False
+401957587,2027-03-21 15:00:00,2027,7427,4138,Ñublense,Audax Italiano,,,pre,False
+401957586,2027-03-21 15:00:00,2027,4133,6072,Cobresal,O'Higgins,,,pre,False
+401957438,2027-03-21 15:00:00,2027,4129,2678,Everton,Cobreloa,,,pre,False
+401957437,2027-03-21 15:00:00,2027,8186,8110,Coquimbo Unido,Deportes Concepción,,,pre,False
+401957589,2027-03-21 15:00:00,2027,4134,4137,Huachipato,Deportes La Serena,,,pre,False
+401957434,2027-04-04 14:00:00,2027,8110,6072,Deportes Concepción,O'Higgins,,,pre,False
+401957436,2027-04-04 14:00:00,2027,7427,4129,Ñublense,Everton,,,pre,False
+401957583,2027-04-04 14:00:00,2027,19195,4137,Deportes Limache,Deportes La Serena,,,pre,False
+401957581,2027-04-04 14:00:00,2027,885,4134,Universidad Católica,Huachipato,,,pre,False
+401957435,2027-04-04 14:00:00,2027,8186,10143,Coquimbo Unido,San Luis,,,pre,False
+401957584,2027-04-04 14:00:00,2027,2678,4133,Cobreloa,Cobresal,,,pre,False
+401957585,2027-04-04 14:00:00,2027,4138,4139,Audax Italiano,Universidad de Chile,,,pre,False
+401957582,2027-04-04 14:00:00,2027,2688,4422,Colo Colo,Palestino,,,pre,False
+401957580,2027-04-11 14:00:00,2027,10143,2688,San Luis,Colo Colo,,,pre,False
+401957575,2027-04-11 14:00:00,2027,4422,8110,Palestino,Deportes Concepción,,,pre,False
+401957578,2027-04-11 14:00:00,2027,6072,19195,O'Higgins,Deportes Limache,,,pre,False
+401957432,2027-04-11 14:00:00,2027,4139,8186,Universidad de Chile,Coquimbo Unido,,,pre,False
+401957433,2027-04-11 14:00:00,2027,4134,2678,Huachipato,Cobreloa,,,pre,False
+401957577,2027-04-11 14:00:00,2027,4129,4138,Everton,Audax Italiano,,,pre,False
+401957579,2027-04-11 14:00:00,2027,4133,885,Cobresal,Universidad Católica,,,pre,False
+401957576,2027-04-11 14:00:00,2027,4137,7427,Deportes La Serena,Ñublense,,,pre,False
+401957571,2027-04-18 14:00:00,2027,4138,4422,Audax Italiano,Palestino,,,pre,False
+401957573,2027-04-18 14:00:00,2027,2678,8186,Cobreloa,Coquimbo Unido,,,pre,False
+401957430,2027-04-18 14:00:00,2027,2688,4129,Colo Colo,Everton,,,pre,False
+401957572,2027-04-18 14:00:00,2027,8110,10143,Deportes Concepción,San Luis,,,pre,False
+401957428,2027-04-18 14:00:00,2027,19195,4134,Deportes Limache,Huachipato,,,pre,False
+401957429,2027-04-18 14:00:00,2027,4137,6072,Deportes La Serena,O'Higgins,,,pre,False
+401957431,2027-04-18 14:00:00,2027,7427,4133,Ñublense,Cobresal,,,pre,False
+401957574,2027-04-18 14:00:00,2027,4139,885,Universidad de Chile,Universidad Católica,,,pre,False
+401957427,2027-04-25 14:00:00,2027,6072,2678,O'Higgins,Cobreloa,,,pre,False
+401957568,2027-04-25 14:00:00,2027,10143,7427,San Luis,Ñublense,,,pre,False
+401957570,2027-04-25 14:00:00,2027,4134,4139,Huachipato,Universidad de Chile,,,pre,False
+401957569,2027-04-25 14:00:00,2027,885,4137,Universidad Católica,Deportes La Serena,,,pre,False
+401957425,2027-04-25 14:00:00,2027,2688,19195,Colo Colo,Deportes Limache,,,pre,False
+401957426,2027-04-25 14:00:00,2027,4133,4129,Cobresal,Everton,,,pre,False
+401957567,2027-04-25 14:00:00,2027,4138,8110,Audax Italiano,Deportes Concepción,,,pre,False
+401957424,2027-04-25 14:00:00,2027,8186,4422,Coquimbo Unido,Palestino,,,pre,False
+401957564,2027-05-09 14:00:00,2027,19195,4138,Deportes Limache,Audax Italiano,,,pre,False
+401957562,2027-05-09 14:00:00,2027,4129,8110,Everton,Deportes Concepción,,,pre,False
+401957421,2027-05-09 14:00:00,2027,4134,10143,Huachipato,San Luis,,,pre,False
+401957423,2027-05-09 14:00:00,2027,4137,2678,Deportes La Serena,Cobreloa,,,pre,False
+401957422,2027-05-09 14:00:00,2027,7427,8186,Ñublense,Coquimbo Unido,,,pre,False
+401957565,2027-05-09 14:00:00,2027,4422,4133,Palestino,Cobresal,,,pre,False
+401957566,2027-05-09 14:00:00,2027,885,2688,Universidad Católica,Colo Colo,,,pre,False
+401957563,2027-05-09 14:00:00,2027,4139,6072,Universidad de Chile,O'Higgins,,,pre,False
+401957560,2027-05-16 14:00:00,2027,4422,4129,Palestino,Everton,,,pre,False
+401957418,2027-05-16 14:00:00,2027,6072,10143,O'Higgins,San Luis,,,pre,False
+401957561,2027-05-16 14:00:00,2027,19195,4139,Deportes Limache,Universidad de Chile,,,pre,False
+401957419,2027-05-16 14:00:00,2027,8110,4137,Deportes Concepción,Deportes La Serena,,,pre,False
+401957420,2027-05-16 14:00:00,2027,8186,885,Coquimbo Unido,Universidad Católica,,,pre,False
+401957557,2027-05-16 14:00:00,2027,4133,4134,Cobresal,Huachipato,,,pre,False
+401957559,2027-05-16 14:00:00,2027,2678,4138,Cobreloa,Audax Italiano,,,pre,False
+401957558,2027-05-16 14:00:00,2027,2688,7427,Colo Colo,Ñublense,,,pre,False
+401957552,2027-05-23 14:00:00,2027,4138,6072,Audax Italiano,O'Higgins,,,pre,False
+401957554,2027-05-23 14:00:00,2027,4129,8186,Everton,Coquimbo Unido,,,pre,False
+401957416,2027-05-23 14:00:00,2027,4134,4422,Huachipato,Palestino,,,pre,False
+401957556,2027-05-23 14:00:00,2027,4137,2688,Deportes La Serena,Colo Colo,,,pre,False
+401957553,2027-05-23 14:00:00,2027,7427,19195,Ñublense,Deportes Limache,,,pre,False
+401957555,2027-05-23 14:00:00,2027,10143,4133,San Luis,Cobresal,,,pre,False
+401957417,2027-05-23 14:00:00,2027,885,2678,Universidad Católica,Cobreloa,,,pre,False
+401957415,2027-05-23 14:00:00,2027,4139,8110,Universidad de Chile,Deportes Concepción,,,pre,False
+401957413,2027-08-01 14:00:00,2027,4139,4422,Universidad de Chile,Palestino,,,pre,False
+401957412,2027-08-01 14:00:00,2027,885,8110,Universidad Católica,Deportes Concepción,,,pre,False
+401957547,2027-08-01 14:00:00,2027,7427,6072,Ñublense,O'Higgins,,,pre,False
+401957549,2027-08-01 14:00:00,2027,10143,4129,San Luis,Everton,,,pre,False
+401957548,2027-08-01 14:00:00,2027,4134,4138,Huachipato,Audax Italiano,,,pre,False
+401957550,2027-08-01 14:00:00,2027,19195,8186,Deportes Limache,Coquimbo Unido,,,pre,False
+401957551,2027-08-01 14:00:00,2027,2688,2678,Colo Colo,Cobreloa,,,pre,False
+401957414,2027-08-01 14:00:00,2027,4137,4133,Deportes La Serena,Cobresal,,,pre,False
+401957407,2027-08-08 14:00:00,2027,4422,10143,Palestino,San Luis,,,pre,False
+401957410,2027-08-08 14:00:00,2027,6072,885,O'Higgins,Universidad Católica,,,pre,False
+401957545,2027-08-08 14:00:00,2027,4129,4134,Everton,Huachipato,,,pre,False
+401957546,2027-08-08 14:00:00,2027,4139,7427,Universidad de Chile,Ñublense,,,pre,False
+401957408,2027-08-08 14:00:00,2027,8186,4137,Coquimbo Unido,Deportes La Serena,,,pre,False
+401957406,2027-08-08 14:00:00,2027,2678,19195,Cobreloa,Deportes Limache,,,pre,False
+401957411,2027-08-08 14:00:00,2027,4138,2688,Audax Italiano,Colo Colo,,,pre,False
+401957409,2027-08-08 14:00:00,2027,8110,4133,Deportes Concepción,Cobresal,,,pre,False
+401957540,2027-08-15 14:00:00,2027,4133,4138,Cobresal,Audax Italiano,,,pre,False
+401957404,2027-08-15 14:00:00,2027,2688,8110,Colo Colo,Deportes Concepción,,,pre,False
+401957542,2027-08-15 14:00:00,2027,4134,8186,Huachipato,Coquimbo Unido,,,pre,False
+401957539,2027-08-15 14:00:00,2027,4137,4422,Deportes La Serena,Palestino,,,pre,False
+401957543,2027-08-15 14:00:00,2027,7427,2678,Ñublense,Cobreloa,,,pre,False
+401957541,2027-08-15 14:00:00,2027,6072,4129,O'Higgins,Everton,,,pre,False
+401957544,2027-08-15 14:00:00,2027,10143,4139,San Luis,Universidad de Chile,,,pre,False
+401957405,2027-08-15 14:00:00,2027,885,19195,Universidad Católica,Deportes Limache,,,pre,False
+401957403,2027-08-22 14:00:00,2027,4134,2688,Huachipato,Colo Colo,,,pre,False
+401957536,2027-08-22 14:00:00,2027,4422,7427,Palestino,Ñublense,,,pre,False
+401957538,2027-08-22 14:00:00,2027,4129,885,Everton,Universidad Católica,,,pre,False
+401957402,2027-08-22 14:00:00,2027,4139,4133,Universidad de Chile,Cobresal,,,pre,False
+401957537,2027-08-22 14:00:00,2027,8186,6072,Coquimbo Unido,O'Higgins,,,pre,False
+401957399,2027-08-22 14:00:00,2027,2678,8110,Cobreloa,Deportes Concepción,,,pre,False
+401957401,2027-08-22 14:00:00,2027,4138,4137,Audax Italiano,Deportes La Serena,,,pre,False
+401957400,2027-08-22 14:00:00,2027,19195,10143,Deportes Limache,San Luis,,,pre,False
+401957398,2027-08-29 14:00:00,2027,2678,4139,Cobreloa,Universidad de Chile,,,pre,False
+401957396,2027-08-29 14:00:00,2027,4133,8186,Cobresal,Coquimbo Unido,,,pre,False
+401957533,2027-08-29 14:00:00,2027,2688,6072,Colo Colo,O'Higgins,,,pre,False
+401957535,2027-08-29 14:00:00,2027,8110,19195,Deportes Concepción,Deportes Limache,,,pre,False
+401957397,2027-08-29 14:00:00,2027,4129,4137,Everton,Deportes La Serena,,,pre,False
+401957532,2027-08-29 14:00:00,2027,7427,4134,Ñublense,Huachipato,,,pre,False
+401957534,2027-08-29 14:00:00,2027,10143,4138,San Luis,Audax Italiano,,,pre,False
+401957395,2027-08-29 14:00:00,2027,885,4422,Universidad Católica,Palestino,,,pre,False
+401957392,2027-09-05 15:00:00,2027,4139,4129,Universidad de Chile,Everton,,,pre,False
+401957531,2027-09-05 15:00:00,2027,4422,2678,Palestino,Cobreloa,,,pre,False
+401957529,2027-09-05 15:00:00,2027,6072,4134,O'Higgins,Huachipato,,,pre,False
+401957391,2027-09-05 15:00:00,2027,4137,10143,Deportes La Serena,San Luis,,,pre,False
+401957530,2027-09-05 15:00:00,2027,19195,4133,Deportes Limache,Cobresal,,,pre,False
+401957394,2027-09-05 15:00:00,2027,8186,2688,Coquimbo Unido,Colo Colo,,,pre,False
+401957393,2027-09-05 15:00:00,2027,4138,885,Audax Italiano,Universidad Católica,,,pre,False
+401957390,2027-09-05 15:00:00,2027,8110,7427,Deportes Concepción,Ñublense,,,pre,False
+401957528,2027-09-12 15:00:00,2027,4133,2688,Cobresal,Colo Colo,,,pre,False
+401957389,2027-09-12 15:00:00,2027,8186,4138,Coquimbo Unido,Audax Italiano,,,pre,False
+401957524,2027-09-12 15:00:00,2027,4129,19195,Everton,Deportes Limache,,,pre,False
+401957523,2027-09-12 15:00:00,2027,4134,8110,Huachipato,Deportes Concepción,,,pre,False
+401957527,2027-09-12 15:00:00,2027,7427,885,Ñublense,Universidad Católica,,,pre,False
+401957388,2027-09-12 15:00:00,2027,4422,6072,Palestino,O'Higgins,,,pre,False
+401957526,2027-09-12 15:00:00,2027,10143,2678,San Luis,Cobreloa,,,pre,False
+401957525,2027-09-12 15:00:00,2027,4139,4137,Universidad de Chile,Deportes La Serena,,,pre,False
+401957384,2027-10-10 15:00:00,2027,885,10143,Universidad Católica,San Luis,,,pre,False
+401957386,2027-10-10 15:00:00,2027,6072,4133,O'Higgins,Cobresal,,,pre,False
+401957520,2027-10-10 15:00:00,2027,19195,4422,Deportes Limache,Palestino,,,pre,False
+401957382,2027-10-10 15:00:00,2027,4137,4134,Deportes La Serena,Huachipato,,,pre,False
+401957522,2027-10-10 15:00:00,2027,2688,4139,Colo Colo,Universidad de Chile,,,pre,False
+401957385,2027-10-10 15:00:00,2027,2678,4129,Cobreloa,Everton,,,pre,False
+401957383,2027-10-10 15:00:00,2027,4138,7427,Audax Italiano,Ñublense,,,pre,False
+401957521,2027-10-10 15:00:00,2027,8110,8186,Deportes Concepción,Coquimbo Unido,,,pre,False
+401957380,2027-10-17 15:00:00,2027,4133,2678,Cobresal,Cobreloa,,,pre,False
+401957378,2027-10-17 15:00:00,2027,4129,7427,Everton,Ñublense,,,pre,False
+401957381,2027-10-17 15:00:00,2027,4134,885,Huachipato,Universidad Católica,,,pre,False
+401957517,2027-10-17 15:00:00,2027,4137,19195,Deportes La Serena,Deportes Limache,,,pre,False
+401957516,2027-10-17 15:00:00,2027,6072,8110,O'Higgins,Deportes Concepción,,,pre,False
+401957519,2027-10-17 15:00:00,2027,4422,2688,Palestino,Colo Colo,,,pre,False
+401957518,2027-10-17 15:00:00,2027,10143,8186,San Luis,Coquimbo Unido,,,pre,False
+401957379,2027-10-17 15:00:00,2027,4139,4138,Universidad de Chile,Audax Italiano,,,pre,False
+401957514,2027-10-24 15:00:00,2027,885,4133,Universidad Católica,Cobresal,,,pre,False
+401957513,2027-10-24 15:00:00,2027,7427,4137,Ñublense,Deportes La Serena,,,pre,False
+401957376,2027-10-24 15:00:00,2027,19195,6072,Deportes Limache,O'Higgins,,,pre,False
+401957511,2027-10-24 15:00:00,2027,8110,4422,Deportes Concepción,Palestino,,,pre,False
+401957515,2027-10-24 15:00:00,2027,8186,4139,Coquimbo Unido,Universidad de Chile,,,pre,False
+401957377,2027-10-24 15:00:00,2027,2688,10143,Colo Colo,San Luis,,,pre,False
+401957510,2027-10-24 15:00:00,2027,2678,4134,Cobreloa,Huachipato,,,pre,False
+401957512,2027-10-24 15:00:00,2027,4138,4129,Audax Italiano,Everton,,,pre,False
+401957506,2027-10-31 15:00:00,2027,4133,7427,Cobresal,Ñublense,,,pre,False
+401957374,2027-10-31 15:00:00,2027,8186,2678,Coquimbo Unido,Cobreloa,,,pre,False
+401957509,2027-10-31 15:00:00,2027,4129,2688,Everton,Colo Colo,,,pre,False
+401957508,2027-10-31 15:00:00,2027,4134,19195,Huachipato,Deportes Limache,,,pre,False
+401957373,2027-10-31 15:00:00,2027,6072,4137,O'Higgins,Deportes La Serena,,,pre,False
+401957507,2027-10-31 15:00:00,2027,4422,4138,Palestino,Audax Italiano,,,pre,False
+401957372,2027-10-31 15:00:00,2027,10143,8110,San Luis,Deportes Concepción,,,pre,False
+401957375,2027-10-31 15:00:00,2027,885,4139,Universidad Católica,Universidad de Chile,,,pre,False
+401957504,2027-11-07 17:00:00,2027,4422,8186,Palestino,Coquimbo Unido,,,pre,False
+401957501,2027-11-07 17:00:00,2027,4139,4134,Universidad de Chile,Huachipato,,,pre,False
+401957503,2027-11-07 17:00:00,2027,7427,10143,Ñublense,San Luis,,,pre,False
+401957370,2027-11-07 17:00:00,2027,4137,885,Deportes La Serena,Universidad Católica,,,pre,False
+401957502,2027-11-07 17:00:00,2027,8110,4138,Deportes Concepción,Audax Italiano,,,pre,False
+401957371,2027-11-07 17:00:00,2027,19195,2688,Deportes Limache,Colo Colo,,,pre,False
+401957369,2027-11-07 17:00:00,2027,2678,6072,Cobreloa,O'Higgins,,,pre,False
+401957505,2027-11-07 17:00:00,2027,4129,4133,Everton,Cobresal,,,pre,False
+401957366,2027-11-21 17:00:00,2027,4138,19195,Audax Italiano,Deportes Limache,,,pre,False
+401957499,2027-11-21 17:00:00,2027,2678,4137,Cobreloa,Deportes La Serena,,,pre,False
+401957498,2027-11-21 17:00:00,2027,4133,4422,Cobresal,Palestino,,,pre,False
+401957368,2027-11-21 17:00:00,2027,2688,885,Colo Colo,Universidad Católica,,,pre,False
+401957365,2027-11-21 17:00:00,2027,8186,7427,Coquimbo Unido,Ñublense,,,pre,False
+401957367,2027-11-21 17:00:00,2027,8110,4129,Deportes Concepción,Everton,,,pre,False
+401957500,2027-11-21 17:00:00,2027,6072,4139,O'Higgins,Universidad de Chile,,,pre,False
+401957364,2027-11-21 17:00:00,2027,10143,4134,San Luis,Huachipato,,,pre,False
+401957495,2027-11-28 17:00:00,2027,4139,19195,Universidad de Chile,Deportes Limache,,,pre,False
+401957496,2027-11-28 17:00:00,2027,885,8186,Universidad Católica,Coquimbo Unido,,,pre,False
+401957493,2027-11-28 17:00:00,2027,10143,6072,San Luis,O'Higgins,,,pre,False
+401957363,2027-11-28 17:00:00,2027,7427,2688,Ñublense,Colo Colo,,,pre,False
+401957497,2027-11-28 17:00:00,2027,4134,4133,Huachipato,Cobresal,,,pre,False
+401957494,2027-11-28 17:00:00,2027,4129,4422,Everton,Palestino,,,pre,False
+401957362,2027-11-28 17:00:00,2027,4138,2678,Audax Italiano,Cobreloa,,,pre,False
+401957361,2027-11-28 17:00:00,2027,4137,8110,Deportes La Serena,Deportes Concepción,,,pre,False
+401957358,2027-12-05 17:00:00,2027,6072,4138,O'Higgins,Audax Italiano,,,pre,False
+401957491,2027-12-05 17:00:00,2027,2678,885,Cobreloa,Universidad Católica,,,pre,False
+401957360,2027-12-05 17:00:00,2027,4133,10143,Cobresal,San Luis,,,pre,False
+401957359,2027-12-05 17:00:00,2027,2688,4137,Colo Colo,Deportes La Serena,,,pre,False
+401957490,2027-12-05 17:00:00,2027,8186,4129,Coquimbo Unido,Everton,,,pre,False
+401957492,2027-12-05 17:00:00,2027,8110,4139,Deportes Concepción,Universidad de Chile,,,pre,False
+401957489,2027-12-05 17:00:00,2027,19195,7427,Deportes Limache,Ñublense,,,pre,False
+401957357,2027-12-05 17:00:00,2027,4422,4134,Palestino,Huachipato,,,pre,False
