@@ -2304,3 +2304,4 @@ event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visit
 401879187,2026-12-30 19:30:00,2026,361,393,Newcastle United,Nottingham Forest,2.0,2.0,post
 401879194,2026-12-30 20:15:00,2026,362,364,Aston Villa,Liverpool,2.0,5.0,post
 401879189,2026-12-30 20:15:00,2026,373,363,Ipswich Town,Chelsea,0.0,4.0,post
+401879182,2027-01-01 20:00:00,2027,357,368,Leeds United,Everton,3.0,1.0,post

@@ -1,5 +1,5 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,status_name,aplazado
-401878290,2027-01-02 12:30:00,2026,261,264,Dundee,Dundee United,,,pre,STATUS_SCHEDULED,False
+401878290,2027-01-02 12:30:00,2026,261,264,Dundee,Dundee United,,,pre,STATUS_FIRST_HALF,False
 401878287,2027-01-02 15:00:00,2026,266,267,Motherwell,St Johnstone,,,pre,STATUS_SCHEDULED,False
 401878288,2027-01-02 15:00:00,2026,262,260,Heart of Midlothian,Kilmarnock,,,pre,STATUS_SCHEDULED,False
 401878289,2027-01-02 15:00:00,2026,254,258,Falkirk,Hibernian,,,pre,STATUS_SCHEDULED,False

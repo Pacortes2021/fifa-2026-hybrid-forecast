@@ -1,5 +1,4 @@
 event_id,fecha,temporada,local_id,visita_id,local,visita,goles_local,goles_visita,estado,aplazado
-401879182,2027-01-01 20:00:00,2026,357,368,Leeds United,Everton,,,pre,False
 401878728,2027-01-02 12:30:00,2026,331,360,Brighton & Hove Albion,Manchester United,,,pre,False
 401879185,2027-01-02 15:00:00,2026,359,373,Arsenal,Ipswich Town,,,pre,False
 401879184,2027-01-02 15:00:00,2026,337,384,Brentford,Crystal Palace,,,pre,False
